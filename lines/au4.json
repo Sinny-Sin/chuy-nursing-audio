@@ -83,7 +83,7 @@
 "How is neonatal hypoglycemia treated?",
 "With early breastfeeding or formula, dextrose gel, or I V glucose if it's severe. Monitor with heel sticks.",
 "How is macrosomia defined, and what are the complications?",
-"It's over 4,000 grams, or above the 90th percentile. The complications are shoulder dystocia, birth trauma, respiratory distress, and hypoglycemia.",
+"It's over 4 thousand grams, or above the 90th percentile. The complications are shoulder dystocia, birth trauma, respiratory distress, and hypoglycemia.",
 "What must be done before starting antibiotics for neonatal sepsis?",
 "Draw blood cultures first.",
 "What temperature change signals neonatal sepsis?",
@@ -160,5 +160,8 @@
 "Alone, on the back, in a crib. Share a room, but never share a bed.",
 "What are the car seat rules for a newborn?",
 "Put it in the middle of the back seat, rear-facing, with a 5-point harness at a 45 degree angle. The straps go at or below the shoulders, and the chest clip goes at armpit level. Stay rear-facing for at least 2 years."
-]
+],
+"redo": {
+"8a0194a4207fc1fc69b49ed4773e091d": 101
+}
 }

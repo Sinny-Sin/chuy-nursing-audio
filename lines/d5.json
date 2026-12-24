@@ -142,5 +142,8 @@
 "Give supplemental oxygen if they're hypoxemic. But treating the anemia, or transfusing, is what restores oxygen delivery.",
 "What's the difference between sickle cell trait and sickle cell disease?",
 "Trait is one gene, and it's usually symptom-free. Disease is two genes, and it causes sickling and crises."
-]
+],
+"redo": {
+"b4624cd5736bf3af202c05ce8c099187": 101
+}
 }

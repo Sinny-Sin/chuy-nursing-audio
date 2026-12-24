@@ -26,5 +26,8 @@
 "Divide the ordered amount per hour by what you have, then multiply by the volume. That gives milliliters per hour. For example, the order is 40 milligrams per hour, and you have 400 milligrams in 250 milliliters. The rate is 25 milliliters per hour.",
 "How do you find the pump rate for a critical drip ordered in micrograms per kilogram per minute?",
 "First, convert the bag to micrograms per milliliter. Then multiply the dose by the kilograms, then by 60. Divide that by the concentration, and you get milliliters per hour. To work backward and find the dose, multiply the milliliters per hour by the concentration. Then divide that by the kilograms times 60."
-]
+],
+"redo": {
+"9b7d519c531cee1381cdede67db1b140": 101
+}
 }

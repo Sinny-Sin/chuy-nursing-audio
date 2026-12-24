@@ -144,5 +144,8 @@
 "Confirm it with a fingerstick, then treat it if it's low.",
 "What is gluconeogenesis?",
 "It's the liver making new glucose from sources that aren't carbohydrates, like amino acids, lactate, and glycerol."
-]
+],
+"redo": {
+"bfbc2853974f6d2631de8e21330e0246": 101
+}
 }
