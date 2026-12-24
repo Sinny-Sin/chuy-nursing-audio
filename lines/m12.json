@@ -216,5 +216,10 @@
 "The client can't understand spoken words. Their speech may be fluent, but it's meaningless.",
 "What does vitamin kay do?",
 "It reverses warfarin. When a client on warfarin bleeds, it's given with fresh frozen plasma or prothrombin complex concentrate."
-]
+],
+"redo": {
+"73fea2faf427ad053d64b8494717ec0c": 101,
+"4afa2c66bfbc0e0c2a08d19c2dd4dcd4": 101,
+"eceb6ab1656effac99555590c1426f77": 101
+}
 }
