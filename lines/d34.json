@@ -105,7 +105,7 @@
 "In D K A, why do you hold the insulin drip if potassium is below 3.3?",
 "Insulin drives potassium into the cells, and could cause dangerous hypokalemia. Replace the potassium first.",
 "When is D K A resolved?",
-"When the anion gap is closed, bicarbonate is 18 or higher, and the P H is over 7.30. It's not just a normal glucose.",
+"When the anion gap is closed, bicarbonate is 18 or higher, and the P H is over seven point three zero. It's not just a normal glucose.",
 "Why do you add dextrose to the I V fluids during D K A treatment?",
 "Insulin has to keep running to clear the ketones. Dextrose prevents hypoglycemia as the glucose falls.",
 "What's the main treatment priority in H H S?",
@@ -144,8 +144,5 @@
 "Confirm it with a fingerstick, then treat it if it's low.",
 "What is gluconeogenesis?",
 "It's the liver making new glucose from sources that aren't carbohydrates, like amino acids, lactate, and glycerol."
-],
-"redo": {
-"bfbc2853974f6d2631de8e21330e0246": 101
-}
+]
 }
