@@ -137,7 +137,7 @@
 "What's the order of care for anaphylaxis?",
 "Stop the trigger. Airway and oxygen. Epinephrine. Call rapid response. Then I V fluids and vasopressors.",
 "What's the first-line drug for anaphylaxis?",
-"Epinephrine, 1 to 1,000. Check the route your course uses. The slides and Brunner say subcutaneous. A T I says I M, 0.3 to 0.5 milligrams, repeated every 5 minutes.",
+"Epinephrine, 1 to 1 thousand. Check the route your course uses. The slides and Brunner say subcutaneous. A T I says I M, 0.3 to 0.5 milligrams, repeated every 5 minutes.",
 "What's the role of antihistamines and steroids in anaphylaxis?",
 "They're add-ons only. They never replace epinephrine.",
 "How do you position a client in anaphylactic shock?",
@@ -218,8 +218,5 @@
 "It's hives: itchy, raised, pink or red wheals. Acute means less than 6 weeks, and chronic means more than 6 weeks.",
 "What is the viral set point?",
 "It's the balance between H I V levels and the immune response after acute infection. It's the long, chronic phase."
-],
-"redo": {
-"878de43e9a102d031d846a14ffd99348": 101
-}
+]
 }
