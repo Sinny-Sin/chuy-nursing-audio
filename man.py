@@ -6,7 +6,7 @@ It keeps looking for new decks every 2 minutes and stops by itself after 4 hours
 Close its window to stop it; it picks up where it left off next time.
 
   python man.py           record everything that's waiting
-  python man.py test      time 24 lines of the first deck and stop (nothing is pushed)
+  python man.py test [n]  time n lines of the first deck (24) and stop (nothing is pushed)
 """
 import ctypes, difflib, hashlib, json, os, re, subprocess, sys, time
 from pathlib import Path
@@ -59,6 +59,23 @@ m = HOME / 'asr'
 EAR = sherpa_onnx.OfflineRecognizer.from_transducer(*(str(m / f) for f in ('encoder.int8.onnx', 'decoder.int8.onnx', 'joiner.int8.onnx', 'tokens.txt')),
                                                     num_threads=6, model_type='nemo_transducer')
 VOICE = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice', device_map='cuda:0', dtype=torch.bfloat16)
+CODEC, DECODE = VOICE.model.speech_tokenizer, 0.          # turning codes into sound takes the most memory, so it's done two lines at a time
+whole = CODEC.decode
+
+
+def decode(codes):
+    global DECODE
+    t, out = time.time(), []
+    torch.cuda.empty_cache()
+    for i in range(0, len(codes), 2):
+        w, sr = whole(codes[i:i + 2])
+        out += w
+    torch.cuda.empty_cache()
+    DECODE += time.time() - t
+    return out, sr
+
+
+CODEC.decode = decode
 
 
 def hear(s):
@@ -157,12 +174,12 @@ def push():
     print('   could not upload yet, will try again:', r.stderr[-200:], flush=True)
 
 
-if sys.argv[1:] == ['test']:
+if sys.argv[1:2] == ['test']:
     d = json.loads((LINES / 'order.json').read_text('utf-8'))[0]
-    L = json.loads((LINES / 'lines' / f'{d}.json').read_text('utf-8'))['lines'][:24]
+    L = json.loads((LINES / 'lines' / f'{d}.json').read_text('utf-8'))['lines'][:int(sys.argv[2]) if len(sys.argv) > 2 else 24]
     t = time.time()
     bad = record(L, 7)
-    print('TEST', len(L), 'lines in', round(time.time() - t), 's; words off in', len(bad), '; peak graphics memory', round(torch.cuda.max_memory_allocated() / 1e9, 1), 'GB')
+    print('TEST', len(L), 'lines in', round(time.time() - t), 's, of which', round(DECODE), 's turning codes into sound; words off in', len(bad), '; peak graphics memory', round(torch.cuda.max_memory_allocated() / 1e9, 1), 'GB')
     sys.exit()
 
 if os.name == 'nt':
