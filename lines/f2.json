@@ -1,0 +1,30 @@
+{
+"lines": [
+"In dosage calculation, how do you round tablets?",
+"To the nearest half tablet. So 1.2 becomes 1 tablet, and 1.45 becomes 1.5 tablets.",
+"In dosage calculation, how do you round liquids?",
+"Under 1 milliliter, round to the nearest hundredth. So 0.376 becomes 0.38 milliliters. For 1 milliliter or more, round to the nearest tenth. So 1.57 becomes 1.6 milliliters.",
+"How do you round drops, units, and I V rates?",
+"Drops and units go to a whole number. So 16.66 becomes 17 drops. Milliliters per hour, including critical drips, go to the nearest tenth. So 62.54 becomes 62.5.",
+"In a dosage calculation, when do you round?",
+"Only at the end. The one exception is changing pounds to kilograms. Divide by 2.2, and round to the tenth right away. So 120 pounds becomes 54.5 kilograms.",
+"How do you do the basic unit conversions for dosage calculation?",
+"Micrograms, milligrams, grams, and kilograms are each 1,000 apart, so multiply or divide by 1,000 for each step. It's the same for milliliters and liters. Pounds divided by 2.2 gives kilograms. Hours times 60 gives minutes.",
+"What are the formulas for tablets and liquids?",
+"For tablets, divide what's ordered by what you have. For liquids, divide what's ordered by what you have, then multiply by the volume of what you have. That gives you milliliters.",
+"What's the formula for an I V pump rate?",
+"Milliliters divided by hours gives milliliters per hour. For example, take 1,000 milliliters over 480 minutes. That's 8 hours, so the rate is 125 milliliters per hour.",
+"What's the formula for a gravity drip rate?",
+"Divide the milliliters by the minutes, then multiply by the drop factor. That gives drops per minute. For example, take 1,000 milliliters over 8 hours, with a drop factor of 15. Divide 1,000 by 480, then multiply by 15. That's 31 drops per minute.",
+"What's the drop-factor shortcut for drip rates?",
+"First find the constant, which is 60 divided by the drop factor. A drop factor of 10 gives 6, 15 gives 4, 20 gives 3, and 60 gives 1. Then divide the milliliters per hour by the constant to get drops per minute. With microdrip tubing, which is 60, the drops per minute equal the milliliters per hour.",
+"How do you find the amount of drug in an I V fluid?",
+"Divide the percent by 100, then multiply by the milliliters. That gives you grams. For example, 1,000 milliliters of D 5 W holds 50 grams of dextrose.",
+"How do you calculate a weight-based dose and check the safe range?",
+"Multiply the kilograms by the dose per kilogram. For a safe range, compare the total daily ordered dose with the minimum and maximum per day. If it's over the maximum, hold it and call the prescriber.",
+"How do you find the pump rate when a titration is ordered in milligrams per hour?",
+"Divide the ordered amount per hour by what you have, then multiply by the volume. That gives milliliters per hour. For example, the order is 40 milligrams per hour, and you have 400 milligrams in 250 milliliters. The rate is 25 milliliters per hour.",
+"How do you find the pump rate for a critical drip ordered in micrograms per kilogram per minute?",
+"First, convert the bag to micrograms per milliliter. Then multiply the dose by the kilograms, then by 60. Divide that by the concentration, and you get milliliters per hour. To work backward and find the dose, multiply the milliliters per hour by the concentration. Then divide that by the kilograms times 60."
+]
+}
