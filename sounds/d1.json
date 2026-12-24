@@ -1,0 +1,602 @@
+[
+[
+"Which electrolytes live mainly outside the cells, and which live inside?",
+"wˌɪtʃ ᵻlˈɛktɹəlˌaɪts lˈaɪv mˈeɪnli aʊtsˈaɪd ðə sˈɛlz, ænd wˌɪtʃ lˈɪv ɪnsˈaɪd?"
+],
+[
+"Outside the cells, it's sodium, the main cation, and chloride. Inside the cells, it's potassium, the main cation, plus magnesium and phosphate.",
+"aʊtsˈaɪd ðə sˈɛlz, ɪts sˈoʊdiəm, ðə mˈeɪn kˈæɾaɪən, ænd klˈɔːɹaɪd. ɪnsˈaɪd ðə sˈɛlz, ɪts pətˈæsiəm, ðə mˈeɪn kˈæɾaɪən, plˈʌs mæɡnˈiːziəm ænd fˈɑːsfeɪt."
+],
+[
+"Why does water follow sodium?",
+"wˌaɪ dˈʌz wˈɔːɾɚ fˈɑːloʊ sˈoʊdiəm?"
+],
+[
+"Because sodium sets serum osmolality. Water moves toward the higher sodium concentration, so sodium changes shift fluid into or out of cells. Brain cells swell when sodium is low, and shrink when it's high.",
+"bɪkˈʌz sˈoʊdiəm sˈɛts sˈɛɹəm ˌɑːzməlˈælᵻɾi. wˈɔːɾɚ mˈuːvz təwˈɔːɹd ðə hˈaɪɚ sˈoʊdiəm kˌɑːnsəntɹˈeɪʃən, sˌoʊ sˈoʊdiəm tʃˈeɪndʒᵻz ʃˈɪft flˈuːɪd ˌɪntʊ ɔːɹ ˌaʊɾəv sˈɛlz. bɹˈeɪn sˈɛlz swˈɛl wɛn sˈoʊdiəm ɪz lˈoʊ, ænd ʃɹˈɪŋk wɛn ɪts hˈaɪ."
+],
+[
+"Which two electrolytes move in opposite directions?",
+"wˌɪtʃ tˈuː ᵻlˈɛktɹəlˌaɪts mˈuːv ɪn ˈɑːpəzˌɪt dᵻɹˈɛkʃənz?"
+],
+[
+"Calcium and phosphorus. When one rises, the other falls.",
+"kˈælsiəm ænd fˈɑːsfɔːɹəs. wˌɛn wˈʌn ɹˈaɪzᵻz, ðɪ ˈʌðɚ fˈɔːlz."
+],
+[
+"Which electrolytes tend to move together?",
+"wˌɪtʃ ᵻlˈɛktɹəlˌaɪts tˈɛnd tə mˈuːv təɡˈɛðɚ?"
+],
+[
+"Calcium and magnesium, because low magnesium keeps calcium low. And potassium with magnesium, because low magnesium makes low potassium hard to correct.",
+"kˈælsiəm ænd mæɡnˈiːziəm, bɪkˈʌz lˈoʊ mæɡnˈiːziəm kˈiːps kˈælsiəm lˈoʊ. ænd pətˈæsiəm wɪð mæɡnˈiːziəm, bɪkˈʌz lˈoʊ mæɡnˈiːziəm mˌeɪks lˈoʊ pətˈæsiəm hˈɑːɹd tə kɚɹˈɛkt."
+],
+[
+"Which two electrolyte imbalances make nerves and muscles excitable?",
+"wˌɪtʃ tˈuː ᵻlˈɛktɹəlˌaɪt ɪmbˈælənsᵻz mˌeɪk nˈɜːvz ænd mˈʌsəlz ɛksˈaɪɾəbəl?"
+],
+[
+"Low calcium and low magnesium. You'll see tingling, tetany, Chvostek and Trousseau signs, hyperreflexia, and seizures.",
+"lˈoʊ kˈælsiəm ænd lˈoʊ mæɡnˈiːziəm. juːl sˈiː tˈɪŋɡəlɪŋ, tˈɛtəni, sˌiːˈeɪtʃvˈɑːstɛk ænd tɹˈaʊsoʊ sˈaɪnz, hˌaɪpɚɹiːflˈɛksiə, ænd sˈiːʒɚz."
+],
+[
+"Which two electrolyte imbalances depress nerves and muscles?",
+"wˌɪtʃ tˈuː ᵻlˈɛktɹəlˌaɪt ɪmbˈælənsᵻz dᵻpɹˈɛs nˈɜːvz ænd mˈʌsəlz?"
+],
+[
+"High calcium and high magnesium. You'll see weakness, decreased reflexes, lethargy, and constipation.",
+"hˈaɪ kˈælsiəm ænd hˈaɪ mæɡnˈiːziəm. juːl sˈiː wˈiːknəs, dˈiːkɹiːst ɹˈiːflɛksᵻz, lˈɛθɚdʒi, ænd kˌɑːnstɪpˈeɪʃən."
+],
+[
+"How does acid-base status shift potassium?",
+"hˌaʊ dˈʌz ˈæsɪdbˈeɪs stˈæɾəs ʃˈɪft pətˈæsiəm?"
+],
+[
+"Acidosis pushes potassium out of the cells, so serum potassium goes up. Alkalosis and insulin drive potassium into the cells, so serum potassium goes down.",
+"ɐsɪdˈoʊsɪs pˈʊʃᵻz pətˈæsiəm ˌaʊɾəv ðə sˈɛlz, sˌoʊ sˈɛɹəm pətˈæsiəm ɡoʊz ˈʌp. ˌælkɐlˈoʊsɪs ænd ˈɪnsəlˌɪn dɹˈaɪv pətˈæsiəm ˌɪntʊ ðə sˈɛlz, sˌoʊ sˈɛɹəm pətˈæsiəm ɡoʊz dˈaʊn."
+],
+[
+"A stable client has a surprisingly high potassium. What's the first thing to rule out?",
+"ɐ stˈeɪbəl klˈaɪənt hɐz ɐ sɚpɹˈaɪzɪŋli hˈaɪ pətˈæsiəm. wˌʌts ðə fˈɜːst θˈɪŋ tə ɹˈuːl ˈaʊt?"
+],
+[
+"A hemolyzed sample. Redraw it before treating, if the client has no E C G changes.",
+"ɐ hˈiːməlˌaɪzd sˈæmpəl. ɹiːdɹˈɔː ɪt bᵻfˌɔːɹ tɹˈiːɾɪŋ, ɪf ðə klˈaɪənt hɐz nˈoʊ ˈiː sˈiː dʒˈiː tʃˈeɪndʒᵻz."
+],
+[
+"What's a normal serum sodium?",
+"wˌʌts ɐ nˈɔːɹməl sˈɛɹəm sˈoʊdiəm?"
+],
+[
+"135 to 145.",
+"wˈʌnhˈʌndɹɪd θˈɜːɾi fˈaɪv tə wˈʌnhˈʌndɹɪd fˈɔːɹɾi fˈaɪv."
+],
+[
+"Which hormones regulate sodium and water?",
+"wˌɪtʃ hˈɔːɹmoʊnz ɹˈɛɡjʊlˌeɪt sˈoʊdiəm ænd wˈɔːɾɚ?"
+],
+[
+"Aldosterone keeps sodium and water. A D H keeps free water. And natriuretic peptides excrete sodium.",
+"ɔːldˈɑːstɚɹˌoʊn kˈiːps sˈoʊdiəm ænd wˈɔːɾɚ. ɐ dˈiː ˈeɪtʃ kˈiːps fɹˈiː wˈɔːɾɚ. ænd nˌætɹɪjuːɹˈɛɾɪk pˈɛptaɪdz ɛkskɹˈiːt sˈoʊdiəm."
+],
+[
+"What are the main signs of hyponatremia?",
+"wˌʌt ɑːɹ ðə mˈeɪn sˈaɪnz ʌv hˌaɪpoʊnætɹˈiːmiə?"
+],
+[
+"They're mostly neurologic, from brain swelling. Headache, confusion, lethargy, nausea, muscle cramps, seizures, and coma.",
+"ðeɪɚ mˈoʊstli nˌʊɹɹəlˈɑːdʒɪk, fɹʌm bɹˈeɪn swˈɛlɪŋ. hˈɛdeɪk, kənfjˈuːʒən, lˈɛθɚdʒi, nˈɔːsɪə, mˈʌsəl kɹˈæmps, sˈiːʒɚz, ænd kˈoʊmə."
+],
+[
+"What are the common causes of hyponatremia?",
+"wˌʌt ɑːɹ ðə kˈɑːmən kˈɔːzᵻz ʌv hˌaɪpoʊnætɹˈiːmiə?"
+],
+[
+"S I A D H, thiazide diuretics, and vomiting or diarrhea. Too much water, or hypotonic I V fluids. Also heart failure and adrenal insufficiency.",
+"ˈɛs aɪ ɐ dˈiː ˈeɪtʃ, θˈaɪəzˌaɪd dˌɪjuːɹˈɛɾɪks, ænd vˈɑːmɪɾɪŋ ɔːɹ dˌaɪɚɹˈiə. tˈuː mʌtʃ wˈɔːɾɚ, ɔːɹ hˌaɪpoʊtˈɑːnɪk aɪ vˈiː flˈuːɪdz. ˈɔːlsoʊ hˈɑːɹt fˈeɪlɪɹ ænd ɐdɹˈiːnəl ɪnsəfˈɪʃənsi."
+],
+[
+"What's the nursing care for dilutional hyponatremia, like in S I A D H?",
+"wˌʌts ðə nˈɜːsɪŋ kˈɛɹ fɔːɹ daɪlˈuːʃənəl hˌaɪpoʊnætɹˈiːmiə, lˈaɪk ɪn ˈɛs aɪ ɐ dˈiː ˈeɪtʃ?"
+],
+[
+"Fluid restriction, daily weights, intake and output, neuro checks, and seizure precautions. For severe neuro symptoms, give hypertonic 3 percent saline slowly, in the I C U.",
+"flˈuːɪd ɹᵻstɹˈɪkʃən, dˈeɪli wˈeɪts, ˈɪnteɪk ænd ˈaʊtpʊt, nˈʊɹoʊ tʃˈɛks, ænd sˈiːʒɚ pɹɪkˈɔːʃənz. fɔːɹ sᵻvˈɪɹ nˈʊɹoʊ sˈɪmptəmz, ɡˈɪv hˌaɪpɚtˈɑːnɪk θɹˈiː pɚsˈɛnt sˈeɪliːn slˈoʊli, ɪnðɪ aɪ sˈiː jˈuː."
+],
+[
+"Why does sodium have to be corrected slowly?",
+"wˌaɪ dˈʌz sˈoʊdiəm hæv təbi kɚɹˈɛktᵻd slˈoʊli?"
+],
+[
+"Correcting low sodium too fast can cause osmotic demyelination. Correcting high sodium too fast causes cerebral edema.",
+"kɚɹˈɛktɪŋ lˈoʊ sˈoʊdiəm tˈuː fˈæst kæn kˈɔːz ɑːzmˈɑːɾɪk dˌiːmˌaɪɪlᵻnˈeɪʃən. kɚɹˈɛktɪŋ hˈaɪ sˈoʊdiəm tˈuː fˈæst kˈɔːzᵻz sɚɹˈiːbɹəl ˈɛdᵻmə."
+],
+[
+"What are the main signs of hypernatremia?",
+"wˌʌt ɑːɹ ðə mˈeɪn sˈaɪnz ʌv hˌaɪpɚnætɹˈiːmiə?"
+],
+[
+"Intense thirst, and dry, sticky mucous membranes. Restlessness, agitation, and confusion. Also fever and seizures.",
+"ɪntˈɛns θˈɜːst, ænd dɹˈaɪ, stˈɪki mjˈuːkəs mˈɛmbɹeɪnz. ɹˈɛstləsnəs, ˌædʒɪtˈeɪʃən, ænd kənfjˈuːʒən. ˈɔːlsoʊ fˈiːvɚ ænd sˈiːʒɚz."
+],
+[
+"What are the common causes of hypernatremia?",
+"wˌʌt ɑːɹ ðə kˈɑːmən kˈɔːzᵻz ʌv hˌaɪpɚnætɹˈiːmiə?"
+],
+[
+"Water loss, from fever, diarrhea, or burns. Diabetes insipidus. Poor water intake, especially in older adults. Tube feedings without free water, and hypertonic saline.",
+"wˈɔːɾɚ lˈɔs, fɹʌm fˈiːvɚ, dˌaɪɚɹˈiə, ɔːɹ bˈɜːnz. dˌaɪəbˈiːɾiːz ɪnsˈɪpɪdəs. pˈʊɹ wˈɔːɾɚɹ ˈɪnteɪk, ɪspˈɛʃəli ɪn ˈoʊldɚɹ ɐdˈʌlts. tˈuːb fˈiːdɪŋz wɪðˌaʊt fɹˈiː wˈɔːɾɚ, ænd hˌaɪpɚtˈɑːnɪk sˈeɪliːn."
+],
+[
+"What's the nursing care for hypernatremia?",
+"wˌʌts ðə nˈɜːsɪŋ kˈɛɹ fɔːɹ hˌaɪpɚnætɹˈiːmiə?"
+],
+[
+"Replace water gradually, with hypotonic fluids or free-water flushes. Restrict sodium, monitor neuro status, give mouth care, and keep the client safe.",
+"ɹᵻplˈeɪs wˈɔːɾɚ ɡɹˈædʒuːəli, wɪð hˌaɪpoʊtˈɑːnɪk flˈuːɪdz ɔːɹ fɹˈiːwˈɔːɾɚ flˈʌʃᵻz. ɹᵻstɹˈɪkt sˈoʊdiəm, mˈɑːnɪɾɚ nˈʊɹoʊ stˈæɾəs, ɡˈɪv mˈaʊθ kˈɛɹ, ænd kˈiːp ðə klˈaɪənt sˈeɪf."
+],
+[
+"Which foods are high in sodium and should be limited?",
+"wˌɪtʃ fˈuːdz ɑːɹ hˈaɪ ɪn sˈoʊdiəm ænd ʃˌʊd biː lˈɪmɪɾᵻd?"
+],
+[
+"Processed and canned foods, deli meats, pickles, chips, soy sauce, fast food, and frozen meals.",
+"pɹˈɑːsɛst ænd kˈænd fˈuːdz, dˈɛli mˈiːts, pˈɪkəlz, tʃˈɪps, sˈɔɪ sˈɔːs, fˈæst fˈuːd, ænd fɹˈoʊzən mˈiːlz."
+],
+[
+"Which client is most at risk for hyponatremia from I V fluids?",
+"wˌɪtʃ klˈaɪənt ɪz mˈoʊst æt ɹˈɪsk fɔːɹ hˌaɪpoʊnætɹˈiːmiə fɹʌm aɪ vˈiː flˈuːɪdz?"
+],
+[
+"One who's getting large volumes of hypotonic fluid, like D 5 W, or a post-op client with high A D H. Watch for headache and confusion.",
+"wˈʌn hˌuːz ɡˌɛɾɪŋ lˈɑːɹdʒ vˈɑːljuːmz ʌv hˌaɪpoʊtˈɑːnɪk flˈuːɪd, lˈaɪk dˈiː fˈaɪv dˈʌbəljˌuː, ɔːɹ ɐ pˈoʊstˈɑːp klˈaɪənt wɪð hˈaɪ ɐ dˈiː ˈeɪtʃ. wˈɑːtʃ fɔːɹ hˈɛdeɪk ænd kənfjˈuːʒən."
+],
+[
+"How do the urine findings differ in S I A D H and diabetes insipidus?",
+"hˌaʊ dˈuː ðə jˈʊɹɹɪn fˈaɪndɪŋz dˈɪfɚɹ ɪn ˈɛs aɪ ɐ dˈiː ˈeɪtʃ ænd dˌaɪəbˈiːɾiːz ɪnsˈɪpɪdəs?"
+],
+[
+"In S I A D H, there's a small amount of concentrated urine, and serum sodium is low. In diabetes insipidus, there's a huge amount of dilute urine, and serum sodium is high.",
+"ɪn ˈɛs aɪ ɐ dˈiː ˈeɪtʃ, ðɛɹz ɐ smˈɔːl ɐmˈaʊnt ʌv kˈɑːnsəntɹˌeɪɾᵻd jˈʊɹɹɪn, ænd sˈɛɹəm sˈoʊdiəm ɪz lˈoʊ. ɪn dˌaɪəbˈiːɾiːz ɪnsˈɪpɪdəs, ðɛɹz ɐ hjˈuːdʒ ɐmˈaʊnt ʌv daɪlˈuːt jˈʊɹɹɪn, ænd sˈɛɹəm sˈoʊdiəm ɪz hˈaɪ."
+],
+[
+"What's a normal serum potassium?",
+"wˌʌts ɐ nˈɔːɹməl sˈɛɹəm pətˈæsiəm?"
+],
+[
+"3.5 to 5.0.",
+"θɹˈiː pɔɪnt fˈaɪv tə fˈaɪv pɔɪnt zˈiəɹoʊ."
+],
+[
+"Why is potassium critical?",
+"wˌaɪ ɪz pətˈæsiəm kɹˈɪɾɪkəl?"
+],
+[
+"It sets the resting membrane potential, so it controls heart rhythm and muscle contraction. Even small changes cause dysrhythmias.",
+"ɪt sˈɛts ðə ɹˈɛstɪŋ mˈɛmbɹeɪn pətˈɛnʃəl, sˌoʊ ɪt kəntɹˈoʊlz hˈɑːɹt ɹˈɪðəm ænd mˈʌsəl kəntɹˈækʃən. ˈiːvən smˈɔːl tʃˈeɪndʒᵻz kˈɔːz dɪsɹˈɪðmiəz."
+],
+[
+"What E C G changes do you see in hypokalemia?",
+"wˌʌt ˈiː sˈiː dʒˈiː tʃˈeɪndʒᵻz dˈuː juː sˈiː ɪn hˌaɪpoʊkeɪlˈiːmiə?"
+],
+[
+"Flat or inverted T waves, S T depression, a prominent U wave, and P V Cs.",
+"flˈæt ɔːɹ ɪnvˈɜːɾᵻd tˈiː wˈeɪvz, ˈɛs tˈiː dᵻpɹˈɛʃən, ɐ pɹˈɑːmɪnənt jˈuː wˈeɪv, ænd pˈiː vˈiː sˌiːˈɛs."
+],
+[
+"What E C G changes do you see in hyperkalemia?",
+"wˌʌt ˈiː sˈiː dʒˈiː tʃˈeɪndʒᵻz dˈuː juː sˈiː ɪn hˌaɪpɚkeɪlˈiːmiə?"
+],
+[
+"Tall, peaked T waves, a wide Q R S, and flat P waves. Then a sine wave, which leads to V-fib or asystole.",
+"tˈɔːl, pˈiːkt tˈiː wˈeɪvz, ɐ wˈaɪd kjˈuː ˈɑːɹ ˈɛs, ænd flˈæt pˈiː wˈeɪvz. ðˈɛn ɐ sˈaɪn wˈeɪv, wˌɪtʃ lˈiːdz tə vˈiːfˈɪb ɔːɹ ɐsˈɪstoʊl."
+],
+[
+"What are the signs of hypokalemia?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv hˌaɪpoʊkeɪlˈiːmiə?"
+],
+[
+"Muscle weakness and leg cramps. Decreased bowel sounds, or an ileus. Shallow respirations, fatigue, polyuria, and dysrhythmias.",
+"mˈʌsəl wˈiːknəs ænd lˈɛɡ kɹˈæmps. dˈiːkɹiːst bˈaʊəl sˈaʊndz, ɔːɹ ɐn ˈɪlɪəs. ʃˈæloʊ ɹˌɛspᵻɹˈeɪʃənz, fɐtˈiːɡ, pˌɑːlɪjˈuːɹiə, ænd dɪsɹˈɪðmiəz."
+],
+[
+"What are the signs of hyperkalemia?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv hˌaɪpɚkeɪlˈiːmiə?"
+],
+[
+"Early on, twitching, cramps, and diarrhea. Then muscle weakness that leads to flaccid paralysis. Also bradycardia and dysrhythmias.",
+"ˈɜːli ˈɔn, twˈɪtʃɪŋ, kɹˈæmps, ænd dˌaɪɚɹˈiə. ðˈɛn mˈʌsəl wˈiːknəs ðæt lˈiːdz tə flˈæsɪd pɚɹˈæləsˌɪs. ˈɔːlsoʊ bɹˌædɪkˈɑːɹdiə ænd dɪsɹˈɪðmiəz."
+],
+[
+"What are the common causes of hypokalemia?",
+"wˌʌt ɑːɹ ðə kˈɑːmən kˈɔːzᵻz ʌv hˌaɪpoʊkeɪlˈiːmiə?"
+],
+[
+"Loop and thiazide diuretics, vomiting, N G suction, and diarrhea. Also insulin, alkalosis, low magnesium, and corticosteroids.",
+"lˈuːp ænd θˈaɪəzˌaɪd dˌɪjuːɹˈɛɾɪks, vˈɑːmɪɾɪŋ, ˈɛn dʒˈiː sˈʌkʃən, ænd dˌaɪɚɹˈiə. ˈɔːlsoʊ ˈɪnsəlˌɪn, ˌælkɐlˈoʊsɪs, lˈoʊ mæɡnˈiːziəm, ænd kˈɔːɹɾɪkˌɔstɚɹˌɔɪdz."
+],
+[
+"What are the common causes of hyperkalemia?",
+"wˌʌt ɑːɹ ðə kˈɑːmən kˈɔːzᵻz ʌv hˌaɪpɚkeɪlˈiːmiə?"
+],
+[
+"Kidney failure. Potassium-sparing diuretics, like spironolactone, and ace inhibitors or A R Bs. Also acidosis, crush injuries and burns, and salt substitutes.",
+"kˈɪdni fˈeɪlɪɹ. pətˈæsiəmspˈɛɹɪŋ dˌɪjuːɹˈɛɾɪks, lˈaɪk spˈaɪɚnəlˌæktoʊn, ænd ˈeɪs ɪnhˈɪbɪɾɚz ɔːɹ ɐ ˈɑːɹ bˌiːˈɛs. ˈɔːlsoʊ ɐsɪdˈoʊsɪs, kɹˈʌʃ ˈɪndʒɚɹiz ænd bˈɜːnz, ænd sˈɔlt sˈʌbstɪtˌuːts."
+],
+[
+"What are the safety rules for I V potassium?",
+"wˌʌt ɑːɹ ðə sˈeɪfti ɹˈuːlz fɔːɹ aɪ vˈiː pətˈæsiəm?"
+],
+[
+"Never give it I V push or I M. It's always diluted, and always on a pump, usually at 10 milliequivalents per hour or less in a peripheral line. Confirm urine output is at least 30 milliliters per hour first. Stop if the site burns or swells.",
+"nˈɛvɚ ɡˈɪv ɪɾ aɪ vˈiː pˈʊʃ ɔːɹ aɪ ˈɛm. ɪts ˈɔːlweɪz daɪlˈuːɾᵻd, ænd ˈɔːlweɪz ˌɔn ɐ pˈʌmp, jˈuːʒuːəli æt tˈɛn mˈɪlɪɪkwˌɪvələnts pɜːɹ ˈaʊɚ ɔːɹ lˈɛs ɪn ɐ pɚɹˈɪfɚɹəl lˈaɪn. kənfˈɜːm jˈʊɹɹɪn ˈaʊtpʊt ɪz æt lˈiːst θˈɜːɾi mˈɪlɪlˌɪɾɚz pɜːɹ ˈaʊɚ fˈɜːst. stˈɑːp ɪf ðə sˈaɪt bˈɜːnz ɔːɹ swˈɛlz."
+],
+[
+"What do you teach a client taking oral potassium?",
+"wˌʌt dˈuː juː tˈiːtʃ ɐ klˈaɪənt tˈeɪkɪŋ ˈɔːɹəl pətˈæsiəm?"
+],
+[
+"Take it with food and a full glass of water. Swallow it whole, and don't crush extended-release tablets. Report G I pain or black stools.",
+"tˈeɪk ɪt wɪð fˈuːd ænd ɐ fˈʊl ɡlˈæs ʌv wˈɔːɾɚ. swˈɔloʊ ɪt hˈoʊl, ænd dˈoʊnt kɹˈʌʃ ɛkstˈɛndᵻdɹᵻlˈiːs tˈæbləts. ɹᵻpˈɔːɹt dʒˈiː aɪ pˈeɪn ɔːɹ blˈæk stˈuːlz."
+],
+[
+"What's the order of emergency treatment for severe hyperkalemia?",
+"wˌʌts ðɪ ˈɔːɹdɚɹ ʌv ɪmˈɜːdʒənsi tɹˈiːtmənt fɔːɹ sᵻvˈɪɹ hˌaɪpɚkeɪlˈiːmiə?"
+],
+[
+"First, protect the heart with I V calcium gluconate. Next, shift potassium into the cells with I V regular insulin and dextrose, albuterol, and bicarbonate. Then remove potassium with Kayexalate or patiromer, a loop diuretic, or dialysis.",
+"fˈɜːst, pɹətˈɛkt ðə hˈɑːɹt wɪð aɪ vˈiː kˈælsiəm ɡlˈuːkənˌeɪt. nˈɛkst, ʃˈɪft pətˈæsiəm ˌɪntʊ ðə sˈɛlz wɪð aɪ vˈiː ɹˈɛɡjʊlɚɹ ˈɪnsəlˌɪn ænd dˈɛkstɹoʊz, ˈælbjuːɾɚɹˌɑːl, ænd baɪkˈɑːɹbənˌeɪt. ðˈɛn ɹᵻmˈuːv pətˈæsiəm wɪð kˈeɪɪksˌæleɪt ɔːɹ pˈæɾɪɹəmɚ, ɐ lˈuːp dˌɪjuːɹˈɛɾɪk, ɔːɹ daɪˈæləsˌɪs."
+],
+[
+"Why is hypokalemia dangerous with digoxin?",
+"wˌaɪ ɪz hˌaɪpoʊkeɪlˈiːmiə dˈeɪndʒɚɹəs wɪð dˈɪɡəksˌɪn?"
+],
+[
+"Low potassium increases digoxin toxicity. That means bradycardia, dysrhythmias, nausea, and vision changes.",
+"lˈoʊ pətˈæsiəm ˈɪŋkɹiːsᵻz dˈɪɡəksˌɪn tɑːksˈɪsᵻɾi. ðæt mˈiːnz bɹˌædɪkˈɑːɹdiə, dɪsɹˈɪðmiəz, nˈɔːsɪə, ænd vˈɪʒən tʃˈeɪndʒᵻz."
+],
+[
+"Which foods are high in potassium?",
+"wˌɪtʃ fˈuːdz ɑːɹ hˈaɪ ɪn pətˈæsiəm?"
+],
+[
+"Bananas, oranges, potatoes, tomatoes, spinach, and avocados. Also dried fruit, beans, and salt substitutes.",
+"bɐnˈænəz, ˈɔɹɪndʒᵻz, pətˈeɪɾoʊz, təmˈeɪɾoʊz, spˈɪnɪtʃ, ænd ˌævəkˈɑːdoʊz. ˈɔːlsoʊ dɹˈaɪd fɹˈuːt, bˈiːnz, ænd sˈɔlt sˈʌbstɪtˌuːts."
+],
+[
+"What must you check after giving I V insulin and dextrose for hyperkalemia?",
+"wˌʌt mˈʌst juː tʃˈɛk ˈæftɚ ɡˈɪvɪŋ aɪ vˈiː ˈɪnsəlˌɪn ænd dˈɛkstɹoʊz fɔːɹ hˌaɪpɚkeɪlˈiːmiə?"
+],
+[
+"Blood glucose, because of the hypoglycemia risk, and a repeat potassium. Keep the client on the cardiac monitor.",
+"blˈʌd ɡlˈuːkoʊs, bɪkˈʌz ʌvðə hˌaɪpoʊɡlaɪsˈiːmiə ɹˈɪsk, ænd ɐ ɹᵻpˈiːt pətˈæsiəm. kˈiːp ðə klˈaɪənt ɔnðə kˈɑːɹdiˌæk mˈɑːnɪɾɚ."
+],
+[
+"What's a normal serum calcium?",
+"wˌʌts ɐ nˈɔːɹməl sˈɛɹəm kˈælsiəm?"
+],
+[
+"A T I says about 9 to 10.5. Your sources range slightly. Ionized calcium is the true active form.",
+"ɐ tˈiː aɪ sˈɛz ɐbˌaʊt nˈaɪn tə tˈɛn pɔɪnt fˈaɪv. jʊɹ sˈɔːɹsᵻz ɹˈeɪndʒ slˈaɪtli. ˈaɪənˌaɪzd kˈælsiəm ɪz ðə tɹˈuː ˈæktɪv fˈɔːɹm."
+],
+[
+"What does calcium do?",
+"wˌʌt dˈʌz kˈælsiəm dˈuː?"
+],
+[
+"It builds bones and teeth, helps blood clot, and sets the nerve impulse threshold. It also makes muscles contract, including the heart.",
+"ɪt bˈɪldz bˈoʊnz ænd tˈiːθ, hˈɛlps blˈʌd klˈɑːt, ænd sˈɛts ðə nˈɜːv ˈɪmpʌls θɹˈɛʃoʊld. ɪɾ ˈɔːlsoʊ mˌeɪks mˈʌsəlz kˈɑːntɹækt, ɪŋklˈuːdɪŋ ðə hˈɑːɹt."
+],
+[
+"What is the Chvostek sign?",
+"wˌʌt ɪz ðə sˌiːˈeɪtʃvˈɑːstɛk sˈaɪn?"
+],
+[
+"You tap the facial nerve in front of the ear, and the facial muscles twitch. It's a sign of hypocalcemia, or low magnesium.",
+"juː tˈæp ðə fˈeɪʃəl nˈɜːv ɪn fɹˈʌnt ʌvðɪ ˈɪɹ, ænd ðə fˈeɪʃəl mˈʌsəlz twˈɪtʃ. ɪts ɐ sˈaɪn ʌv hˌaɪpoʊkælsˈiːmiə, ɔːɹ lˈoʊ mæɡnˈiːziəm."
+],
+[
+"What is the Trousseau sign?",
+"wˌʌt ɪz ðə tɹˈaʊsoʊ sˈaɪn?"
+],
+[
+"You inflate a blood pressure cuff above the systolic for about 3 minutes, and you get a carpal spasm. It's a sign of hypocalcemia.",
+"juː ɪnflˈeɪt ɐ blˈʌd pɹˈɛʃɚ kˈʌf əbˌʌv ðə sɪstˈɑːlɪk fɔːɹ ɐbˌaʊt θɹˈiː mˈɪnɪts, ænd juː ɡɛt ɐ kˈɑːɹpəl spˈæzəm. ɪts ɐ sˈaɪn ʌv hˌaɪpoʊkælsˈiːmiə."
+],
+[
+"What are the signs of hypocalcemia?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv hˌaɪpoʊkælsˈiːmiə?"
+],
+[
+"Tingling around the mouth and in the fingers, muscle cramps, and tetany. Chvostek and Trousseau signs, hyperreflexia, and seizures. Also laryngospasm or stridor, and a prolonged Q T.",
+"tˈɪŋɡəlɪŋ ɚɹˈaʊnd ðə mˈaʊθ ænd ɪnðə fˈɪŋɡɚz, mˈʌsəl kɹˈæmps, ænd tˈɛtəni. sˌiːˈeɪtʃvˈɑːstɛk ænd tɹˈaʊsoʊ sˈaɪnz, hˌaɪpɚɹiːflˈɛksiə, ænd sˈiːʒɚz. ˈɔːlsoʊ lˈæɹɪŋɡˌɑːspæzəm ɔːɹ stɹˈɪdɔːɹ, ænd ɐ pɹəlˈɔŋd kjˈuː tˈiː."
+],
+[
+"What are the signs of hypercalcemia?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv hˌaɪpɚkælsˈiːmiə?"
+],
+[
+"Muscle weakness, decreased reflexes, constipation, and nausea. Confusion and lethargy. Also kidney stones, polyuria, and a shortened Q T.",
+"mˈʌsəl wˈiːknəs, dˈiːkɹiːst ɹˈiːflɛksᵻz, kˌɑːnstɪpˈeɪʃən, ænd nˈɔːsɪə. kənfjˈuːʒən ænd lˈɛθɚdʒi. ˈɔːlsoʊ kˈɪdni stˈoʊnz, pˌɑːlɪjˈuːɹiə, ænd ɐ ʃˈɔːɹʔnd kjˈuː tˈiː."
+],
+[
+"What are the common causes of hypocalcemia?",
+"wˌʌt ɑːɹ ðə kˈɑːmən kˈɔːzᵻz ʌv hˌaɪpoʊkælsˈiːmiə?"
+],
+[
+"Thyroid or parathyroid surgery, chronic kidney disease, and acute pancreatitis. Low magnesium, alkalosis, and vitamin D deficiency. Also a massive transfusion of citrated blood.",
+"θˈaɪɹɔɪd ɔːɹ pˈæɹəθˌɪɹɔɪd sˈɜːdʒɚɹi, kɹˈɑːnɪk kˈɪdni dɪzˈiːz, ænd ɐkjˈuːt pˌæŋkɹiːˈeɪtˈaɪɾɪs. lˈoʊ mæɡnˈiːziəm, ˌælkɐlˈoʊsɪs, ænd vˈaɪɾəmɪn dˈiː dᵻfˈɪʃənsi. ˈɔːlsoʊ ɐ mˈæsɪv tɹænsfjˈuːʒən ʌv sˈɪtɹeɪɾᵻd blˈʌd."
+],
+[
+"What are the common causes of hypercalcemia?",
+"wˌʌt ɑːɹ ðə kˈɑːmən kˈɔːzᵻz ʌv hˌaɪpɚkælsˈiːmiə?"
+],
+[
+"Cancer with bone metastases, hyperparathyroidism, and prolonged immobility. Also thiazide diuretics, and too much vitamin D or calcium antacids.",
+"kˈænsɚ wɪð bˈoʊn mˌɛɾəstˈeɪsᵻz, hˌaɪpɚpˈæɹəθˌɪɹɔɪdˌɪzəm, ænd pɹəlˈɔŋd ɪmˌoʊbˈɪlᵻɾi. ˈɔːlsoʊ θˈaɪəzˌaɪd dˌɪjuːɹˈɛɾɪks, ænd tˈuː mʌtʃ vˈaɪɾəmɪn dˈiː ɔːɹ kˈælsiəm æntˈæsɪdz."
+],
+[
+"After a thyroidectomy, your client has tingling lips and stridor. What's the priority?",
+"ˈæftɚɹ ɐ θˌaɪɹɔɪdˈɛktəmi, jʊɹ klˈaɪənt hɐz tˈɪŋɡəlɪŋ lˈɪps ænd stɹˈɪdɔːɹ. wˌʌts ðə pɹaɪˈɔːɹᵻɾi?"
+],
+[
+"Airway first, because this is laryngospasm. Call rapid response, and expect I V calcium gluconate. Keep a trach tray and calcium at the bedside.",
+"ˈɛɹweɪ fˈɜːst, bɪkˈʌz ðɪs ɪz lˈæɹɪŋɡˌɑːspæzəm. kˈɔːl ɹˈæpɪd ɹᵻspˈɑːns, ænd ɛkspˈɛkt aɪ vˈiː kˈælsiəm ɡlˈuːkənˌeɪt. kˈiːp ɐ tɹˈæk tɹˈeɪ ænd kˈælsiəm æt ðə bˈɛdsaɪd."
+],
+[
+"How is I V calcium given?",
+"hˌaʊ ɪz aɪ vˈiː kˈælsiəm ɡˈɪvən?"
+],
+[
+"Slowly, on a cardiac monitor, and never I M. Don't mix it with bicarbonate or phosphate. Watch the I V site for tissue damage, and be careful with clients on digoxin.",
+"slˈoʊli, ˌɔn ɐ kˈɑːɹdiˌæk mˈɑːnɪɾɚ, ænd nˈɛvɚɹ aɪ ˈɛm. dˈoʊnt mˈɪks ɪt wɪð baɪkˈɑːɹbənˌeɪt ɔːɹ fˈɑːsfeɪt. wˈɑːtʃ ðɪ aɪ vˈiː sˈaɪt fɔːɹ tˈɪʃuː dˈæmɪdʒ, ænd biː kˈɛɹfəl wɪð klˈaɪənts ˌɔn dˈɪɡəksˌɪn."
+],
+[
+"What's the nursing care for hypercalcemia?",
+"wˌʌts ðə nˈɜːsɪŋ kˈɛɹ fɔːɹ hˌaɪpɚkælsˈiːmiə?"
+],
+[
+"I V 0.9 percent saline, then a loop diuretic. Get the client moving, and give 3 to 4 liters of fluid a day if allowed. Strain the urine for stones, and use fall precautions. Give calcitonin or bisphosphonates as ordered.",
+"aɪ vˈiː zˈiəɹoʊ pɔɪnt nˈaɪn pɚsˈɛnt sˈeɪliːn, ðˈɛn ɐ lˈuːp dˌɪjuːɹˈɛɾɪk. ɡɛt ðə klˈaɪənt mˈuːvɪŋ, ænd ɡˈɪv θɹˈiː tə fˈɔːɹ lˈiːɾɚz ʌv flˈuːɪd ɐ dˈeɪ ɪf ɐlˈaʊd. stɹˈeɪn ðə jˈʊɹɹɪn fɔːɹ stˈoʊnz, ænd jˈuːs fˈɔːl pɹɪkˈɔːʃənz. ɡˈɪv kˈælsɪtˌɑːnɪn ɔːɹ baɪsfˈɑːsfənˌeɪts æz ˈɔːɹdɚd."
+],
+[
+"Why does low albumin matter for calcium?",
+"wˌaɪ dˈʌz lˈoʊ ˈælbjuːmˌɪn mˈæɾɚ fɔːɹ kˈælsiəm?"
+],
+[
+"Much of the calcium is bound to albumin. So low albumin makes total calcium look falsely low. Check ionized calcium, or a corrected value.",
+"mˈʌtʃ ʌvðə kˈælsiəm ɪz bˈaʊnd tʊ ˈælbjuːmˌɪn. sˌoʊ lˈoʊ ˈælbjuːmˌɪn mˌeɪks tˈoʊɾəl kˈælsiəm lˈʊk fˈɔlsli lˈoʊ. tʃˈɛk ˈaɪənˌaɪzd kˈælsiəm, ɔːɹ ɐ kɚɹˈɛktᵻd vˈæljuː."
+],
+[
+"What do you teach about oral calcium supplements?",
+"wˌʌt dˈuː juː tˈiːtʃ ɐbˌaʊt ˈɔːɹəl kˈælsiəm sˈʌplɪmənts?"
+],
+[
+"Take them with vitamin D, and take calcium carbonate with food. Keep them separate from iron and some antibiotics. And report constipation.",
+"tˈeɪk ðˌɛm wɪð vˈaɪɾəmɪn dˈiː, ænd tˈeɪk kˈælsiəm kˈɑːɹbənˌeɪt wɪð fˈuːd. kˈiːp ðˌɛm sˈɛpɹət fɹʌm ˈaɪɚn ænd sˌʌm ˌæntɪbaɪˈɑːɾɪks. ænd ɹᵻpˈɔːɹt kˌɑːnstɪpˈeɪʃən."
+],
+[
+"What's a normal serum magnesium?",
+"wˌʌts ɐ nˈɔːɹməl sˈɛɹəm mæɡnˈiːziəm?"
+],
+[
+"A T I says about 1.3 to 2.1. Your lecture range is 1.5 to 2.5.",
+"ɐ tˈiː aɪ sˈɛz ɐbˌaʊt wˈʌn pɔɪnt θɹˈiː tə tˈuː pɔɪnt wˈʌn. jʊɹ lˈɛktʃɚ ɹˈeɪndʒ ɪz wˈʌn pɔɪnt fˈaɪv tə tˈuː pɔɪnt fˈaɪv."
+],
+[
+"Why does magnesium matter for other electrolytes?",
+"wˌaɪ dˈʌz mæɡnˈiːziəm mˈæɾɚ fɔːɹ ˈʌðɚɹ ᵻlˈɛktɹəlˌaɪts?"
+],
+[
+"Low magnesium keeps potassium and calcium low. Replace the magnesium first, or the potassium and calcium won't correct.",
+"lˈoʊ mæɡnˈiːziəm kˈiːps pətˈæsiəm ænd kˈælsiəm lˈoʊ. ɹᵻplˈeɪs ðə mæɡnˈiːziəm fˈɜːst, ɔːɹ ðə pətˈæsiəm ænd kˈælsiəm woʊnt kɚɹˈɛkt."
+],
+[
+"What are the signs of hypomagnesemia?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv hˌaɪpoʊmˌæɡnɪsˈiːmiə?"
+],
+[
+"Tremors, hyperreflexia, tetany, and Chvostek and Trousseau signs. Also seizures, confusion, and torsades de pointes.",
+"tɹˈɛmɚz, hˌaɪpɚɹiːflˈɛksiə, tˈɛtəni, ænd sˌiːˈeɪtʃvˈɑːstɛk ænd tɹˈaʊsoʊ sˈaɪnz. ˈɔːlsoʊ sˈiːʒɚz, kənfjˈuːʒən, ænd tˈɔːɹseɪdz də pˈɔɪnts."
+],
+[
+"What are the signs of hypermagnesemia?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv hˌaɪpɚmˌæɡnɪsˈiːmiə?"
+],
+[
+"Flushing and warmth, hypotension, and bradycardia. Deep tendon reflexes are decreased or absent. Then drowsiness, respiratory depression, and cardiac arrest.",
+"flˈʌʃɪŋ ænd wˈɔːɹmθ, hˌaɪpoʊtˈɛnʃən, ænd bɹˌædɪkˈɑːɹdiə. dˈiːp tˈɛndən ɹˈiːflɛksᵻz ɑːɹ dˈiːkɹiːst ɔːɹ ˈæbsənt. ðˈɛn dɹˈaʊsinəs, ɹˈɛspɹətˌɔːɹi dᵻpɹˈɛʃən, ænd kˈɑːɹdiˌæk ɚɹˈɛst."
+],
+[
+"What's the classic cause of hypomagnesemia?",
+"wˌʌts ðə klˈæsɪk kˈɔːz ʌv hˌaɪpoʊmˌæɡnɪsˈiːmiə?"
+],
+[
+"Alcohol use disorder. Other causes are malnutrition, refeeding, diarrhea, N G suction, diuretics, and long-term P P Is.",
+"ˈælkəhˌɑːl jˈuːs dɪsˈɔːɹdɚ. ˈʌðɚ kˈɔːzᵻz ɑːɹ mˌælnjuːtɹˈɪʃən, ɹᵻfˈiːdɪŋ, dˌaɪɚɹˈiə, ˈɛn dʒˈiː sˈʌkʃən, dˌɪjuːɹˈɛɾɪks, ænd lˈɔŋtˈɜːm pˈiː pˈiː ɪz."
+],
+[
+"What's the classic cause of hypermagnesemia?",
+"wˌʌts ðə klˈæsɪk kˈɔːz ʌv hˌaɪpɚmˌæɡnɪsˈiːmiə?"
+],
+[
+"Kidney failure, plus antacids or laxatives that contain magnesium, like milk of magnesia. Too much I V magnesium sulfate can do it too.",
+"kˈɪdni fˈeɪlɪɹ, plˈʌs æntˈæsɪdz ɔːɹ lˈæksətˌɪvz ðæt kəntˈeɪn mæɡnˈiːziəm, lˈaɪk mˈɪlk ʌv mæɡnˈiːʒə. tˈuː mʌtʃ aɪ vˈiː mæɡnˈiːziəm sˈʌlfeɪt kæn dˈuː ɪt tˈuː."
+],
+[
+"What do you check before and during I V magnesium?",
+"wˌʌt dˈuː juː tʃˈɛk bᵻfˌɔːɹ ænd dˈʊɹɹɪŋ aɪ vˈiː mæɡnˈiːziəm?"
+],
+[
+"Deep tendon reflexes, because they're the first to go. A respiratory rate of at least 12, urine output of at least 30 milliliters per hour, and blood pressure. Keep calcium gluconate at the bedside.",
+"dˈiːp tˈɛndən ɹˈiːflɛksᵻz, bɪkˈʌz ðeɪɚ ðə fˈɜːst tə ɡˈoʊ. ɐ ɹˈɛspɹətˌɔːɹi ɹˈeɪt ʌv æt lˈiːst twˈɛlv, jˈʊɹɹɪn ˈaʊtpʊt ʌv æt lˈiːst θˈɜːɾi mˈɪlɪlˌɪɾɚz pɜːɹ ˈaʊɚ, ænd blˈʌd pɹˈɛʃɚ. kˈiːp kˈælsiəm ɡlˈuːkənˌeɪt æt ðə bˈɛdsaɪd."
+],
+[
+"I V magnesium is infusing. The patellar reflex is absent, and the respiratory rate is 9. What's your first action?",
+"aɪ vˈiː mæɡnˈiːziəm ɪz ɪnfjˈuːzɪŋ. ðə pˈeɪɾəlɚ ɹˈiːflɛks ɪz ˈæbsənt, ænd ðə ɹˈɛspɹətˌɔːɹi ɹˈeɪt ɪz nˈaɪn. wˌʌts jʊɹ fˈɜːst ˈækʃən?"
+],
+[
+"Stop the infusion. Then support breathing, notify the provider, and expect calcium gluconate.",
+"stˈɑːp ðɪ ɪnfjˈuːʒən. ðˈɛn səpˈɔːɹt bɹˈiːðɪŋ, nˈoʊɾᵻfˌaɪ ðə pɹəvˈaɪdɚ, ænd ɛkspˈɛkt kˈælsiəm ɡlˈuːkənˌeɪt."
+],
+[
+"Which foods are high in magnesium?",
+"wˌɪtʃ fˈuːdz ɑːɹ hˈaɪ ɪn mæɡnˈiːziəm?"
+],
+[
+"Green leafy vegetables, nuts, seeds, whole grains, legumes, and dark chocolate.",
+"ɡɹˈiːn lˈiːfi vˈɛdʒɪɾəbəlz, nˈʌts, sˈiːdz, hˈoʊl ɡɹˈeɪnz, lˈɛɡjuːmz, ænd dˈɑːɹk tʃˈɑːklət."
+],
+[
+"What's the antidote for magnesium toxicity?",
+"wˌʌts ðɪ ˈæntɪdˌoʊt fɔːɹ mæɡnˈiːziəm tɑːksˈɪsᵻɾi?"
+],
+[
+"I V calcium gluconate.",
+"aɪ vˈiː kˈælsiəm ɡlˈuːkənˌeɪt."
+],
+[
+"Which dysrhythmia is linked to low magnesium?",
+"wˌɪtʃ dɪsɹˈɪðmiə ɪz lˈɪŋkt tə lˈoʊ mæɡnˈiːziəm?"
+],
+[
+"Torsades de pointes. It's a polymorphic V-tach with a long Q T, and it's treated with I V magnesium.",
+"tˈɔːɹseɪdz də pˈɔɪnts. ɪts ɐ pˌɑːlɪmˈɔːɹfɪk vˈiːtˈæk wɪð ɐ lˈɔŋ kjˈuː tˈiː, ænd ɪts tɹˈiːɾᵻd wɪð aɪ vˈiː mæɡnˈiːziəm."
+],
+[
+"What's a normal serum phosphorus?",
+"wˌʌts ɐ nˈɔːɹməl sˈɛɹəm fˈɑːsfɔːɹəs?"
+],
+[
+"2.5 to 4.5.",
+"tˈuː pɔɪnt fˈaɪv tə fˈɔːɹ pɔɪnt fˈaɪv."
+],
+[
+"What does phosphorus do?",
+"wˌʌt dˈʌz fˈɑːsfɔːɹəs dˈuː?"
+],
+[
+"It builds bones and teeth along with calcium. It forms A T P for cell energy. And it forms 2 3 D P G, which helps hemoglobin release oxygen.",
+"ɪt bˈɪldz bˈoʊnz ænd tˈiːθ ɐlˈɔŋ wɪð kˈælsiəm. ɪt fˈɔːɹmz ɐ tˈiː pˈiː fɔːɹ sˈɛl ˈɛnɚdʒi. ænd ɪt fˈɔːɹmz tˈuː θɹˈiː dˈiː pˈiː dʒˈiː, wˌɪtʃ hˈɛlps hˌiːməɡlˈoʊbɪn ɹᵻlˈiːs ˈɑːksɪdʒən."
+],
+[
+"What are the signs of hypophosphatemia?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv hˌaɪpoʊfˌɑːsfeɪtˈiːmiə?"
+],
+[
+"Profound muscle weakness, respiratory muscle failure, and decreased heart contractility. Also confusion, rhabdomyolysis, and hemolysis.",
+"pɹəfˈaʊnd mˈʌsəl wˈiːknəs, ɹˈɛspɹətˌɔːɹi mˈʌsəl fˈeɪlɪɹ, ænd dˈiːkɹiːst hˈɑːɹt kɑːntɹɐktˈɪlᵻɾi. ˈɔːlsoʊ kənfjˈuːʒən, ɹˌæbdəmɪˈɑːləsˌɪs, ænd hiːmˈɑːləsˌɪs."
+],
+[
+"What is refeeding syndrome?",
+"wˌʌt ɪz ɹᵻfˈiːdɪŋ sˈɪndɹoʊm?"
+],
+[
+"When you start nutrition in a malnourished client, phosphorus shifts into the cells, along with potassium and magnesium. Blood levels get dangerously low. So start feeds slowly, and monitor labs.",
+"wˌɛn juː stˈɑːɹt njuːtɹˈɪʃən ɪn ɐ mˌælnˈɜːɹɪʃt klˈaɪənt, fˈɑːsfɔːɹəs ʃˈɪfts ˌɪntʊ ðə sˈɛlz, ɐlˈɔŋ wɪð pətˈæsiəm ænd mæɡnˈiːziəm. blˈʌd lˈɛvəlz ɡɛt dˈeɪndʒɚɹəsli lˈoʊ. sˌoʊ stˈɑːɹt fˈiːdz slˈoʊli, ænd mˈɑːnɪɾɚ lˈæbz."
+],
+[
+"Why does hyperphosphatemia look like hypocalcemia?",
+"wˌaɪ dˈʌz hˌaɪpɚfˌɑːsfeɪtˈiːmiə lˈʊk lˈaɪk hˌaɪpoʊkælsˈiːmiə?"
+],
+[
+"High phosphorus lowers calcium. So you see tingling, tetany, and a Trousseau sign.",
+"hˈaɪ fˈɑːsfɔːɹəs lˈoʊɚz kˈælsiəm. sˌoʊ juː sˈiː tˈɪŋɡəlɪŋ, tˈɛtəni, ænd ɐ tɹˈaʊsoʊ sˈaɪn."
+],
+[
+"What's the main cause of hyperphosphatemia?",
+"wˌʌts ðə mˈeɪn kˈɔːz ʌv hˌaɪpɚfˌɑːsfeɪtˈiːmiə?"
+],
+[
+"Chronic kidney disease. Other causes are tumor lysis, hypoparathyroidism, and phosphate enemas or laxatives.",
+"kɹˈɑːnɪk kˈɪdni dɪzˈiːz. ˈʌðɚ kˈɔːzᵻz ɑːɹ tˈuːmɚ lˈaɪsiz, hˌaɪpoʊpˈæɹəθˌɪɹɔɪdˌɪzəm, ænd fˈɑːsfeɪt ˈɛnəməz ɔːɹ lˈæksətˌɪvz."
+],
+[
+"What's the nursing care for hyperphosphatemia in chronic kidney disease?",
+"wˌʌts ðə nˈɜːsɪŋ kˈɛɹ fɔːɹ hˌaɪpɚfˌɑːsfeɪtˈiːmiə ɪn kɹˈɑːnɪk kˈɪdni dɪzˈiːz?"
+],
+[
+"Give phosphate binders with meals. Limit dairy, colas, and processed meats. Avoid phosphate enemas, like Fleet. And dialysis as ordered.",
+"ɡˈɪv fˈɑːsfeɪt bˈaɪndɚz wɪð mˈiːlz. lˈɪmɪt dˈɛɹi, kˈoʊləz, ænd pɹˈɑːsɛst mˈiːts. ɐvˈɔɪd fˈɑːsfeɪt ˈɛnəməz, lˈaɪk flˈiːt. ænd daɪˈæləsˌɪs æz ˈɔːɹdɚd."
+],
+[
+"How is low phosphorus replaced?",
+"hˌaʊ ɪz lˈoʊ fˈɑːsfɔːɹəs ɹᵻplˈeɪst?"
+],
+[
+"With oral phosphate, or slow I V phosphate, because fast I V can drop calcium. Refeed slowly, and offer dairy and meats.",
+"wɪð ˈɔːɹəl fˈɑːsfeɪt, ɔːɹ slˈoʊ aɪ vˈiː fˈɑːsfeɪt, bɪkˈʌz fˈæst aɪ vˈiː kæn dɹˈɑːp kˈælsiəm. ɹᵻfˈiːd slˈoʊli, ænd ˈɔfɚ dˈɛɹi ænd mˈiːts."
+],
+[
+"What's a normal serum chloride?",
+"wˌʌts ɐ nˈɔːɹməl sˈɛɹəm klˈɔːɹaɪd?"
+],
+[
+"About 98 to 106.",
+"ɐbˌaʊt nˈaɪnti ˈeɪt tə wˈʌnhˈʌndɹɪd sˈɪks."
+],
+[
+"What does chloride follow, and what does it do?",
+"wˌʌt dˈʌz klˈɔːɹaɪd fˈɑːloʊ, ænd wʌt dˈʌz ɪt dˈuː?"
+],
+[
+"It usually follows sodium. It helps keep osmotic pressure and water balance. It's also part of acid-base balance, where it trades places with bicarbonate.",
+"ɪt jˈuːʒuːəli fˈɑːloʊz sˈoʊdiəm. ɪt hˈɛlps kˈiːp ɑːzmˈɑːɾɪk pɹˈɛʃɚ ænd wˈɔːɾɚ bˈæləns. ɪts ˈɔːlsoʊ pˈɑːɹt ʌv ˈæsɪdbˈeɪs bˈæləns, wˌɛɹ ɪt tɹˈeɪdz plˈeɪsᵻz wɪð baɪkˈɑːɹbənˌeɪt."
+],
+[
+"What are the common causes of hypochloremia, and what is it linked to?",
+"wˌʌt ɑːɹ ðə kˈɑːmən kˈɔːzᵻz ʌv hˌaɪpoʊklɔːɹˈiːmiə, ænd wʌt ɪz ɪt lˈɪŋkt tuː?"
+],
+[
+"Vomiting, N G suction, and diuretics. You often see it with metabolic alkalosis and low sodium.",
+"vˈɑːmɪɾɪŋ, ˈɛn dʒˈiː sˈʌkʃən, ænd dˌɪjuːɹˈɛɾɪks. juː ˈɔfən sˈiː ɪt wɪð mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs ænd lˈoʊ sˈoʊdiəm."
+],
+[
+"What are the common causes of hyperchloremia, and what is it linked to?",
+"wˌʌt ɑːɹ ðə kˈɑːmən kˈɔːzᵻz ʌv hˌaɪpɚklɔːɹˈiːmiə, ænd wʌt ɪz ɪt lˈɪŋkt tuː?"
+],
+[
+"Large volumes of 0.9 percent saline, dehydration, and diarrhea, which loses bicarbonate. It's linked to normal-gap metabolic acidosis.",
+"lˈɑːɹdʒ vˈɑːljuːmz ʌv zˈiəɹoʊ pɔɪnt nˈaɪn pɚsˈɛnt sˈeɪliːn, dˌiːhaɪdɹˈeɪʃən, ænd dˌaɪɚɹˈiə, wˌɪtʃ lˈuːzᵻz baɪkˈɑːɹbənˌeɪt. ɪts lˈɪŋkt tə nˈɔːɹməlɡˈæp mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs."
+],
+[
+"Why do you give saline for metabolic alkalosis from vomiting?",
+"wˌaɪ dˈuː juː ɡˈɪv sˈeɪliːn fɔːɹ mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs fɹʌm vˈɑːmɪɾɪŋ?"
+],
+[
+"The chloride lets the kidneys excrete bicarbonate, and that corrects the alkalosis. It's often given with potassium chloride.",
+"ðə klˈɔːɹaɪd lˈɛts ðə kˈɪdniz ɛkskɹˈiːt baɪkˈɑːɹbənˌeɪt, ænd ðæt kɚɹˈɛkts ðɪ ˌælkɐlˈoʊsɪs. ɪts ˈɔfən ɡˈɪvən wɪð pətˈæsiəm klˈɔːɹaɪd."
+],
+[
+"Why do you irrigate an N G tube with saline instead of water?",
+"wˌaɪ dˈuː juː ˈɪɹᵻɡˌeɪt ɐn ˈɛn dʒˈiː tˈuːb wɪð sˈeɪliːn ɪnstˈɛd ʌv wˈɔːɾɚ?"
+],
+[
+"Water washes out electrolytes, like sodium and chloride, and makes imbalances worse.",
+"wˈɔːɾɚ wˈɑːʃᵻz ˈaʊt ᵻlˈɛktɹəlˌaɪts, lˈaɪk sˈoʊdiəm ænd klˈɔːɹaɪd, ænd mˌeɪks ɪmbˈælənsᵻz wˈɜːs."
+],
+[
+"Which I V fluids are isotonic, hypotonic, and hypertonic?",
+"wˌɪtʃ aɪ vˈiː flˈuːɪdz ɑːɹ ˌaɪsətˈɑːnɪk, hˌaɪpoʊtˈɑːnɪk, ænd hˌaɪpɚtˈɑːnɪk?"
+],
+[
+"Isotonic is 0.9 percent sodium chloride, and lactated Ringer's. Hypotonic is 0.45 percent sodium chloride, and D 5 W acts hypotonic. Hypertonic is 3 percent sodium chloride, and D 10 W.",
+"ˌaɪsətˈɑːnɪk ɪz zˈiəɹoʊ pɔɪnt nˈaɪn pɚsˈɛnt sˈoʊdiəm klˈɔːɹaɪd, ænd læktˈeɪɾᵻd ɹˈɪŋɚz. hˌaɪpoʊtˈɑːnɪk ɪz zˈiəɹoʊ pɔɪnt fˈɔːɹ fˈaɪv pɚsˈɛnt sˈoʊdiəm klˈɔːɹaɪd, ænd dˈiː fˈaɪv dˈʌbəljˌuː ˈækts hˌaɪpoʊtˈɑːnɪk. hˌaɪpɚtˈɑːnɪk ɪz θɹˈiː pɚsˈɛnt sˈoʊdiəm klˈɔːɹaɪd, ænd dˈiː tˈɛn dˈʌbəljˌuː."
+],
+[
+"A client's weight is up 2 kilograms overnight. What does that mean?",
+"ɐ klˈaɪənts wˈeɪt ɪz ˌʌp tˈuː kˈɪləɡɹˌæmz ˌoʊvɚnˈaɪt. wˌʌt dˈʌz ðæt mˈiːn?"
+],
+[
+"About 2 liters of retained fluid, because 1 kilogram is about 1 liter. Check the lungs, edema, and sodium, and report it.",
+"ɐbˌaʊt tˈuː lˈiːɾɚz ʌv ɹᵻtˈeɪnd flˈuːɪd, bɪkˈʌz wˈʌn kˈɪləɡɹˌæm ɪz ɐbˌaʊt wˈʌn lˈiːɾɚ. tʃˈɛk ðə lˈʌŋz, ˈɛdᵻmə, ænd sˈoʊdiəm, ænd ɹᵻpˈɔːɹt ɪt."
+],
+[
+"Which labs do you check before giving I V potassium?",
+"wˌɪtʃ lˈæbz dˈuː juː tʃˈɛk bᵻfˌɔːɹ ɡˈɪvɪŋ aɪ vˈiː pətˈæsiəm?"
+],
+[
+"Serum potassium. Kidney function, meaning B U N and creatinine, plus urine output. Also check magnesium.",
+"sˈɛɹəm pətˈæsiəm. kˈɪdni fˈʌŋkʃən, mˈiːnɪŋ bˈiː jˈuː ˈɛn ænd kɹiːˈeɪtɪnˌaɪn, plˈʌs jˈʊɹɹɪn ˈaʊtpʊt. ˈɔːlsoʊ tʃˈɛk mæɡnˈiːziəm."
+]
+]

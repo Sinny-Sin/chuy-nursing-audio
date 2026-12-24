@@ -1,0 +1,602 @@
+[
+[
+"What determines how much oxygen the heart muscle demands?",
+"wˌʌt dɪtˈɜːmɪnz hˌaʊ mˈʌtʃ ˈɑːksɪdʒən ðə hˈɑːɹt mˈʌsəl dᵻmˈændz?"
+],
+[
+"Heart rate, contractility, preload, and afterload. Anything that raises them makes the heart need more oxygen, like exercise, tachycardia, hypertension, stress, cold, or a heavy meal.",
+"hˈɑːɹt ɹˈeɪt, kɑːntɹɐktˈɪlᵻɾi, pɹɪlˈoʊd, ænd ˈæftɚlˌoʊd. ˈɛnɪθˌɪŋ ðæt ɹˈeɪzᵻz ðˌɛm mˌeɪks ðə hˈɑːɹt nˈiːd mˈɔːɹ ˈɑːksɪdʒən, lˈaɪk ˈɛksɚsˌaɪz, tˌækɪkˈɑːɹdiə, hˌaɪpɚtˈɛnʃən, stɹˈɛs, kˈoʊld, ɔːɹ ɐ hˈɛvi mˈiːl."
+],
+[
+"What determines how much oxygen gets supplied to the heart muscle?",
+"wˌʌt dɪtˈɜːmɪnz hˌaʊ mˈʌtʃ ˈɑːksɪdʒən ɡˈɛts səplˈaɪd tə ðə hˈɑːɹt mˈʌsəl?"
+],
+[
+"Coronary blood flow, plus how much oxygen the blood carries, meaning the hemoglobin and oxygen saturation. Narrowed arteries, anemia, hypoxemia, or hypotension all cut the supply.",
+"kˈɔːɹənˌɛɹi blˈʌd flˈoʊ, plˈʌs hˌaʊ mˈʌtʃ ˈɑːksɪdʒən ðə blˈʌd kˈæɹiz, mˈiːnɪŋ ðə hˌiːməɡlˈoʊbɪn ænd ˈɑːksɪdʒən sˌætʃɚɹˈeɪʃən. nˈæɹoʊd ˈɑːɹɾɚɹiz, ɐnˈiːmiə, hˌaɪpoʊzˈɛmiə, ɔːɹ hˌaɪpoʊtˈɛnʃən ˈɔːl kˈʌt ðə səplˈaɪ."
+],
+[
+"When do the coronary arteries fill, and why does tachycardia matter?",
+"wˌɛn dˈuː ðə kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹiz fˈɪl, ænd wˌaɪ dˈʌz tˌækɪkˈɑːɹdiə mˈæɾɚ?"
+],
+[
+"They fill during diastole. A fast heart rate shortens diastole, so there's less filling time and less supply, right when demand is going up. That's why controlling the heart rate with beta blockers helps ischemia.",
+"ðeɪ fˈɪl dˈʊɹɹɪŋ dˈaɪəstˌoʊl. ɐ fˈæst hˈɑːɹt ɹˈeɪt ʃˈɔːɹʔnz dˈaɪəstˌoʊl, sˌoʊ ðɛɹz lˈɛs fˈɪlɪŋ tˈaɪm ænd lˈɛs səplˈaɪ, ɹˈaɪt wɛn dᵻmˈænd ɪz ɡˌoʊɪŋ ˈʌp. ðæts wˌaɪ kəntɹˈoʊlɪŋ ðə hˈɑːɹt ɹˈeɪt wɪð bˈeɪɾə blˈɑːkɚz hˈɛlps ɪskˈiːmiə."
+],
+[
+"What's the difference between ischemia and infarction?",
+"wˌʌts ðə dˈɪfɹəns bᵻtwˌiːn ɪskˈiːmiə ænd ɪnfˈɑːɹkʃən?"
+],
+[
+"Ischemia is a reversible shortage of oxygen, like in angina. Infarction is when cells die from a prolonged lack of flow, and that's an M I. Necrosis begins within about 20 to 40 minutes of total occlusion. \"Time is muscle.\"",
+"ɪskˈiːmiə ɪz ɐ ɹᵻvˈɜːsᵻbəl ʃˈɔːɹɾɪdʒ ʌv ˈɑːksɪdʒən, lˈaɪk ɪn ændʒˈaɪnə. ɪnfˈɑːɹkʃən ɪz wɛn sˈɛlz dˈaɪ fɹʌm ɐ pɹəlˈɔŋd lˈæk ʌv flˈoʊ, ænd ðæts ɐn ˈɛm ˈaɪ. nɛkɹˈoʊsɪs bɪɡˈɪnz wɪðˌɪn ɐbˌaʊt twˈɛnti tə fˈɔːɹɾi mˈɪnɪts ʌv tˈoʊɾəl əklˈuːʒən. \"tˈaɪm ɪz mˈʌsəl.\""
+],
+[
+"In one line each, what are stable angina, unstable angina, and an M I?",
+"ɪn wˈʌn lˈaɪn ˈiːtʃ, wˌʌt ɑːɹ stˈeɪbəl ændʒˈaɪnə, ʌnstˈeɪbəl ændʒˈaɪnə, ænd ɐn ˈɛm ˈaɪ?"
+],
+[
+"Stable angina is predictable pain with exertion, relieved by rest or nitro. Unstable angina is new, worsening, or at-rest pain, with a normal troponin. An M I is muscle death, and troponin rises. En-stemmy has no S T elevation, and stemmy does.",
+"stˈeɪbəl ændʒˈaɪnə ɪz pɹɪdˈɪktəbəl pˈeɪn wɪð ɛɡzˈɜːʃən, ɹᵻlˈiːvd baɪ ɹˈɛst ɔːɹ nˈaɪtɹoʊ. ʌnstˈeɪbəl ændʒˈaɪnə ɪz nˈuː, wˈɜːsənɪŋ, ɔːɹ ætɹˈɛst pˈeɪn, wɪð ɐ nˈɔːɹməl tɹˈɑːpənˌɪn. ɐn ˈɛm aɪ ɪz mˈʌsəl dˈɛθ, ænd tɹˈɑːpənˌɪn ɹˈaɪzᵻz. ˈɛnstˌɛmi hɐz nˈoʊ ˈɛs tˈiː ˌɛlɪvˈeɪʃən, ænd stˈɛmi dˈʌz."
+],
+[
+"How does atherosclerosis start in coronary artery disease?",
+"hˌaʊ dˈʌz ˌæθɚɹˌɑːsklɚɹˈoʊsɪs stˈɑːɹt ɪn kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi dɪzˈiːz?"
+],
+[
+"It starts with injury to the endothelium, from smoking, hypertension, high L D L, or high glucose. L D L enters the vessel wall and oxidizes. Macrophages become foam cells, which form a fatty streak. Then a fibrous plaque forms and narrows the artery.",
+"ɪt stˈɑːɹts wɪð ˈɪndʒɚɹi tə ðɪ ˌɛndoʊθˈiːliəm, fɹʌm smˈoʊkɪŋ, hˌaɪpɚtˈɛnʃən, hˈaɪ ˈɛl dˈiː ˈɛl, ɔːɹ hˈaɪ ɡlˈuːkoʊs. ˈɛl dˈiː ˈɛl ˈɛntɚz ðə vˈɛsəl wˈɔːl ænd ˈɑːksɪdˌaɪzᵻz. mˈækɹəfɪdʒᵻz bɪkˌʌm fˈoʊm sˈɛlz, wˌɪtʃ fˈɔːɹm ɐ fˈæɾi stɹˈiːk. ðˈɛn ɐ fˈɪbɹəs plˈæk fˈɔːɹmz ænd nˈæɹoʊz ðɪ ˈɑːɹɾɚɹi."
+],
+[
+"Why is plaque rupture the dangerous event in coronary artery disease?",
+"wˌaɪ ɪz plˈæk ɹˈʌptʃɚ ðə dˈeɪndʒɚɹəs ᵻvˈɛnt ɪn kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi dɪzˈiːz?"
+],
+[
+"A ruptured plaque exposes its core, platelets clump, and a thrombus forms. A partial blockage is unstable angina or an en-stemmy. A complete blockage is a stemmy. That's how coronary artery disease becomes acute coronary syndrome.",
+"ɐ ɹˈʌptʃɚd plˈæk ɛkspˈoʊzᵻz ɪts kˈɔːɹ, plˈeɪtlɪts klˈʌmp, ænd ɐ θɹˈɑːmbəs fˈɔːɹmz. ɐ pˈɑːɹʃəl blˈɑːkɪdʒ ɪz ʌnstˈeɪbəl ændʒˈaɪnə ɔːɹ ɐn ˈɛnstˌɛmi. ɐ kəmplˈiːt blˈɑːkɪdʒ ɪz ɐ stˈɛmi. ðæts hˌaʊ kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi dɪzˈiːz bɪkˌʌmz ɐkjˈuːt kˈɔːɹənˌɛɹi sˈɪndɹoʊm."
+],
+[
+"What are the modifiable and nonmodifiable risk factors for coronary artery disease?",
+"wˌʌt ɑːɹ ðə mˈɑːdɪfˌaɪəbəl ænd nˌɑːnmˈɑːdɪfˌaɪəbəl ɹˈɪsk fˈæktɚz fɔːɹ kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi dɪzˈiːz?"
+],
+[
+"Modifiable ones are smoking, hypertension, high L D L or low H D L, diabetes, obesity, inactivity, stress, and diet. Nonmodifiable ones are age, male sex, family history, and race or ethnicity. Women catch up after menopause.",
+"mˈɑːdɪfˌaɪəbəl wˈʌnz ɑːɹ smˈoʊkɪŋ, hˌaɪpɚtˈɛnʃən, hˈaɪ ˈɛl dˈiː ˈɛl ɔːɹ lˈoʊ ˈeɪtʃ dˈiː ˈɛl, dˌaɪəbˈiːɾiːz, oʊbˈiːsəɾi, ɪnæktˈɪvᵻɾi, stɹˈɛs, ænd dˈaɪət. nˌɑːnmˈɑːdɪfˌaɪəbəl wˈʌnz ɑːɹ ˈeɪdʒ, mˈeɪl sˈɛks, fˈæmɪli hˈɪstɚɹi, ænd ɹˈeɪs ɔːɹ ɛθnˈɪsᵻɾi. wˈɪmɪn kˈætʃ ˌʌp ˈæftɚ mˈɛnəpˌɔːz."
+],
+[
+"Which lipid values are the goals in coronary artery disease?",
+"wˌɪtʃ lˈɪpɪd vˈæljuːz ɑːɹ ðə ɡˈoʊlz ɪn kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi dɪzˈiːz?"
+],
+[
+"L D L under 100, and often under 70 with coronary artery disease. H D L over 40 for men and over 50 for women, and 60 or higher is protective. Triglycerides under 150, and total cholesterol under 200. L D L is the main treatment target.",
+"ˈɛl dˈiː ˈɛl ˌʌndɚ wˈʌnhˈʌndɹɪd, ænd ˈɔfən ˌʌndɚ sˈɛvənti wɪð kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi dɪzˈiːz. ˈeɪtʃ dˈiː ˈɛl ˌoʊvɚ fˈɔːɹɾi fɔːɹ mˈɛn ænd ˌoʊvɚ fˈɪfti fɔːɹ wˈɪmɪn, ænd sˈɪksti ɔːɹ hˈaɪɚɹ ɪz pɹətˈɛktɪv. tɹˈɪɡlɪsɚɹˌaɪdz ˌʌndɚ wˈʌnhˈʌndɹɪd fˈɪfti, ænd tˈoʊɾəl kəlˈɛstɚɹˌɑːl ˌʌndɚ tˈuːhˈʌndɹɪd. ˈɛl dˈiː ˈɛl ɪz ðə mˈeɪn tɹˈiːtmənt tˈɑːɹɡɪt."
+],
+[
+"What do you teach about statin timing and labs, and which side effect gets reported?",
+"wˌʌt dˈuː juː tˈiːtʃ ɐbˌaʊt stˈætɪn tˈaɪmɪŋ ænd lˈæbz, ænd wˌɪtʃ sˈaɪd ɪfˈɛkt ɡˈɛts ɹᵻpˈɔːɹɾᵻd?"
+],
+[
+"Many are taken in the evening, when the liver makes the most cholesterol. Check baseline liver function tests and a lipid panel. Report unexplained muscle pain or weakness, or dark urine, which can mean myopathy or rhabdomyolysis. Avoid grapefruit with some statins.",
+"mˈɛni ɑːɹ tˈeɪkən ɪnðɪ ˈiːvnɪŋ, wˌɛn ðə lˈɪvɚ mˌeɪks ðə mˈoʊst kəlˈɛstɚɹˌɑːl. tʃˈɛk bˈeɪslaɪn lˈɪvɚ fˈʌŋkʃən tˈɛsts ænd ɐ lˈɪpɪd pˈænəl. ɹᵻpˈɔːɹt ˌʌnɛksplˈeɪnd mˈʌsəl pˈeɪn ɔːɹ wˈiːknəs, ɔːɹ dˈɑːɹk jˈʊɹɹɪn, wˌɪtʃ kæn mˈiːn maɪˈɑːpəθi ɔːɹ ɹˌæbdəmɪˈɑːləsˌɪs. ɐvˈɔɪd ɡɹˈeɪpfɹuːt wɪð sˌʌm stˈætɪnz."
+],
+[
+"What lifestyle changes slow the progression of coronary artery disease?",
+"wˌʌt lˈaɪfstaɪl tʃˈeɪndʒᵻz slˈoʊ ðə pɹəɡɹˈɛʃən ʌv kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi dɪzˈiːz?"
+],
+[
+"Stop smoking. Eat a heart-healthy diet, low in saturated and trans fat, and low in sodium. Get 150 minutes a week of moderate activity, and lose weight. Control blood pressure and blood glucose, limit alcohol, and manage stress.",
+"stˈɑːp smˈoʊkɪŋ. ˈiːt ɐ hˈɑːɹthˈɛlθi dˈaɪət, lˈoʊ ɪn sˈætʃɚɹˌeɪɾᵻd ænd tɹˈænz fˈæt, ænd lˈoʊ ɪn sˈoʊdiəm. ɡɛt wˈʌnhˈʌndɹɪd fˈɪfti mˈɪnɪts ɐ wˈiːk ʌv mˈɑːdɚɹət æktˈɪvᵻɾi, ænd lˈuːz wˈeɪt. kəntɹˈoʊl blˈʌd pɹˈɛʃɚ ænd blˈʌd ɡlˈuːkoʊs, lˈɪmɪt ˈælkəhˌɑːl, ænd mˈænɪdʒ stɹˈɛs."
+],
+[
+"Why might a woman, an older adult, or a client with diabetes have coronary artery disease or an M I without classic chest pain?",
+"wˌaɪ mˌaɪt ɐ wˈʊmən, ɐn ˈoʊldɚɹ ɐdˈʌlt, ɔːɹ ɐ klˈaɪənt wɪð dˌaɪəbˈiːɾiːz hæv kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi dɪzˈiːz ɔːɹ ɐn ˈɛm aɪ wɪðˌaʊt klˈæsɪk tʃˈɛst pˈeɪn?"
+],
+[
+"Atypical presentations are common, like fatigue, dyspnea, nausea, indigestion, and jaw or back pain. Diabetic neuropathy can also blunt the pain. That's called silent ischemia.",
+"eɪtˈɪpɪkəl pɹˌɛzəntˈeɪʃənz ɑːɹ kˈɑːmən, lˈaɪk fɐtˈiːɡ, dˈɪspniə, nˈɔːsɪə, ˌɪndɪdʒˈɛstʃən, ænd dʒˈɔː ɔːɹ bˈæk pˈeɪn. dˌaɪəbˈɛɾɪk nʊɹɹˈɑːpəθi kæn ˈɔːlsoʊ blˈʌnt ðə pˈeɪn. ðæts kˈɔːld sˈaɪlənt ɪskˈiːmiə."
+],
+[
+"After a femoral cardiac cath, the site is swelling and the client is hypotensive. What's your first action?",
+"ˈæftɚɹ ɐ fˈɛmɚɹəl kˈɑːɹdiˌæk kˈæθ, ðə sˈaɪt ɪz swˈɛlɪŋ ænd ðə klˈaɪənt ɪz hˌaɪpoʊtˈɛnsɪv. wˌʌts jʊɹ fˈɜːst ˈækʃən?"
+],
+[
+"Apply firm pressure above the puncture site and call for help. This is bleeding, or a hematoma. Keep the leg straight, and check distal pulses and vital signs. Back or flank pain with hypotension means a retroperitoneal bleed.",
+"ɐplˈaɪ fˈɜːm pɹˈɛʃɚɹ əbˌʌv ðə pˈʌŋktʃɚ sˈaɪt ænd kˈɔːl fɔːɹ hˈɛlp. ðɪs ɪz blˈiːdɪŋ, ɔːɹ ɐ hˌɛmɐtˈoʊmə. kˈiːp ðə lˈɛɡ stɹˈeɪt, ænd tʃˈɛk dɪstˈæl pˈʌlsᵻz ænd vˈaɪɾəl sˈaɪnz. bˈæk ɔːɹ flˈæŋk pˈeɪn wɪð hˌaɪpoʊtˈɛnʃən mˈiːnz ɐ ɹˌɛtɹoʊpˌɛɹɪtˈoʊnəl blˈiːd."
+],
+[
+"What causes the pain in chronic stable angina?",
+"wˌʌt kˈɔːzᵻz ðə pˈeɪn ɪn kɹˈɑːnɪk stˈeɪbəl ændʒˈaɪnə?"
+],
+[
+"A fixed plaque limits flow. At rest, the supply is enough. Exertion raises demand beyond the supply, which causes temporary, reversible ischemia. There's no cell death.",
+"ɐ fˈɪkst plˈæk lˈɪmɪts flˈoʊ. æt ɹˈɛst, ðə səplˈaɪ ɪz ɪnˈʌf. ɛɡzˈɜːʃən ɹˈeɪzᵻz dᵻmˈænd bᵻjˌɔnd ðə səplˈaɪ, wˌɪtʃ kˈɔːzᵻz tˈɛmpɚɹˌɛɹi, ɹᵻvˈɜːsᵻbəl ɪskˈiːmiə. ðɛɹz nˈoʊ sˈɛl dˈɛθ."
+],
+[
+"What are the classic features of stable angina?",
+"wˌʌt ɑːɹ ðə klˈæsɪk fˈiːtʃɚz ʌv stˈeɪbəl ændʒˈaɪnə?"
+],
+[
+"Pressure or tightness brought on by exertion, cold, a heavy meal, or stress. It lasts a few minutes, usually under 15. It's relieved by rest or nitroglycerin, and the pattern is predictable.",
+"pɹˈɛʃɚɹ ɔːɹ tˈaɪtnəs bɹˈɔːt ˌɔn baɪ ɛɡzˈɜːʃən, kˈoʊld, ɐ hˈɛvi mˈiːl, ɔːɹ stɹˈɛs. ɪt lˈæsts ɐ fjˈuː mˈɪnɪts, jˈuːʒuːəli ˌʌndɚ fˌɪftˈiːn. ɪts ɹᵻlˈiːvd baɪ ɹˈɛst ɔːɹ nˌaɪtɹoʊɡlˈɪsɚɹˌɪn, ænd ðə pˈætɚn ɪz pɹɪdˈɪktəbəl."
+],
+[
+"How does a client take sublingual nitroglycerin?",
+"hˌaʊ dˈʌz ɐ klˈaɪənt tˈeɪk sˈʌblɪŋɡwəl nˌaɪtɹoʊɡlˈɪsɚɹˌɪn?"
+],
+[
+"Sit down, and put 1 tablet under the tongue. If the pain isn't better, or is worse, in 5 minutes, call 911. Then they may repeat it every 5 minutes, up to 3 doses. Expect a headache, flushing, and dizziness.",
+"sˈɪt dˈaʊn, ænd pˌʊt wˈʌn tˈæblət ˌʌndɚ ðə tˈʌŋ. ɪf ðə pˈeɪn ˌɪzənt bˈɛɾɚ, ɔːɹ ɪz wˈɜːs, ɪn fˈaɪv mˈɪnɪts, kˈɔːl nˈaɪnhˈʌndɹɪd ɪlˈɛvən. ðˈɛn ðeɪ mˈeɪ ɹᵻpˈiːt ɪɾ ˈɛvɹi fˈaɪv mˈɪnɪts, ˌʌp tə θɹˈiː dˈoʊsᵻz. ɛkspˈɛkt ɐ hˈɛdeɪk, flˈʌʃɪŋ, ænd dˈɪzɪnəs."
+],
+[
+"What do you teach about storing nitroglycerin and using it safely?",
+"wˌʌt dˈuː juː tˈiːtʃ ɐbˌaʊt stˈɔːɹɪŋ nˌaɪtɹoʊɡlˈɪsɚɹˌɪn ænd jˈuːzɪŋ ɪt sˈeɪfli?"
+],
+[
+"Keep it in the original dark glass bottle, away from heat, light, and moisture, and carry it with you. Replace it by the expiration date. Never take it with sildenafil or tadalafil, the P D E 5 inhibitors, because it causes severe hypotension. And rise slowly.",
+"kˈiːp ɪɾ ɪnðɪ ɚɹˈɪdʒɪnəl dˈɑːɹk ɡlˈæs bˈɑːɾəl, ɐwˈeɪ fɹʌm hˈiːt, lˈaɪt, ænd mˈɔɪstʃɚ, ænd kˈæɹi ɪt wɪð juː. ɹᵻplˈeɪs ɪt baɪ ðɪ ɛkspɚɹˈeɪʃən dˈeɪt. nˈɛvɚ tˈeɪk ɪt wɪð sˈɪldənˌæfɪl ɔːɹ tˈædɐlˌæfɪl, ðə pˈiː dˈiː ˈiː fˈaɪv ɪnhˈɪbɪɾɚz, bɪkˈʌz ɪt kˈɔːzᵻz sᵻvˈɪɹ hˌaɪpoʊtˈɛnʃən. ænd ɹˈaɪz slˈoʊli."
+],
+[
+"How do you prevent nitrate tolerance with patches or long-acting nitrates?",
+"hˌaʊ dˈuː juː pɹɪvˈɛnt nˈaɪtɹeɪt tˈɑːlɚɹəns wɪð pˈætʃᵻz ɔːɹ lˈɔŋˈæktɪŋ nˈaɪtɹeɪts?"
+],
+[
+"Schedule a nitrate-free period of about 10 to 14 hours a day, for example by removing the patch at night. Rotate patch sites, and take off the old patch.",
+"skˈɛdʒuːl ɐ nˈaɪtɹeɪtfɹˈiː pˈiəɹɪəd ʌv ɐbˌaʊt tˈɛn tə fˌɔːɹtˈiːn ˈaʊɚz ɐ dˈeɪ, fɔːɹ ɛɡzˈæmpəl baɪ ɹᵻmˈuːvɪŋ ðə pˈætʃ æt nˈaɪt. ɹoʊtˈeɪt pˈætʃ sˈaɪts, ænd tˈeɪk ˈɔf ðɪ ˈoʊld pˈætʃ."
+],
+[
+"How do beta blockers help angina, and when do you hold them?",
+"hˌaʊ dˈuː bˈeɪɾə blˈɑːkɚz hˈɛlp ændʒˈaɪnə, ænd wɛn dˈuː juː hˈoʊld ðˌɛm?"
+],
+[
+"They lower heart rate and contractility, so the heart demands less oxygen. Hold and report for an apical heart rate under 60 or a systolic under 90, or per the order. Watch for bronchospasm in asthma, masked hypoglycemia, and fatigue. And don't stop them abruptly.",
+"ðeɪ lˈoʊɚ hˈɑːɹt ɹˈeɪt ænd kɑːntɹɐktˈɪlᵻɾi, sˌoʊ ðə hˈɑːɹt dᵻmˈændz lˈɛs ˈɑːksɪdʒən. hˈoʊld ænd ɹᵻpˈɔːɹt fɚɹən ˈæpɪkəl hˈɑːɹt ɹˈeɪt ˌʌndɚ sˈɪksti ɔːɹ ɐ sɪstˈɑːlɪk ˌʌndɚ nˈaɪnti, ɔːɹ pɜː ðɪ ˈɔːɹdɚ. wˈɑːtʃ fɔːɹ bɹˈɑːŋkəspˌæzəm ɪn ˈæzmə, mˈæskt hˌaɪpoʊɡlaɪsˈiːmiə, ænd fɐtˈiːɡ. ænd dˈoʊnt stˈɑːp ðˌɛm ɐbɹˈʌptli."
+],
+[
+"What's the key teaching for calcium channel blockers in angina?",
+"wˌʌts ðə kˈiː tˈiːtʃɪŋ fɔːɹ kˈælsiəm tʃˈænəl blˈɑːkɚz ɪn ændʒˈaɪnə?"
+],
+[
+"They dilate the coronary and peripheral arteries. Diltiazem and verapamil also slow the heart rate. Watch for hypotension, bradycardia, ankle edema, and constipation. Avoid grapefruit juice.",
+"ðeɪ dˈaɪleɪt ðə kˈɔːɹənˌɛɹi ænd pɚɹˈɪfɚɹəl ˈɑːɹɾɚɹiz. dˈɪlʃɪˌeɪzəm ænd vˈɛɹɐpˌæmɪl ˈɔːlsoʊ slˈoʊ ðə hˈɑːɹt ɹˈeɪt. wˈɑːtʃ fɔːɹ hˌaɪpoʊtˈɛnʃən, bɹˌædɪkˈɑːɹdiə, ˈæŋkəl ˈɛdᵻmə, ænd kˌɑːnstɪpˈeɪʃən. ɐvˈɔɪd ɡɹˈeɪpfɹuːt dʒˈuːs."
+],
+[
+"What test brings out ischemia when the resting E C G is normal?",
+"wˌʌt tˈɛst bɹˈɪŋz ˈaʊt ɪskˈiːmiə wɛn ðə ɹˈɛstɪŋ ˈiː sˈiː dʒˈiː ɪz nˈɔːɹməl?"
+],
+[
+"A stress test, either exercise or pharmacologic. Stable angina often has a normal resting E C G. S T depression appears with exertion, and goes away with rest.",
+"ɐ stɹˈɛs tˈɛst, ˈiːðɚɹ ˈɛksɚsˌaɪz ɔːɹ fˌɑːɹmɐkəlˈɑːdʒɪk. stˈeɪbəl ændʒˈaɪnə ˈɔfən hɐz ɐ nˈɔːɹməl ɹˈɛstɪŋ ˈiː sˈiː dʒˈiː. ˈɛs tˈiː dᵻpɹˈɛʃən ɐpˈɪɹz wɪð ɛɡzˈɜːʃən, ænd ɡoʊz ɐwˈeɪ wɪð ɹˈɛst."
+],
+[
+"What happens in unstable angina?",
+"wˌʌt hˈæpənz ɪn ʌnstˈeɪbəl ændʒˈaɪnə?"
+],
+[
+"A plaque ruptures, and a partial clot forms that doesn't fully block the artery. Flow drops even at rest, but not long enough to raise troponin. It's called pre-infarction, and it's an emergency.",
+"ɐ plˈæk ɹˈʌptʃɚz, ænd ɐ pˈɑːɹʃəl klˈɑːt fˈɔːɹmz ðæt dˈʌzənt fˈʊli blˈɑːk ðɪ ˈɑːɹɾɚɹi. flˈoʊ dɹˈɑːps ˈiːvən æt ɹˈɛst, bˌʌt nˌɑːt lˈɔŋ ɪnˈʌf tə ɹˈeɪz tɹˈɑːpənˌɪn. ɪts kˈɔːld pɹˈiːɪnfˈɑːɹkʃən, ænd ɪts ɐn ɪmˈɜːdʒənsi."
+],
+[
+"Which features make angina unstable?",
+"wˌɪtʃ fˈiːtʃɚz mˌeɪk ændʒˈaɪnə ʌnstˈeɪbəl?"
+],
+[
+"It's new, it happens at rest, or it's more frequent, longer, or more severe than usual. Or it's less relieved by nitro. Any change in the pattern means unstable.",
+"ɪts nˈuː, ɪt hˈæpənz æt ɹˈɛst, ɔːɹ ɪts mˈɔːɹ fɹˈiːkwənt, lˈɔŋɡɚ, ɔːɹ mˈɔːɹ sᵻvˈɪɹ ðɐn jˈuːʒuːəl. ɔːɹ ɪts lˈɛs ɹᵻlˈiːvd baɪ nˈaɪtɹoʊ. ˌɛni tʃˈeɪndʒ ɪnðə pˈætɚn mˈiːnz ʌnstˈeɪbəl."
+],
+[
+"How do troponin and the E C G compare in unstable angina and an en-stemmy?",
+"hˌaʊ dˈuː tɹˈɑːpənˌɪn ænd ðɪ ˈiː sˈiː dʒˈiː kəmpˈɛɹ ɪn ʌnstˈeɪbəl ændʒˈaɪnə ænd ɐn ˈɛnstˌɛmi?"
+],
+[
+"Both can show S T depression or T-wave inversion, with no persistent S T elevation. Troponin is normal in unstable angina, and elevated in an en-stemmy. Serial troponins tell them apart.",
+"bˈoʊθ kæn ʃˈoʊ ˈɛs tˈiː dᵻpɹˈɛʃən ɔːɹ tˈiːwˈeɪv ɪnvˈɜːʒən, wɪð nˈoʊ pɚsˈɪstənt ˈɛs tˈiː ˌɛlɪvˈeɪʃən. tɹˈɑːpənˌɪn ɪz nˈɔːɹməl ɪn ʌnstˈeɪbəl ændʒˈaɪnə, ænd ˈɛlɪvˌeɪɾᵻd ɪn ɐn ˈɛnstˌɛmi. sˈɪɹiəl tɹˈɑːpənˌɪnz tˈɛl ðˌɛm ɐpˈɑːɹt."
+],
+[
+"What's the immediate care for suspected acute coronary syndrome, in order?",
+"wˌʌts ðɪ ɪmˈiːdɪət kˈɛɹ fɔːɹ səspˈɛktᵻd ɐkjˈuːt kˈɔːɹənˌɛɹi sˈɪndɹoʊm, ɪn ˈɔːɹdɚ?"
+],
+[
+"A 12-lead E C G within 10 minutes. Chewed, non-enteric aspirin, 162 to 325 milligrams. Nitroglycerin, if the systolic is okay. Oxygen only if the saturation is under 90 percent. Then I V access and serial troponins, and morphine only for pain that nitrates don't relieve.",
+"ɐ twˈɛlvlˈiːd ˈiː sˈiː dʒˈiː wɪðˌɪn tˈɛn mˈɪnɪts. tʃˈuːd, nˈɑːnɛntˈɛɹɪk ˈæspɹɪn, wˈʌnhˈʌndɹɪd sˈɪksti tˈuː tə θɹˈiːhˈʌndɹɪd twˈɛnti fˈaɪv mˈɪlɪɡɹˌæmz. nˌaɪtɹoʊɡlˈɪsɚɹˌɪn, ɪf ðə sɪstˈɑːlɪk ɪz oʊkˈeɪ. ˈɑːksɪdʒən ˈoʊnli ɪf ðə sˌætʃɚɹˈeɪʃən ɪz ˌʌndɚ nˈaɪnti pɚsˈɛnt. ðˈɛn aɪ vˈiː ˈæksɛs ænd sˈɪɹiəl tɹˈɑːpənˌɪnz, ænd mˈɔːɹfiːn ˈoʊnli fɔːɹ pˈeɪn ðæt nˈaɪtɹeɪts dˈoʊnt ɹᵻlˈiːv."
+],
+[
+"Why give both an anticoagulant and an antiplatelet in acute coronary syndrome?",
+"wˌaɪ ɡˈɪv bˈoʊθ ɐn ˌæntɪkoʊˈæɡjʊlənt ænd ɐn ˌæntɪplˈeɪtlɪt ɪn ɐkjˈuːt kˈɔːɹənˌɛɹi sˈɪndɹoʊm?"
+],
+[
+"Anticoagulants, like heparin and enoxaparin, stop the clot from growing. Antiplatelets stop platelets from clumping. That's aspirin plus a P 2 Y 12 inhibitor, like clopidogrel or ticagrelor. Neither one dissolves the clot.",
+"ˌæntɪkoʊˈæɡjʊlənts, lˈaɪk hˈɛpɚɹˌɪn ænd ɪnˌɑːksəpˈæɹɪn, stˈɑːp ðə klˈɑːt fɹʌm ɡɹˈoʊɪŋ. ˌæntɪplˈeɪtlɪts stˈɑːp plˈeɪtlɪts fɹʌm klˈʌmpɪŋ. ðæts ˈæspɹɪn plˈʌs ɐ pˈiː tˈuː wˈaɪ twˈɛlv ɪnhˈɪbɪɾɚ, lˈaɪk kloʊpˈɪdəɡɹˌɛl ɔːɹ taɪkˈæɡɹəlˌɔːɹ. nˈiːðɚ wˈʌn dɪsˈɑːlvz ðə klˈɑːt."
+],
+[
+"After P C I with a stent, what's the most important teaching?",
+"ˈæftɚ pˈiː sˈiː aɪ wɪð ɐ stˈɛnt, wˌʌts ðə mˈoʊst ɪmpˈɔːɹtənt tˈiːtʃɪŋ?"
+],
+[
+"Take dual antiplatelet therapy exactly as prescribed. Don't stop clopidogrel or ticagrelor without the cardiologist, because the stent could clot. That's stent thrombosis. And watch for bleeding.",
+"tˈeɪk dˈuːəl ˌæntɪplˈeɪtlɪt θˈɛɹəpi ɛɡzˈæktli æz pɹɪskɹˈaɪbd. dˈoʊnt stˈɑːp kloʊpˈɪdəɡɹˌɛl ɔːɹ taɪkˈæɡɹəlˌɔːɹ wɪðˌaʊt ðə kˌɑːɹdɪˈoʊlədʒˌɪst, bɪkˈʌz ðə stˈɛnt kʊd klˈɑːt. ðæts stˈɛnt θɹəmbˈoʊsɪs. ænd wˈɑːtʃ fɔːɹ blˈiːdɪŋ."
+],
+[
+"What are the key nursing checks after P C I?",
+"wˌʌt ɑːɹ ðə kˈiː nˈɜːsɪŋ tʃˈɛks ˈæftɚ pˈiː sˈiː ˈaɪ?"
+],
+[
+"Check the access site for bleeding or a hematoma. Check the limb's distal pulses, color, temperature, and sensation. Watch vital signs, chest pain, and dysrhythmias. And check urine output and kidney function, because of the contrast.",
+"tʃˈɛk ðɪ ˈæksɛs sˈaɪt fɔːɹ blˈiːdɪŋ ɔːɹ ɐ hˌɛmɐtˈoʊmə. tʃˈɛk ðə lˈɪmz dɪstˈæl pˈʌlsᵻz, kˈʌlɚ, tˈɛmpɹɪtʃɚ, ænd sɛnsˈeɪʃən. wˈɑːtʃ vˈaɪɾəl sˈaɪnz, tʃˈɛst pˈeɪn, ænd dɪsɹˈɪðmiəz. ænd tʃˈɛk jˈʊɹɹɪn ˈaʊtpʊt ænd kˈɪdni fˈʌŋkʃən, bɪkˈʌz ʌvðə kˈɑːntɹæst."
+],
+[
+"What causes most M Is?",
+"wˌʌt kˈɔːzᵻz mˈoʊst ˈɛm ɪz?"
+],
+[
+"An atherosclerotic plaque ruptures. Then a thrombus completely, or nearly completely, blocks a coronary artery, and the heart muscle dies. That's myocardial necrosis.",
+"ɐn ˌæθɚɹˌɑːsklɚɹˈɑːɾɪk plˈæk ɹˈʌptʃɚz. ðˈɛn ɐ θɹˈɑːmbəs kəmplˈiːtli, ɔːɹ nˌɪɹli kəmplˈiːtli, blˈɑːks ɐ kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi, ænd ðə hˈɑːɹt mˈʌsəl dˈaɪz. ðæts mˌaɪəkˈɑːɹdɪəl nɛkɹˈoʊsɪs."
+],
+[
+"What are the classic symptoms of an M I?",
+"wˌʌt ɑːɹ ðə klˈæsɪk sˈɪmptəmz əvən ˈɛm ˈaɪ?"
+],
+[
+"Crushing or pressure-like chest pain for over 20 minutes, not relieved by rest or nitro. It radiates to the arm, jaw, neck, or back. You'll also see diaphoresis, dyspnea, nausea, anxiety or a sense of doom, and cool, clammy skin.",
+"kɹˈʌʃɪŋ ɔːɹ pɹˈɛʃɚlˈaɪk tʃˈɛst pˈeɪn fɔːɹ ˌoʊvɚ twˈɛnti mˈɪnɪts, nˌɑːt ɹᵻlˈiːvd baɪ ɹˈɛst ɔːɹ nˈaɪtɹoʊ. ɪt ɹˈeɪdɪˌeɪts tə ðɪ ˈɑːɹm, dʒˈɔː, nˈɛk, ɔːɹ bˈæk. juːl ˈɔːlsoʊ sˈiː dˌaɪəfɔːɹˈiːsɪs, dˈɪspniə, nˈɔːsɪə, æŋzˈaɪəɾi ɔːɹ ɐ sˈɛns ʌv dˈuːm, ænd kˈuːl, klˈæmi skˈɪn."
+],
+[
+"What's the timeline for troponin after an M I?",
+"wˌʌts ðə tˈaɪmlaɪn fɔːɹ tɹˈɑːpənˌɪn ˈæftɚɹ ɐn ˈɛm ˈaɪ?"
+],
+[
+"It rises about 3 to 4 hours after the injury, peaks around 24 hours, and stays elevated for 10 to 14 days. It's the most specific marker of myocardial injury, and it's drawn serially.",
+"ɪt ɹˈaɪzᵻz ɐbˌaʊt θɹˈiː tə fˈɔːɹ ˈaʊɚz ˈæftɚ ðɪ ˈɪndʒɚɹi, pˈiːks ɚɹˈaʊnd twˈɛnti fˈɔːɹ ˈaʊɚz, ænd stˈeɪz ˈɛlɪvˌeɪɾᵻd fɔːɹ tˈɛn tə fˌɔːɹtˈiːn dˈeɪz. ɪts ðə mˈoʊst spəsˈɪfɪk mˈɑːɹkɚɹ ʌv mˌaɪəkˈɑːɹdɪəl ˈɪndʒɚɹi, ænd ɪts dɹˈɔːn sˈɪɹiəli."
+],
+[
+"How do you spot a stemmy on an E C G, and what's the sign of an old M I?",
+"hˌaʊ dˈuː juː spˈɑːt ɐ stˈɛmi ˌɔn ɐn ˈiː sˈiː dʒˈiː, ænd wʌts ðə sˈaɪn əvən ˈoʊld ˈɛm ˈaɪ?"
+],
+[
+"A stemmy is S T elevation in 2 or more contiguous leads, or a new left bundle branch block. The inferior wall is leads two, three, and A V F. The anterior wall is V 1 through V 4. Pathologic Q waves mean dead tissue, and they can be permanent.",
+"ɐ stˈɛmi ɪz ˈɛs tˈiː ˌɛlɪvˈeɪʃən ɪn tˈuː ɔːɹ mˈɔːɹ kəntˈɪɡjuːəs lˈiːdz, ɔːɹ ɐ nˈuː lˈɛft bˈʌndəl bɹˈæntʃ blˈɑːk. ðɪ ɪnfˈɪɹiɚ wˈɔːl ɪz lˈiːdz tˈuː, θɹˈiː, ænd ɐ vˈiː ˈɛf. ðɪ æntˈiəɹɪɚ wˈɔːl ɪz vˈiː wˈʌn θɹuː vˈiː fˈɔːɹ. pˌæθəlˈɑːdʒɪk kjˈuː wˈeɪvz mˈiːn dˈɛd tˈɪʃuː, ænd ðeɪ kæn biː pˈɜːmənənt."
+],
+[
+"What are the reperfusion time goals for a stemmy?",
+"wˌʌt ɑːɹ ðə ɹᵻpɚfjˈuːʒən tˈaɪm ɡˈoʊlz fɚɹə stˈɛmi?"
+],
+[
+"Door to balloon, which is P C I, in 90 minutes or less. If P C I isn't available in time, door to needle, which is a fibrinolytic, in 30 minutes or less.",
+"dˈɔːɹ tə bəlˈuːn, wˌɪtʃ ɪz pˈiː sˈiː ˈaɪ, ɪn nˈaɪnti mˈɪnɪts ɔːɹ lˈɛs. ɪf pˈiː sˈiː aɪ ˌɪzənt ɐvˈeɪləbəl ɪn tˈaɪm, dˈɔːɹ tə nˈiːdəl, wˌɪtʃ ɪz ɐ fˌɪbɹɪnəlˈɪɾɪk, ɪn θˈɜːɾi mˈɪnɪts ɔːɹ lˈɛs."
+],
+[
+"What's the priority monitoring during fibrinolytic therapy?",
+"wˌʌts ðə pɹaɪˈɔːɹᵻɾi mˈɑːnɪɾɚɹɪŋ dˈʊɹɹɪŋ fˌɪbɹɪnəlˈɪɾɪk θˈɛɹəpi?"
+],
+[
+"Bleeding, especially in the brain. For a sudden headache, confusion, or neuro change, stop the infusion. Also check the gums, I V sites, urine, and stool, and minimize punctures. Signs of reperfusion are pain relief, S T resolution, and brief dysrhythmias.",
+"blˈiːdɪŋ, ɪspˈɛʃəli ɪnðə bɹˈeɪn. fɚɹə sˈʌdən hˈɛdeɪk, kənfjˈuːʒən, ɔːɹ nˈʊɹoʊ tʃˈeɪndʒ, stˈɑːp ðɪ ɪnfjˈuːʒən. ˈɔːlsoʊ tʃˈɛk ðə ɡˈʌmz, aɪ vˈiː sˈaɪts, jˈʊɹɹɪn, ænd stˈuːl, ænd mˈɪnɪmˌaɪz pˈʌŋktʃɚz. sˈaɪnz ʌv ɹᵻpɚfjˈuːʒən ɑːɹ pˈeɪn ɹᵻlˈiːf, ˈɛs tˈiː ɹˌɛzəlˈuːʃən, ænd bɹˈiːf dɪsɹˈɪðmiəz."
+],
+[
+"What's the most common cause of death in the first hours after an M I?",
+"wˌʌts ðə mˈoʊst kˈɑːmən kˈɔːz ʌv dˈɛθ ɪnðə fˈɜːst ˈaʊɚz ˈæftɚɹ ɐn ˈɛm ˈaɪ?"
+],
+[
+"Dysrhythmias, especially ventricular fibrillation. Keep the client on continuous cardiac monitoring. For V-fib, start C P R and defibrillate.",
+"dɪsɹˈɪðmiəz, ɪspˈɛʃəli vɛntɹˈɪkjʊlɚ fˌɪbɹɪlˈeɪʃən. kˈiːp ðə klˈaɪənt ˌɔn kəntˈɪnjuːəs kˈɑːɹdiˌæk mˈɑːnɪɾɚɹɪŋ. fɔːɹ vˈiːfˈɪb, stˈɑːɹt sˈiː pˈiː ˈɑːɹ ænd dᵻfˈɪbɹɪlˌeɪt."
+],
+[
+"In a right ventricular, or inferior, M I with hypotension, what do you avoid, and what do you give?",
+"ɪn ɐ ɹˈaɪt vɛntɹˈɪkjʊlɚ, ɔːɹ ɪnfˈɪɹiɚ, ˈɛm aɪ wɪð hˌaɪpoʊtˈɛnʃən, wˌʌt dˈuː juː ɐvˈɔɪd, ænd wʌt dˈuː juː ɡˈɪv?"
+],
+[
+"Avoid nitrates and morphine, because these clients depend on preload. Give I V fluids to support preload. And get right-sided leads.",
+"ɐvˈɔɪd nˈaɪtɹeɪts ænd mˈɔːɹfiːn, bɪkˈʌz ðiːz klˈaɪənts dᵻpˈɛnd ˌɔn pɹɪlˈoʊd. ɡˈɪv aɪ vˈiː flˈuːɪdz tə səpˈɔːɹt pɹɪlˈoʊd. ænd ɡɛt ɹˈaɪtsˈaɪdᵻd lˈiːdz."
+],
+[
+"What are the signs of cardiogenic shock after an M I?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv kˌɑːɹdɪoʊdʒˈɛnɪk ʃˈɑːk ˈæftɚɹ ɐn ˈɛm ˈaɪ?"
+],
+[
+"A systolic under 90, tachycardia, cool, clammy skin, confusion, crackles, and urine output under 30 milliliters per hour. The pump is failing, so report it immediately.",
+"ɐ sɪstˈɑːlɪk ˌʌndɚ nˈaɪnti, tˌækɪkˈɑːɹdiə, kˈuːl, klˈæmi skˈɪn, kənfjˈuːʒən, kɹˈækəlz, ænd jˈʊɹɹɪn ˈaʊtpʊt ˌʌndɚ θˈɜːɾi mˈɪlɪlˌɪɾɚz pɜːɹ ˈaʊɚ. ðə pˈʌmp ɪz fˈeɪlɪŋ, sˌoʊ ɹᵻpˈɔːɹt ɪɾ ɪmˈiːdɪətli."
+],
+[
+"What does Beck's triad mean after an M I?",
+"wˌʌt dˈʌz bˈɛks tɹˈaɪæd mˈiːn ˈæftɚɹ ɐn ˈɛm ˈaɪ?"
+],
+[
+"It's hypotension, jugular vein distention, and muffled heart sounds. Together they mean cardiac tamponade, for example from a ventricular rupture. The client needs emergency pericardiocentesis or surgery.",
+"ɪts hˌaɪpoʊtˈɛnʃən, dʒˈuːɡjʊlɚ vˈeɪn dɪstˈɛnʃən, ænd mˈʌfəld hˈɑːɹt sˈaʊndz. təɡˌɛðɚ ðeɪ mˈiːn kˈɑːɹdiˌæk tˈæmpənˌeɪd, fɔːɹ ɛɡzˈæmpəl fɹʌm ɐ vɛntɹˈɪkjʊlɚ ɹˈʌptʃɚ. ðə klˈaɪənt nˈiːdz ɪmˈɜːdʒənsi pˌɛɹɪkˌɑːɹdɪˌoʊsəntˈiːsɪs ɔːɹ sˈɜːdʒɚɹi."
+],
+[
+"It's 2 to 3 days after an M I. The client has sharp chest pain that's worse with breathing and better leaning forward, and you hear a friction rub. What is it?",
+"ɪts tˈuː tə θɹˈiː dˈeɪz ˈæftɚɹ ɐn ˈɛm ˈaɪ. ðə klˈaɪənt hɐz ʃˈɑːɹp tʃˈɛst pˈeɪn ðæts wˈɜːs wɪð bɹˈiːðɪŋ ænd bˈɛɾɚ lˈiːnɪŋ fˈɔːɹwɚd, ænd juː hˈɪɹ ɐ fɹˈɪkʃən ɹˈʌb. wˌʌt ɪz ɪt?"
+],
+[
+"Pericarditis. Treat the inflammation with aspirin or en-saids, per the provider. And differentiate it from another infarction.",
+"pˌɛɹɪkɑːɹdˈaɪɾɪs. tɹˈiːt ðɪ ɪnflæmˈeɪʃən wɪð ˈæspɹɪn ɔːɹ ˈɛnsˈɛdz, pɜː ðə pɹəvˈaɪdɚ. ænd dˌɪfɚɹˈɛnʃɪˌeɪt ɪt fɹʌm ɐnˈʌðɚɹ ɪnfˈɑːɹkʃən."
+],
+[
+"Which meds does a client go home on after an M I, and why?",
+"wˌɪtʃ mˈɛdz dˈʌz ɐ klˈaɪənt ɡˌoʊ hˈoʊm ˌɔn ˈæftɚɹ ɐn ˈɛm ˈaɪ, ænd wˈaɪ?"
+],
+[
+"Aspirin and a P 2 Y 12 inhibitor, for the stent and clots. A beta blocker, to lower demand and prevent dysrhythmias. An ace inhibitor or A R B, to prevent remodeling. A high-intensity statin, to stabilize the plaque. And sublingual nitro, as needed.",
+"ˈæspɹɪn ænd ɐ pˈiː tˈuː wˈaɪ twˈɛlv ɪnhˈɪbɪɾɚ, fɚðə stˈɛnt ænd klˈɑːts. ɐ bˈeɪɾə blˈɑːkɚ, tə lˈoʊɚ dᵻmˈænd ænd pɹɪvˈɛnt dɪsɹˈɪðmiəz. ɐn ˈeɪs ɪnhˈɪbɪɾɚ ɔːɹ ɐ ˈɑːɹ bˈiː, tə pɹɪvˈɛnt ɹᵻmˈɑːdəlɪŋ. ɐ hˈaɪɪntˈɛnsᵻɾi stˈætɪn, tə stˈeɪbɪlˌaɪz ðə plˈæk. ænd sˈʌblɪŋɡwəl nˈaɪtɹoʊ, æz nˈiːdᵻd."
+],
+[
+"In cardiac rehab, when does the client stop an activity?",
+"ɪn kˈɑːɹdiˌæk ɹᵻhˈæb, wˌɛn dˈʌz ðə klˈaɪənt stˈɑːp ɐn æktˈɪvᵻɾi?"
+],
+[
+"For chest pain, dyspnea, dizziness, a heart rate more than 20 above resting, a drop in systolic pressure, or a new dysrhythmia. Sexual activity is usually okay when they can climb 2 flights of stairs without symptoms.",
+"fɔːɹ tʃˈɛst pˈeɪn, dˈɪspniə, dˈɪzɪnəs, ɐ hˈɑːɹt ɹˈeɪt mˈɔːɹ ðɐn twˈɛnti əbˌʌv ɹˈɛstɪŋ, ɐ dɹˈɑːp ɪn sɪstˈɑːlɪk pɹˈɛʃɚ, ɔːɹ ɐ nˈuː dɪsɹˈɪðmiə. sˈɛkʃuːəl æktˈɪvᵻɾi ɪz jˈuːʒuːəli oʊkˈeɪ wɛn ðeɪ kæn klˈaɪm tˈuː flˈaɪts ʌv stˈɛɹz wɪðˌaʊt sˈɪmptəmz."
+],
+[
+"Which findings separate unstable angina, en-stemmy, and stemmy?",
+"wˌɪtʃ fˈaɪndɪŋz sˈɛpɹət ʌnstˈeɪbəl ændʒˈaɪnə, ˈɛnstˌɛmi, ænd stˈɛmi?"
+],
+[
+"In unstable angina, troponin is normal, and the E C G is normal or shows S T depression or T-wave inversion. In an en-stemmy, troponin is elevated, with no S T elevation. In a stemmy, troponin is elevated, and there's S T elevation.",
+"ɪn ʌnstˈeɪbəl ændʒˈaɪnə, tɹˈɑːpənˌɪn ɪz nˈɔːɹməl, ænd ðɪ ˈiː sˈiː dʒˈiː ɪz nˈɔːɹməl ɔːɹ ʃˈoʊz ˈɛs tˈiː dᵻpɹˈɛʃən ɔːɹ tˈiːwˈeɪv ɪnvˈɜːʒən. ɪn ɐn ˈɛnstˌɛmi, tɹˈɑːpənˌɪn ɪz ˈɛlɪvˌeɪɾᵻd, wɪð nˈoʊ ˈɛs tˈiː ˌɛlɪvˈeɪʃən. ɪn ɐ stˈɛmi, tɹˈɑːpənˌɪn ɪz ˈɛlɪvˌeɪɾᵻd, ænd ðɛɹz ˈɛs tˈiː ˌɛlɪvˈeɪʃən."
+],
+[
+"How does pain relief differ between stable angina and an M I?",
+"hˌaʊ dˈʌz pˈeɪn ɹᵻlˈiːf dˈɪfɚ bᵻtwˌiːn stˈeɪbəl ændʒˈaɪnə ænd ɐn ˈɛm ˈaɪ?"
+],
+[
+"Stable angina is relieved within minutes by rest, or by 1 to 3 nitro. M I pain lasts more than 20 to 30 minutes, and it's not relieved by rest or nitroglycerin.",
+"stˈeɪbəl ændʒˈaɪnə ɪz ɹᵻlˈiːvd wɪðˌɪn mˈɪnɪts baɪ ɹˈɛst, ɔːɹ baɪ wˈʌn tə θɹˈiː nˈaɪtɹoʊ. ˈɛm aɪ pˈeɪn lˈæsts mˈɔːɹ ðɐn twˈɛnti tə θˈɜːɾi mˈɪnɪts, ænd ɪts nˌɑːt ɹᵻlˈiːvd baɪ ɹˈɛst ɔːɹ nˌaɪtɹoʊɡlˈɪsɚɹˌɪn."
+],
+[
+"What are the time-critical first steps for any chest pain?",
+"wˌʌt ɑːɹ ðə tˈaɪmkɹˈɪɾɪkəl fˈɜːst stˈɛps fɔːɹ ˌɛni tʃˈɛst pˈeɪn?"
+],
+[
+"Assess airway, breathing, circulation, and vital signs. Get a 12-lead E C G within 10 minutes, and get help. That all comes before teaching or routine tasks.",
+"ɐsˈɛs ˈɛɹweɪ, bɹˈiːðɪŋ, sˌɜːkjʊlˈeɪʃən, ænd vˈaɪɾəl sˈaɪnz. ɡɛt ɐ twˈɛlvlˈiːd ˈiː sˈiː dʒˈiː wɪðˌɪn tˈɛn mˈɪnɪts, ænd ɡɛt hˈɛlp. ðæt ˈɔːl kˈʌmz bᵻfˌɔːɹ tˈiːtʃɪŋ ɔːɹ ɹuːtˈiːn tˈæsks."
+],
+[
+"Which coronary artery supplies most of the left ventricle's front wall?",
+"wˌɪtʃ kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi səplˈaɪz mˈoʊst əv ðə lˈɛft vˈɛntɹɪkəlz fɹˈʌnt wˈɔːl?"
+],
+[
+"The left anterior descending, or L A D. A blockage here causes an anterior M I. It's large, with a high risk of pump failure, so it's sometimes called the \"widow-maker.\"",
+"ðə lˈɛft æntˈiəɹɪɚ dᵻsˈɛndɪŋ, ɔːɹ ˈɛl ɐ dˈiː. ɐ blˈɑːkɪdʒ hˈɪɹ kˈɔːzᵻz ɐn æntˈiəɹɪɚɹ ˈɛm ˈaɪ. ɪts lˈɑːɹdʒ, wɪð ɐ hˈaɪ ɹˈɪsk ʌv pˈʌmp fˈeɪlɪɹ, sˌoʊ ɪts sˈʌmtaɪmz kˈɔːld ðə \"wˈɪdoʊmˈeɪkɚ.\""
+],
+[
+"Which artery usually supplies the inferior wall and the S A and A V nodes?",
+"wˌɪtʃ ˈɑːɹɾɚɹi jˈuːʒuːəli səplˈaɪz ðɪ ɪnfˈɪɹiɚ wˈɔːl ænd ðɪ ˈɛs ɐ ænd ɐ vˈiː nˈoʊdz?"
+],
+[
+"The right coronary artery, or R C A. Inferior M Is often cause bradycardia and heart blocks.",
+"ðə ɹˈaɪt kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi, ɔːɹ ˈɑːɹ sˈiː ˈeɪ. ɪnfˈɪɹiɚɹ ˈɛm ɪz ˈɔfən kˈɔːz bɹˌædɪkˈɑːɹdiə ænd hˈɑːɹt blˈɑːks."
+],
+[
+"What does S T depression or T-wave inversion usually mean?",
+"wˌʌt dˈʌz ˈɛs tˈiː dᵻpɹˈɛʃən ɔːɹ tˈiːwˈeɪv ɪnvˈɜːʒən jˈuːʒuːəli mˈiːn?"
+],
+[
+"Ischemia, meaning reduced flow without full-thickness injury. You see it in angina, and in acute coronary syndrome without S T elevation.",
+"ɪskˈiːmiə, mˈiːnɪŋ ɹᵻdˈuːst flˈoʊ wɪðˌaʊt fˈʊlθˈɪknəs ˈɪndʒɚɹi. juː sˈiː ɪɾ ɪn ændʒˈaɪnə, ænd ɪn ɐkjˈuːt kˈɔːɹənˌɛɹi sˈɪndɹoʊm wɪðˌaʊt ˈɛs tˈiː ˌɛlɪvˈeɪʃən."
+],
+[
+"Put these in order from least to most severe: M I, stable angina, and unstable angina.",
+"pˌʊt ðiːz ɪn ˈɔːɹdɚ fɹʌm lˈiːst tə mˈoʊst sᵻvˈɪɹ: ˈɛm ˈaɪ, stˈeɪbəl ændʒˈaɪnə, ænd ʌnstˈeɪbəl ændʒˈaɪnə."
+],
+[
+"Stable angina, then unstable angina, then M I. Unstable angina is the warning stage before infarction.",
+"stˈeɪbəl ændʒˈaɪnə, ðˈɛn ʌnstˈeɪbəl ændʒˈaɪnə, ðˈɛn ˈɛm ˈaɪ. ʌnstˈeɪbəl ændʒˈaɪnə ɪz ðə wˈɔːɹnɪŋ stˈeɪdʒ bᵻfˌɔːɹ ɪnfˈɑːɹkʃən."
+],
+[
+"What is metabolic syndrome?",
+"wˌʌt ɪz mˌɛɾəbˈɑːlɪk sˈɪndɹoʊm?"
+],
+[
+"It's a cluster that raises the risk of coronary artery disease. It includes abdominal obesity, high triglycerides, low H D L, high blood pressure, and high fasting glucose, from insulin resistance. Having three or more means metabolic syndrome.",
+"ɪts ɐ klˈʌstɚ ðæt ɹˈeɪzᵻz ðə ɹˈɪsk ʌv kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi dɪzˈiːz. ɪɾ ɪŋklˈuːdz æbdˈɑːmɪnəl oʊbˈiːsəɾi, hˈaɪ tɹˈɪɡlɪsɚɹˌaɪdz, lˈoʊ ˈeɪtʃ dˈiː ˈɛl, hˈaɪ blˈʌd pɹˈɛʃɚ, ænd hˈaɪ fˈæstɪŋ ɡlˈuːkoʊs, fɹʌm ˈɪnsəlˌɪn ɹᵻsˈɪstəns. hˌævɪŋ θɹˈiː ɔːɹ mˈɔːɹ mˈiːnz mˌɛɾəbˈɑːlɪk sˈɪndɹoʊm."
+],
+[
+"What does a coronary angiogram, or cardiac cath, show?",
+"wˌʌt dˈʌz ɐ kˈɔːɹənˌɛɹi ˈæŋɡɪˌɑːɡɹæm, ɔːɹ kˈɑːɹdiˌæk kˈæθ, ʃˈoʊ?"
+],
+[
+"Where the coronary arteries are narrowed, and how much, using contrast dye. It can lead straight to P C I and stenting.",
+"wˌɛɹ ðə kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹiz ɑːɹ nˈæɹoʊd, ænd hˌaʊ mˈʌtʃ, jˈuːzɪŋ kˈɑːntɹæst dˈaɪ. ɪt kæn lˈiːd stɹˈeɪt tə pˈiː sˈiː aɪ ænd stˈɛntɪŋ."
+],
+[
+"Before a cardiac cath, what should the nurse check and report?",
+"bᵻfˌɔːɹ ɐ kˈɑːɹdiˌæk kˈæθ, wˌʌt ʃˌʊd ðə nˈɜːs tʃˈɛk ænd ɹᵻpˈɔːɹt?"
+],
+[
+"Any prior reaction to contrast. Kidney function, meaning creatinine. Anticoagulants, and metformin, which is often held. Pregnancy, and baseline pulses. The client is N P O as ordered, with the consent signed.",
+"ˌɛni pɹˈaɪɚ ɹɪˈækʃən tə kəntɹˈæst. kˈɪdni fˈʌŋkʃən, mˈiːnɪŋ kɹiːˈeɪtɪnˌaɪn. ˌæntɪkoʊˈæɡjʊlənts, ænd mˈɛtfɔːɹmˌɪn, wˌɪtʃ ɪz ˈɔfən hˈɛld. pɹˈɛɡnənsi, ænd bˈeɪslaɪn pˈʌlsᵻz. ðə klˈaɪənt ɪz ˈɛn pˈiː ˈoʊ æz ˈɔːɹdɚd, wɪððə kənsˈɛnt sˈaɪnd."
+],
+[
+"After a femoral cath, what positioning and activity orders are typical?",
+"ˈæftɚɹ ɐ fˈɛmɚɹəl kˈæθ, wˌʌt pəzˈɪʃənɪŋ ænd æktˈɪvᵻɾi ˈɔːɹdɚz ɑːɹ tˈɪpɪkəl?"
+],
+[
+"Bed rest, with the affected leg straight, and the head of the bed at 30 degrees or less for several hours, per protocol. Check the site and distal pulses frequently. Encourage fluids to flush out the contrast.",
+"bˈɛd ɹˈɛst, wɪððɪ ɐfˈɛktᵻd lˈɛɡ stɹˈeɪt, ænd ðə hˈɛd ʌvðə bˈɛd æt θˈɜːɾi dᵻɡɹˈiːz ɔːɹ lˈɛs fɔːɹ sˈɛvɹəl ˈaʊɚz, pɜː pɹˈoʊɾəkˌɑːl. tʃˈɛk ðə sˈaɪt ænd dɪstˈæl pˈʌlsᵻz fɹˈiːkwəntli. ɛŋkˈɜːɹɪdʒ flˈuːɪdz tə flˈʌʃ ˈaʊt ðə kˈɑːntɹæst."
+],
+[
+"A client on a statin reports dark urine and severe muscle weakness. What's the concern?",
+"ɐ klˈaɪənt ˌɔn ɐ stˈætɪn ɹᵻpˈɔːɹts dˈɑːɹk jˈʊɹɹɪn ænd sᵻvˈɪɹ mˈʌsəl wˈiːknəs. wˌʌts ðə kənsˈɜːn?"
+],
+[
+"Rhabdomyolysis. Hold the statin and report it. Expect a C K and kidney labs.",
+"ɹˌæbdəmɪˈɑːləsˌɪs. hˈoʊld ðə stˈætɪn ænd ɹᵻpˈɔːɹt ɪt. ɛkspˈɛkt ɐ sˈiː kˈeɪ ænd kˈɪdni lˈæbz."
+],
+[
+"Why are bile acid sequestrants, like cholestyramine, taken apart from other meds?",
+"wˌaɪ ɑːɹ bˈaɪl ˈæsɪd sˈiːkwɛstɹənts, lˈaɪk koʊlstˈɪɹɐmˌiːn, tˈeɪkən ɐpˈɑːɹt fɹʌm ˈʌðɚ mˈɛdz?"
+],
+[
+"They bind other drugs and fat-soluble vitamins. Take other meds 1 hour before, or 4 to 6 hours after. Common side effects are constipation and bloating.",
+"ðeɪ bˈaɪnd ˈʌðɚ dɹˈʌɡz ænd fˈætsˈɑːljuːbəl vˈaɪɾəmɪnz. tˈeɪk ˈʌðɚ mˈɛdz wˈʌn ˈaʊɚ bᵻfˈɔːɹ, ɔːɹ fˈɔːɹ tə sˈɪks ˈaʊɚz ˈæftɚ. kˈɑːmən sˈaɪd ɪfˈɛkts ɑːɹ kˌɑːnstɪpˈeɪʃən ænd blˈoʊɾɪŋ."
+],
+[
+"What is variant, or Prinzmetal, angina?",
+"wˌʌt ɪz vˈɛɹiənt, ɔːɹ pɹˈɪnzmɛɾəl, ændʒˈaɪnə?"
+],
+[
+"It's chest pain at rest, often in the early morning, from a coronary artery spasm. There's temporary S T elevation. It's treated with calcium channel blockers and nitrates.",
+"ɪts tʃˈɛst pˈeɪn æt ɹˈɛst, ˈɔfən ɪnðɪ ˈɜːli mˈɔːɹnɪŋ, fɹʌm ɐ kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi spˈæzəm. ðɛɹz tˈɛmpɚɹˌɛɹi ˈɛs tˈiː ˌɛlɪvˈeɪʃən. ɪts tɹˈiːɾᵻd wɪð kˈælsiəm tʃˈænəl blˈɑːkɚz ænd nˈaɪtɹeɪts."
+],
+[
+"What questions describe chest pain fully?",
+"wˌʌt kwˈɛstʃənz dᵻskɹˈaɪb tʃˈɛst pˈeɪn fˈʊli?"
+],
+[
+"Ask about onset, location, duration, and character. Ask what makes it worse or better, whether it radiates, and about associated symptoms, timing, and severity. One tool is P Q R S T: provoke, quality, region or radiation, severity, and timing.",
+"ˈæsk ɐbˌaʊt ˈɑːnsɛt, loʊkˈeɪʃən, dʊɹɹˈeɪʃən, ænd kˈæɹɪktɚ. ˈæsk wʌt mˌeɪks ɪt wˈɜːs ɔːɹ bˈɛɾɚ, wˈɛðɚɹ ɪt ɹˈeɪdɪˌeɪts, ænd ɐbˌaʊt ɐsˈoʊsɪˌeɪɾᵻd sˈɪmptəmz, tˈaɪmɪŋ, ænd səvˈɛɹᵻɾi. wˈʌn tˈuːl ɪz pˈiː kjˈuː ˈɑːɹ ˈɛs tˈiː: pɹəvˈoʊk, kwˈɔlᵻɾi, ɹˈiːdʒən ɔːɹ ɹˌeɪdɪˈeɪʃən, səvˈɛɹᵻɾi, ænd tˈaɪmɪŋ."
+],
+[
+"Can a client with stable angina use nitroglycerin before exertion?",
+"kæn ɐ klˈaɪənt wɪð stˈeɪbəl ændʒˈaɪnə jˈuːs nˌaɪtɹoʊɡlˈɪsɚɹˌɪn bᵻfˌɔːɹ ɛɡzˈɜːʃən?"
+],
+[
+"Yes. Taking sublingual nitro 5 to 10 minutes before a known trigger, like stairs, sex, or exercise, can prevent an episode.",
+"jˈɛs. tˈeɪkɪŋ sˈʌblɪŋɡwəl nˈaɪtɹoʊ fˈaɪv tə tˈɛn mˈɪnɪts bᵻfˌɔːɹ ɐ nˈoʊn tɹˈɪɡɚ, lˈaɪk stˈɛɹz, sˈɛks, ɔːɹ ˈɛksɚsˌaɪz, kæn pɹɪvˈɛnt ɐn ˈɛpɪsˌoʊd."
+],
+[
+"How should a client with stable angina start exercising?",
+"hˌaʊ ʃˌʊd ɐ klˈaɪənt wɪð stˈeɪbəl ændʒˈaɪnə stˈɑːɹt ˈɛksɚsˌaɪzɪŋ?"
+],
+[
+"Gradually, after the provider clears it. Warm up and cool down. Avoid exertion in extreme heat or cold, or right after meals. Stop for chest pain, dyspnea, or dizziness.",
+"ɡɹˈædʒuːəli, ˈæftɚ ðə pɹəvˈaɪdɚ klˈɪɹz ɪt. wˈɔːɹm ˌʌp ænd kˈuːl dˈaʊn. ɐvˈɔɪd ɛɡzˈɜːʃən ɪn ɛkstɹˈiːm hˈiːt ɔːɹ kˈoʊld, ɔːɹ ɹˈaɪt ˈæftɚ mˈiːlz. stˈɑːp fɔːɹ tʃˈɛst pˈeɪn, dˈɪspniə, ɔːɹ dˈɪzɪnəs."
+],
+[
+"What do you need to know about ranolazine?",
+"wˌʌt dˈuː juː nˈiːd tə nˈoʊ ɐbˌaʊt ɹˈænəlˌæziːn?"
+],
+[
+"It reduces angina without lowering heart rate or blood pressure. It can prolong the Q T interval, and it has many drug interactions. It's used when other drugs aren't enough.",
+"ɪt ɹᵻdˈuːsᵻz ændʒˈaɪnə wɪðˌaʊt lˈoʊɚɹɪŋ hˈɑːɹt ɹˈeɪt ɔːɹ blˈʌd pɹˈɛʃɚ. ɪt kæn pɹəlˈɔŋ ðə kjˈuː tˈiː ˈɪntɚvəl, ænd ɪt hɐz mˈɛni dɹˈʌɡ ˌɪntɚɹˈækʃənz. ɪts jˈuːzd wɛn ˈʌðɚ dɹˈʌɡz ˌɑːɹnt ɪnˈʌf."
+],
+[
+"A client's on I V nitroglycerin, and the blood pressure drops to 82 over 50, with dizziness. What do you do?",
+"ɐ klˈaɪənts ˌɔn aɪ vˈiː nˌaɪtɹoʊɡlˈɪsɚɹˌɪn, ænd ðə blˈʌd pɹˈɛʃɚ dɹˈɑːps tʊ ˈeɪɾi tˈuː ˌoʊvɚ fˈɪfti, wɪð dˈɪzɪnəs. wˌʌt dˈuː juː dˈuː?"
+],
+[
+"Stop or reduce the infusion, per protocol. Lay the client flat, or raise the legs, if they're not in pulmonary edema. Notify the provider. Titrate to keep the systolic above about 90 to 100.",
+"stˈɑːp ɔːɹ ɹᵻdˈuːs ðɪ ɪnfjˈuːʒən, pɜː pɹˈoʊɾəkˌɑːl. lˈeɪ ðə klˈaɪənt flˈæt, ɔːɹ ɹˈeɪz ðə lˈɛɡz, ɪf ðeɪɚ nˌɑːt ɪn pˈʌlmənˌɛɹi ˈɛdᵻmə. nˈoʊɾᵻfˌaɪ ðə pɹəvˈaɪdɚ. taɪtɹˈeɪt tə kˈiːp ðə sɪstˈɑːlɪk əbˌʌv ɐbˌaʊt nˈaɪnti tə wˈʌnhˈʌndɹɪd."
+],
+[
+"What do you teach a client taking clopidogrel?",
+"wˌʌt dˈuː juː tˈiːtʃ ɐ klˈaɪənt tˈeɪkɪŋ kloʊpˈɪdəɡɹˌɛl?"
+],
+[
+"Take it daily as prescribed, and don't stop it without the cardiologist. Report bleeding or black stools. Tell dentists and surgeons before procedures. And avoid en-saids unless they're approved.",
+"tˈeɪk ɪt dˈeɪli æz pɹɪskɹˈaɪbd, ænd dˈoʊnt stˈɑːp ɪt wɪðˌaʊt ðə kˌɑːɹdɪˈoʊlədʒˌɪst. ɹᵻpˈɔːɹt blˈiːdɪŋ ɔːɹ blˈæk stˈuːlz. tˈɛl dˈɛntɪsts ænd sˈɜːdʒənz bᵻfˌɔːɹ pɹəsˈiːdʒɚz. ænd ɐvˈɔɪd ˈɛnsˈɛdz ʌnlˈɛs ðeɪɚɹ ɐpɹˈuːvd."
+],
+[
+"Why is enoxaparin given in unstable angina?",
+"wˌaɪ ɪz ɪnˌɑːksəpˈæɹɪn ɡˈɪvən ɪn ʌnstˈeɪbəl ændʒˈaɪnə?"
+],
+[
+"It keeps the clot from growing while the plaque heals and the client is evaluated for P C I.",
+"ɪt kˈiːps ðə klˈɑːt fɹʌm ɡɹˈoʊɪŋ wˌaɪl ðə plˈæk hˈiːlz ænd ðə klˈaɪənt ɪz ɪvˈæljuːˌeɪɾᵻd fɔːɹ pˈiː sˈiː ˈaɪ."
+],
+[
+"A client on a heparin infusion has an A P T T of 125 seconds, and the baseline was 30. What do you do?",
+"ɐ klˈaɪənt ˌɔn ɐ hˈɛpɚɹˌɪn ɪnfjˈuːʒən hɐz ɐn ɐ pˈiː tˈiː tˈiː ʌv wˈʌnhˈʌndɹɪd twˈɛnti fˈaɪv sˈɛkəndz, ænd ðə bˈeɪslaɪn wʌz θˈɜːɾi. wˌʌt dˈuː juː dˈuː?"
+],
+[
+"That's above the therapeutic range, which is about 1.5 to 2.5 times the control. Hold or reduce it per protocol, assess for bleeding, and notify the provider. Protamine is the antidote.",
+"ðæts əbˌʌv ðə θˌɛɹəpjˈuːɾɪk ɹˈeɪndʒ, wˌɪtʃ ɪz ɐbˌaʊt wˈʌn pɔɪnt fˈaɪv tə tˈuː pɔɪnt fˈaɪv tˈaɪmz ðə kəntɹˈoʊl. hˈoʊld ɔːɹ ɹᵻdˈuːs ɪt pɜː pɹˈoʊɾəkˌɑːl, ɐsˈɛs fɔːɹ blˈiːdɪŋ, ænd nˈoʊɾᵻfˌaɪ ðə pɹəvˈaɪdɚ. pɹˈoʊɾɐmˌiːn ɪz ðɪ ˈæntɪdˌoʊt."
+],
+[
+"During femoral sheath removal, the heart rate drops to 44 and the blood pressure to 78 over 40, with sweating. What's happening?",
+"dˈʊɹɹɪŋ fˈɛmɚɹəl ʃˈiːθ ɹᵻmˈuːvəl, ðə hˈɑːɹt ɹˈeɪt dɹˈɑːps tə fˈɔːɹɾi fˈɔːɹ ænd ðə blˈʌd pɹˈɛʃɚ tə sˈɛvənti ˈeɪt ˌoʊvɚ fˈɔːɹɾi, wɪð swˈɛɾɪŋ. wˌʌts hˈæpənɪŋ?"
+],
+[
+"A vasovagal response. Stop the pressure briefly, per protocol, and lay the client flat. Give I V fluids and atropine as ordered, and call for help.",
+"ɐ vˈæsəvˌæɡəl ɹᵻspˈɑːns. stˈɑːp ðə pɹˈɛʃɚ bɹˈiːfli, pɜː pɹˈoʊɾəkˌɑːl, ænd lˈeɪ ðə klˈaɪənt flˈæt. ɡˈɪv aɪ vˈiː flˈuːɪdz ænd ˈætɹəpˌaɪn æz ˈɔːɹdɚd, ænd kˈɔːl fɔːɹ hˈɛlp."
+],
+[
+"After a radial P C I, the hand is cool and pale with slow capillary refill. What do you do?",
+"ˈæftɚɹ ɐ ɹˈeɪdɪəl pˈiː sˈiː ˈaɪ, ðə hˈænd ɪz kˈuːl ænd pˈeɪl wɪð slˈoʊ kˈæpɪlɚɹi ɹᵻfˈɪl. wˌʌt dˈuː juː dˈuː?"
+],
+[
+"The radial artery may be occluded, or the band may be too tight. Notify the provider immediately, loosen the band per protocol, and reassess circulation.",
+"ðə ɹˈeɪdɪəl ˈɑːɹɾɚɹi mˈeɪ biː əklˈuːdᵻd, ɔːɹ ðə bˈænd mˈeɪ biː tˈuː tˈaɪt. nˈoʊɾᵻfˌaɪ ðə pɹəvˈaɪdɚɹ ɪmˈiːdɪətli, lˈuːsən ðə bˈænd pɜː pɹˈoʊɾəkˌɑːl, ænd ɹˌiːɐsˈɛs sˌɜːkjʊlˈeɪʃən."
+],
+[
+"What's the purpose of P C I?",
+"wˌʌts ðə pˈɜːpəs ʌv pˈiː sˈiː ˈaɪ?"
+],
+[
+"To open the blocked coronary artery with a balloon, and usually a stent. That restores flow to the heart muscle.",
+"tʊ ˈoʊpən ðə blˈɑːkt kˈɔːɹənˌɛɹi ˈɑːɹɾɚɹi wɪð ɐ bəlˈuːn, ænd jˈuːʒuːəli ɐ stˈɛnt. ðæt ɹᵻstˈɔːɹz flˈoʊ tə ðə hˈɑːɹt mˈʌsəl."
+],
+[
+"Why do you monitor kidney function after a cath or P C I?",
+"wˌaɪ dˈuː juː mˈɑːnɪɾɚ kˈɪdni fˈʌŋkʃən ˈæftɚɹ ɐ kˈæθ ɔːɹ pˈiː sˈiː ˈaɪ?"
+],
+[
+"Contrast dye can cause acute kidney injury. Check creatinine and urine output, encourage fluids unless they're restricted, and hold metformin as ordered.",
+"kˈɑːntɹæst dˈaɪ kæn kˈɔːz ɐkjˈuːt kˈɪdni ˈɪndʒɚɹi. tʃˈɛk kɹiːˈeɪtɪnˌaɪn ænd jˈʊɹɹɪn ˈaʊtpʊt, ɛŋkˈɜːɹɪdʒ flˈuːɪdz ʌnlˈɛs ðeɪɚ ɹᵻstɹˈɪktᵻd, ænd hˈoʊld mˈɛtfɔːɹmˌɪn æz ˈɔːɹdɚd."
+],
+[
+"Why does a client having an M I have cool, clammy, sweaty skin?",
+"wˌaɪ dˈʌz ɐ klˈaɪənt hˌævɪŋ ɐn ˈɛm aɪ hæv kˈuːl, klˈæmi, swˈɛɾi skˈɪn?"
+],
+[
+"Pain and low cardiac output set off the sympathetic response, which causes vasoconstriction and sweating.",
+"pˈeɪn ænd lˈoʊ kˈɑːɹdiˌæk ˈaʊtpʊt sˈɛt ˈɔf ðə sˌɪmpəθˈɛɾɪk ɹᵻspˈɑːns, wˌɪtʃ kˈɔːzᵻz vˌæsəkənstɹˈɪkʃən ænd swˈɛɾɪŋ."
+],
+[
+"What are the classic E C G changes over time in a stemmy?",
+"wˌʌt ɑːɹ ðə klˈæsɪk ˈiː sˈiː dʒˈiː tʃˈeɪndʒᵻz ˌoʊvɚ tˈaɪm ɪn ɐ stˈɛmi?"
+],
+[
+"First, hyperacute T waves. Then S T elevation, then T-wave inversion, and then pathologic Q waves.",
+"fˈɜːst, hˌaɪpɚɹɐkjˈuːt tˈiː wˈeɪvz. ðˈɛn ˈɛs tˈiː ˌɛlɪvˈeɪʃən, ðˈɛn tˈiːwˈeɪv ɪnvˈɜːʒən, ænd ðˈɛn pˌæθəlˈɑːdʒɪk kjˈuː wˈeɪvz."
+],
+[
+"What position and environment help a client in the first hours of an M I?",
+"wˌʌt pəzˈɪʃən ænd ɛnvˈaɪɹənmənt hˈɛlp ɐ klˈaɪənt ɪnðə fˈɜːst ˈaʊɚz əvən ˈɛm ˈaɪ?"
+],
+[
+"Semi-Fowler's, with bed or chair rest, in a quiet, calm environment. Give oxygen if they're hypoxic, and explain care to reduce anxiety. All of that lowers oxygen demand.",
+"sˈɛmaɪfˈaʊlɚz, wɪð bˈɛd ɔːɹ tʃˈɛɹ ɹˈɛst, ɪn ɐ kwˈaɪət, kˈɑːm ɛnvˈaɪɹənmənt. ɡˈɪv ˈɑːksɪdʒən ɪf ðeɪɚ hˌaɪpoʊzˈɪk, ænd ɛksplˈeɪn kˈɛɹ tə ɹᵻdˈuːs æŋzˈaɪəɾi. ˈɔːl ʌv ðæt lˈoʊɚz ˈɑːksɪdʒən dᵻmˈænd."
+],
+[
+"How do you prevent straining, or the Valsalva maneuver, after an M I?",
+"hˌaʊ dˈuː juː pɹɪvˈɛnt stɹˈeɪnɪŋ, ɔːɹ ðə vælsˈælvə mənˈuːvɚ, ˈæftɚɹ ɐn ˈɛm ˈaɪ?"
+],
+[
+"Use stool softeners, a bedside commode, and fiber and fluids as allowed. Teach the client not to hold their breath when moving or having a bowel movement.",
+"jˈuːs stˈuːl sˈɔfənɚz, ɐ bˈɛdsaɪd kəmˈoʊd, ænd fˈaɪbɚ ænd flˈuːɪdz æz ɐlˈaʊd. tˈiːtʃ ðə klˈaɪənt nˌɑːt tə hˈoʊld ðɛɹ bɹˈɛθ wɛn mˈuːvɪŋ ɔːɹ hˌævɪŋ ɐ bˈaʊəl mˈuːvmənt."
+],
+[
+"What are the contraindications to fibrinolytic therapy?",
+"wˌʌt ɑːɹ ðə kˌɑːntɹəˌɪndɪkˈeɪʃənz tə fˌɪbɹɪnəlˈɪɾɪk θˈɛɹəpi?"
+],
+[
+"Any prior bleed in the brain, an ischemic stroke within 3 months, or a known brain tumor or aneurysm. Active internal bleeding, or suspected aortic dissection. And recent major surgery or head trauma.",
+"ˌɛni pɹˈaɪɚ blˈiːd ɪnðə bɹˈeɪn, ɐn ɪskˈiːmɪk stɹˈoʊk wɪðˌɪn θɹˈiː mˈʌnθs, ɔːɹ ɐ nˈoʊn bɹˈeɪn tˈuːmɚ ɔːɹ ˈænjɚɹˌɪzəm. ˈæktɪv ɪntˈɜːnəl blˈiːdɪŋ, ɔːɹ səspˈɛktᵻd eɪˈɔːɹɾɪk daɪsˈɛkʃən. ænd ɹˈiːsənt mˈeɪdʒɚ sˈɜːdʒɚɹi ɔːɹ hˈɛd tɹˈɔːmə."
+],
+[
+"Two days after an M I, a client has sudden dyspnea, crackles, pink, frothy sputum, and a new loud murmur. What's suspected?",
+"tˈuː dˈeɪz ˈæftɚɹ ɐn ˈɛm ˈaɪ, ɐ klˈaɪənt hɐz sˈʌdən dˈɪspniə, kɹˈækəlz, pˈɪŋk, fɹˈɑːθi spjˈuːɾəm, ænd ɐ nˈuː lˈaʊd mˈɜːmɚ. wˌʌts səspˈɛktᵻd?"
+],
+[
+"A papillary muscle rupture. That leads to acute mitral regurgitation, and then pulmonary edema. It's an emergency. Notify the provider, support oxygenation, and prepare for surgery.",
+"ɐ pˈæpɪlɚɹi mˈʌsəl ɹˈʌptʃɚ. ðæt lˈiːdz tʊ ɐkjˈuːt mˈɪtɹəl ɹᵻɡˌɜːdʒɪtˈeɪʃən, ænd ðˈɛn pˈʌlmənˌɛɹi ˈɛdᵻmə. ɪts ɐn ɪmˈɜːdʒənsi. nˈoʊɾᵻfˌaɪ ðə pɹəvˈaɪdɚ, səpˈɔːɹt ˌɑːksɪdʒənˈeɪʃən, ænd pɹɪpˈɛɹ fɔːɹ sˈɜːdʒɚɹi."
+],
+[
+"Which psychological responses are common after an M I and have to be assessed?",
+"wˌɪtʃ saɪkəlˈɑːdʒɪkəl ɹᵻspˈɑːnsᵻz ɑːɹ kˈɑːmən ˈæftɚɹ ɐn ˈɛm aɪ ænd hæv təbi ɐsˈɛst?"
+],
+[
+"Depression and anxiety, including fear of dying, and denial. Depression worsens outcomes, so screen and refer. Denial can delay seeking care.",
+"dᵻpɹˈɛʃən ænd æŋzˈaɪəɾi, ɪŋklˈuːdɪŋ fˈɪɹ ʌv dˈaɪɪŋ, ænd dᵻnˈaɪəl. dᵻpɹˈɛʃən wˈɜːsənz ˈaʊtkʌmz, sˌoʊ skɹˈiːn ænd ɹᵻfˈɜː. dᵻnˈaɪəl kæn dᵻlˈeɪ sˈiːkɪŋ kˈɛɹ."
+],
+[
+"After an M I, a client has a heart rate of 42, with dizziness and a blood pressure of 80 over 48. What do you anticipate?",
+"ˈæftɚɹ ɐn ˈɛm ˈaɪ, ɐ klˈaɪənt hɐz ɐ hˈɑːɹt ɹˈeɪt ʌv fˈɔːɹɾi tˈuː, wɪð dˈɪzɪnəs ænd ɐ blˈʌd pɹˈɛʃɚɹ ʌv ˈeɪɾi ˌoʊvɚ fˈɔːɹɾi ˈeɪt. wˌʌt dˈuː juː æntˈɪsᵻpˌeɪt?"
+],
+[
+"This is symptomatic bradycardia, often from an inferior M I or heart block. Anticipate atropine, and transcutaneous pacing if needed. Notify the provider immediately.",
+"ðɪs ɪz sˌɪmptəmˈæɾɪk bɹˌædɪkˈɑːɹdiə, ˈɔfən fɹʌm ɐn ɪnfˈɪɹiɚɹ ˈɛm aɪ ɔːɹ hˈɑːɹt blˈɑːk. æntˈɪsᵻpˌeɪt ˈætɹəpˌaɪn, ænd tɹænskjuːtˈeɪniəs pˈeɪsɪŋ ɪf nˈiːdᵻd. nˈoʊɾᵻfˌaɪ ðə pɹəvˈaɪdɚɹ ɪmˈiːdɪətli."
+]
+]

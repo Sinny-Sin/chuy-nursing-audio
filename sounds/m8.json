@@ -1,0 +1,858 @@
+[
+[
+"What is cancer?",
+"wˌʌt ɪz kˈænsɚ?"
+],
+[
+"D N A mutations make a cell form a clone that grows abnormally. It evades growth signals and the immune system, then invades and metastasizes.",
+"dˈiː ˈɛn ɐ mjuːtˈeɪʃənz mˌeɪk ɐ sˈɛl fˈɔːɹm ɐ klˈoʊn ðæt ɡɹˈoʊz ɐbnˈɔːɹməli. ɪɾ ɪvˈeɪdz ɡɹˈoʊθ sˈɪɡnəlz ænd ðɪ ɪmjˈuːn sˈɪstəm, ðˈɛn ɪnvˈeɪdz ænd mˌɛɾəstˈæsaɪzᵻz."
+],
+[
+"What are benign tumor cells like?",
+"wˌʌt ɑːɹ bᵻnˈaɪn tˈuːmɚ sˈɛlz lˈaɪk?"
+],
+[
+"They're well differentiated and encapsulated. They grow by expansion, and they don't metastasize.",
+"ðeɪɚ wˈɛl dˌɪfɚɹˈɛnʃɪˌeɪɾᵻd ænd ɛŋkˈæpsjʊlˌeɪɾᵻd. ðeɪ ɡɹˈoʊ baɪ ɛkspˈænʃən, ænd ðeɪ dˈoʊnt mˌɛɾəstˈæsaɪz."
+],
+[
+"What are malignant tumor cells like?",
+"wˌʌt ɑːɹ məlˈɪɡnənt tˈuːmɚ sˈɛlz lˈaɪk?"
+],
+[
+"They're undifferentiated, and they infiltrate tissue. They spread through the blood and lymph, and they cause systemic effects.",
+"ðeɪɚɹ ʌndˌɪfɚɹˈɛnʃɪˌeɪɾᵻd, ænd ðeɪ ˈɪnfɪltɹˌeɪt tˈɪʃuː. ðeɪ spɹˈɛd θɹuː ðə blˈʌd ænd lˈɪmf, ænd ðeɪ kˈɔːz sɪstˈɛmɪk ɪfˈɛkts."
+],
+[
+"What are the three stages of carcinogenesis?",
+"wˌʌt ɑːɹ ðə θɹˈiː stˈeɪdʒᵻz ʌv kˌɑːɹsɪnoʊdʒˈɛnᵻsˌɪs?"
+],
+[
+"First is initiation, which is D N A damage. Next is promotion, which is repeated exposure, and it's reversible if the exposure is removed. Last is progression, with angiogenesis, invasion, and metastasis.",
+"fˈɜːst ɪz ɪnˌɪʃɪˈeɪʃən, wˌɪtʃ ɪz dˈiː ˈɛn ɐ dˈæmɪdʒ. nˈɛkst ɪz pɹəmˈoʊʃən, wˌɪtʃ ɪz ɹᵻpˈiːɾᵻd ɛkspˈoʊʒɚ, ænd ɪts ɹᵻvˈɜːsᵻbəl ɪf ðɪ ɛkspˈoʊʒɚɹ ɪz ɹᵻmˈuːvd. lˈæst ɪz pɹəɡɹˈɛʃən, wɪð ˌæŋɡɪoʊdʒˈɛnᵻsˌɪs, ɪnvˈeɪʒən, ænd mˌɛɾəstˈɑːsiz."
+],
+[
+"Which stage of carcinogenesis is reversible, and why does it matter?",
+"wˌɪtʃ stˈeɪdʒ ʌv kˌɑːɹsɪnoʊdʒˈɛnᵻsˌɪs ɪz ɹᵻvˈɜːsᵻbəl, ænd wˌaɪ dˈʌz ɪt mˈæɾɚ?"
+],
+[
+"Promotion. Removing the promoter is the basis of prevention.",
+"pɹəmˈoʊʃən. ɹᵻmˈuːvɪŋ ðə pɹəmˈoʊɾɚɹ ɪz ðə bˈeɪsɪs ʌv pɹɪvˈɛnʃən."
+],
+[
+"What cell changes happen before cancer?",
+"wˌʌt sˈɛl tʃˈeɪndʒᵻz hˈæpən bᵻfˌɔːɹ kˈænsɚ?"
+],
+[
+"Hyperplasia, then dysplasia, then carcinoma in situ.",
+"hˌaɪpɚplˈæʒə, ðˈɛn dɪsplˈeɪʒə, ðˈɛn kˌɑːɹsɪnˈoʊmə ɪn sˈɪɾuː."
+],
+[
+"What is angiogenesis?",
+"wˌʌt ɪz ˌæŋɡɪoʊdʒˈɛnᵻsˌɪs?"
+],
+[
+"It's when a tumor grows its own blood vessels to get nutrients.",
+"ɪts wɛn ɐ tˈuːmɚ ɡɹˈoʊz ɪts ˈoʊn blˈʌd vˈɛsəlz tə ɡɛt njˈuːtɹiənts."
+],
+[
+"What's the difference between proto-oncogenes and tumor suppressor genes?",
+"wˌʌts ðə dˈɪfɹəns bᵻtwˌiːn pɹˈoʊɾoʊˈɑːŋkoʊdʒˌiːnz ænd tˈuːmɚ səpɹˈɛsɚ dʒˈiːnz?"
+],
+[
+"Proto-oncogenes are the \"on switches\" for growth. Tumor suppressors, like B R C A 1 and 2, are the \"off switches.\" A mutation in one of those removes the brake.",
+"pɹˈoʊɾoʊˈɑːŋkoʊdʒˌiːnz ɑːɹ ðɪ \"ˌɔn swˈɪtʃᵻz\" fɔːɹ ɡɹˈoʊθ. tˈuːmɚ səpɹˈɛsɚz, lˈaɪk bˈiː ˈɑːɹ sˈiː ɐ wˈʌn ænd tˈuː, ɑːɹ ðɪ \"ˈɔf swˈɪtʃᵻz.\" ɐ mjuːtˈeɪʃən ɪn wˈʌn ʌv ðoʊz ɹᵻmˈuːvz ðə bɹˈeɪk."
+],
+[
+"What's the most common type of cancer by tissue?",
+"wˌʌts ðə mˈoʊst kˈɑːmən tˈaɪp ʌv kˈænsɚ baɪ tˈɪʃuː?"
+],
+[
+"Carcinoma, which comes from epithelial tissue. It makes up 80 to 90 percent of cancers.",
+"kˌɑːɹsɪnˈoʊmə, wˌɪtʃ kˈʌmz fɹʌm ˌɛpɪθˈɛlɪəl tˈɪʃuː. ɪt mˌeɪks ˌʌp ˈeɪɾi tə nˈaɪnti pɚsˈɛnt ʌv kˈænsɚz."
+],
+[
+"What is a sarcoma?",
+"wˌʌt ɪz ɐ sɑːɹkˈoʊmə?"
+],
+[
+"It's cancer of connective tissue, like bone, cartilage, fat, and muscle.",
+"ɪts kˈænsɚɹ ʌv kənˈɛktɪv tˈɪʃuː, lˈaɪk bˈoʊn, kˈɑːɹɾɪlɪdʒ, fˈæt, ænd mˈʌsəl."
+],
+[
+"What are the two main routes of metastasis?",
+"wˌʌt ɑːɹ ðə tˈuː mˈeɪn ɹˈaʊts ʌv mˌɛɾəstˈɑːsiz?"
+],
+[
+"Lymphatic and hematogenous, which means through the blood. Lymphatic is the most common route for breast cancer, and it goes to the axillary nodes.",
+"lɪmfˈæɾɪk ænd hˌɛmɐtˈɑːdʒənəs, wˌɪtʃ mˈiːnz θɹuː ðə blˈʌd. lɪmfˈæɾɪk ɪz ðə mˈoʊst kˈɑːmən ɹˈaʊt fɔːɹ bɹˈɛst kˈænsɚ, ænd ɪt ɡoʊz tə ðɪ ˈæksɪlɚɹi nˈoʊdz."
+],
+[
+"What's the single most lethal carcinogen?",
+"wˌʌts ðə sˈɪŋɡəl mˈoʊst lˈiːθəl kˈɑːɹsɪnədʒən?"
+],
+[
+"Tobacco. It causes about 30 percent of cancer deaths.",
+"təbˈækoʊ. ɪt kˈɔːzᵻz ɐbˌaʊt θˈɜːɾi pɚsˈɛnt ʌv kˈænsɚ dˈɛθs."
+],
+[
+"Which viruses are linked to cancer?",
+"wˌɪtʃ vˈaɪɹəsᵻz ɑːɹ lˈɪŋkt tə kˈænsɚ?"
+],
+[
+"H P V, hepatitis B, and Epstein-Barr virus.",
+"ˈeɪtʃ pˈiː vˈiː, hˌɛpɐtˈaɪɾɪs bˈiː, ænd ˈɛpstaɪnbˈɑːɹ vˈaɪɹəs."
+],
+[
+"At what age do most cancers occur?",
+"æt wʌt ˈeɪdʒ dˈuː mˈoʊst kˈænsɚz əkˈɜː?"
+],
+[
+"About 88 percent happen at age 50 and older.",
+"ɐbˌaʊt ˈeɪɾi ˈeɪt pɚsˈɛnt hˈæpən æɾ ˈeɪdʒ fˈɪfti ænd ˈoʊldɚ."
+],
+[
+"What are the cancer warning signs that spell caution?",
+"wˌʌt ɑːɹ ðə kˈænsɚ wˈɔːɹnɪŋ sˈaɪnz ðæt spˈɛl kˈɔːʃən?"
+],
+[
+"C is a change in bowel or bladder habits. A is a sore that won't heal. U is unusual bleeding or discharge. T is a thickening or lump. I is indigestion or trouble swallowing. O is an obvious change in a wart or mole. And N is a nagging cough or hoarseness.",
+"sˈiː ɪz ɐ tʃˈeɪndʒ ɪn bˈaʊəl ɔːɹ blˈædɚ hˈæbɪts. ɐ ɪz ɐ sˈɔːɹ ðæt woʊnt hˈiːl. jˈuː ɪz ʌnjˈuːʒuːəl blˈiːdɪŋ ɔːɹ dɪstʃˈɑːɹdʒ. tˈiː ɪz ɐ θˈɪkənɪŋ ɔːɹ lˈʌmp. aɪ ɪz ˌɪndɪdʒˈɛstʃən ɔːɹ tɹˈʌbəl swˈɔloʊɪŋ. ˈoʊ ɪz ɐn ˈɑːbviəs tʃˈeɪndʒ ɪn ɐ wˈɔːɹt ɔːɹ mˈoʊl. ænd ˈɛn ɪz ɐ nˈæɡɪŋ kˈɔf ɔːɹ hˈɔːɹsnəs."
+],
+[
+"Besides the caution signs, what extra cancer warning signs are on the instructor's list?",
+"bᵻsˌaɪdz ðə kˈɔːʃən sˈaɪnz, wˌʌt ˈɛkstɹə kˈænsɚ wˈɔːɹnɪŋ sˈaɪnz ɑːɹ ɔnðɪ ɪnstɹˈʌktɚz lˈɪst?"
+],
+[
+"Unintentional weight loss, night sweats, blood in the urine or stool, and new pain that won't go away.",
+"ˌʌnɪntˈɛnʃənəl wˈeɪt lˈɔs, nˈaɪt swˈɛts, blˈʌd ɪnðə jˈʊɹɹɪn ɔːɹ stˈuːl, ænd nˈuː pˈeɪn ðæt woʊnt ɡˌoʊ ɐwˈeɪ."
+],
+[
+"What are some examples of primary prevention for cancer?",
+"wˌʌt ɑːɹ sˌʌm ɛɡzˈæmpəlz ʌv pɹˈaɪmɚɹi pɹɪvˈɛnʃən fɔːɹ kˈænsɚ?"
+],
+[
+"H P V and hepatitis B vaccines. No tobacco, regular exercise, and plenty of fruits and vegetables. And limiting red meat and alcohol.",
+"ˈeɪtʃ pˈiː vˈiː ænd hˌɛpɐtˈaɪɾɪs bˈiː væksˈiːnz. nˈoʊ təbˈækoʊ, ɹˈɛɡjʊlɚɹ ˈɛksɚsˌaɪz, ænd plˈɛnti ʌv fɹˈuːts ænd vˈɛdʒɪɾəbəlz. ænd lˈɪmɪɾɪŋ ɹˈɛd mˈiːt ænd ˈælkəhˌɑːl."
+],
+[
+"What is secondary prevention for cancer?",
+"wˌʌt ɪz sˈɛkəndɚɹi pɹɪvˈɛnʃən fɔːɹ kˈænsɚ?"
+],
+[
+"It's screening and early detection in people without symptoms. Think mammogram, pap and H P V tests, colonoscopy, and low-dose C T.",
+"ɪts skɹˈiːnɪŋ ænd ˈɜːli dɪtˈɛkʃən ɪn pˈiːpəl wɪðˌaʊt sˈɪmptəmz. θˈɪŋk mˈæməɡɹˌæm, pˈæp ænd ˈeɪtʃ pˈiː vˈiː tˈɛsts, kˌoʊlənˈɑːskəpi, ænd lˈoʊdˈoʊs sˈiː tˈiː."
+],
+[
+"What is tertiary prevention for cancer?",
+"wˌʌt ɪz tˈɜːʃjɚɹi pɹɪvˈɛnʃən fɔːɹ kˈænsɚ?"
+],
+[
+"It's monitoring survivors, and preventing recurrence and second cancers.",
+"ɪts mˈɑːnɪɾɚɹɪŋ sɚvˈaɪvɚz, ænd pɹɪvˈɛntɪŋ ɹᵻkˈɜːɹəns ænd sˈɛkənd kˈænsɚz."
+],
+[
+"What's the American Cancer Society's guideline for physical activity?",
+"wˌʌts ðɪ ɐmˈɛɹɪkən kˈænsɚ səsˈaɪəɾiz ɡˈaɪdlaɪn fɔːɹ fˈɪzɪkəl æktˈɪvᵻɾi?"
+],
+[
+"150 minutes of moderate activity, or 75 minutes of vigorous activity, per week.",
+"wˈʌnhˈʌndɹɪd fˈɪfti mˈɪnɪts ʌv mˈɑːdɚɹət æktˈɪvᵻɾi, ɔːɹ sˈɛvənti fˈaɪv mˈɪnɪts ʌv vˈɪɡɚɹəs æktˈɪvᵻɾi, pɜː wˈiːk."
+],
+[
+"At what ages do you screen for colorectal cancer?",
+"æt wʌt ˈeɪdʒᵻz dˈuː juː skɹˈiːn fɔːɹ kˈʌlɚɹˌɛktəl kˈænsɚ?"
+],
+[
+"From 45 to 75.",
+"fɹʌm fˈɔːɹɾi fˈaɪv tə sˈɛvənti fˈaɪv."
+],
+[
+"Who should be screened for lung cancer, according to Brunner?",
+"hˌuː ʃˌʊd biː skɹˈiːnd fɔːɹ lˈʌŋ kˈænsɚ, ɐkˈɔːɹdɪŋ tə bɹˈʌnɚ?"
+],
+[
+"People ages 55 to 80 with 20 or more pack-years, who still smoke or quit within 15 years. They get a low-dose C T every year.",
+"pˈiːpəl ˈeɪdʒᵻz fˈɪfti fˈaɪv tʊ ˈeɪɾi wɪð twˈɛnti ɔːɹ mˈɔːɹ pˈækjˈɪɹz, hˌuː stˈɪl smˈoʊk ɔːɹ kwˈɪt wɪðˌɪn fˌɪftˈiːn jˈɪɹz. ðeɪ ɡɛt ɐ lˈoʊdˈoʊs sˈiː tˈiː ˈɛvɹi jˈɪɹ."
+],
+[
+"What does the American Cancer Society recommend for cervical screening?",
+"wˌʌt dˈʌz ðɪ ɐmˈɛɹɪkən kˈænsɚ səsˈaɪəɾi ɹˌɛkəmˈɛnd fɔːɹ sˈɜːvɪkəl skɹˈiːnɪŋ?"
+],
+[
+"A primary H P V test every 5 years, from age 25 to 65.",
+"ɐ pɹˈaɪmɚɹi ˈeɪtʃ pˈiː vˈiː tˈɛst ˈɛvɹi fˈaɪv jˈɪɹz, fɹʌm ˈeɪdʒ twˈɛnti fˈaɪv tə sˈɪksti fˈaɪv."
+],
+[
+"What's the definitive test to diagnose cancer?",
+"wˌʌts ðə dᵻfˈɪnɪtˌɪv tˈɛst tə dˌaɪəɡnˈoʊz kˈænsɚ?"
+],
+[
+"A biopsy.",
+"ɐ baɪˈɑːpsi."
+],
+[
+"How does a fine needle aspiration differ from a core needle biopsy?",
+"hˌaʊ dˈʌz ɐ fˈaɪn nˈiːdəl ˌæspɚɹˈeɪʃən dˈɪfɚ fɹʌm ɐ kˈɔːɹ nˈiːdəl baɪˈɑːpsi?"
+],
+[
+"Fine needle aspiration only gets cells, for cytology. A core biopsy gets tissue, for histology.",
+"fˈaɪn nˈiːdəl ˌæspɚɹˈeɪʃən ˈoʊnli ɡˈɛts sˈɛlz, fɔːɹ saɪtˈɑːlədʒi. ɐ kˈɔːɹ baɪˈɑːpsi ɡˈɛts tˈɪʃuː, fɔːɹ hɪstˈɑːlədʒi."
+],
+[
+"Why is a sentinel lymph node biopsy used?",
+"wˌaɪ ɪz ɐ sˈɛntɪnəl lˈɪmf nˈoʊd baɪˈɑːpsi jˈuːzd?"
+],
+[
+"It finds the first node that drains the area. That avoids a full node dissection, and lowers the risk of lymphedema.",
+"ɪt fˈaɪndz ðə fˈɜːst nˈoʊd ðæt dɹˈeɪnz ðɪ ˈɛɹiə. ðæt ɐvˈɔɪdz ɐ fˈʊl nˈoʊd daɪsˈɛkʃən, ænd lˈoʊɚz ðə ɹˈɪsk ʌv lˈɪmfɪdᵻmə."
+],
+[
+"What does a PET scan show?",
+"wˌʌt dˈʌz ɐ pˌiːˌiːtˈiː skˈæn ʃˈoʊ?"
+],
+[
+"Metabolic activity. Cancer \"lights up\" with radioactive glucose. It's used to look for metastasis.",
+"mˌɛɾəbˈɑːlɪk æktˈɪvᵻɾi. kˈænsɚ \"lˈaɪts ˌʌp\" wɪð ɹˌeɪdɪoʊˈæktɪv ɡlˈuːkoʊs. ɪts jˈuːzd tə lˈʊk fɔːɹ mˌɛɾəstˈɑːsiz."
+],
+[
+"Which meds do you hold before a biopsy?",
+"wˌɪtʃ mˈɛdz dˈuː juː hˈoʊld bᵻfˌɔːɹ ɐ baɪˈɑːpsi?"
+],
+[
+"Aspirin, en-saids, vitamin E, and herbals. Anticoagulants are held per the prescriber.",
+"ˈæspɹɪn, ˈɛnsˈɛdz, vˈaɪɾəmɪn ˈiː, ænd hˈɜːbəlz. ˌæntɪkoʊˈæɡjʊlənts ɑːɹ hˈɛld pɜː ðə pɹɪskɹˈaɪbɚ."
+],
+[
+"What do the letters in T N M staging mean?",
+"wˌʌt dˈuː ðə lˈɛɾɚz ɪn tˈiː ˈɛn ˈɛm stˈeɪdʒɪŋ mˈiːn?"
+],
+[
+"T is tumor size, N is lymph node involvement, and M is distant metastasis.",
+"tˈiː ɪz tˈuːmɚ sˈaɪz, ˈɛn ɪz lˈɪmf nˈoʊd ɪnvˈɑːlvmənt, ænd ˈɛm ɪz dˈɪstənt mˌɛɾəstˈɑːsiz."
+],
+[
+"What are the purposes of cancer surgery?",
+"wˌʌt ɑːɹ ðə pˈɜːpəsᵻz ʌv kˈænsɚ sˈɜːdʒɚɹi?"
+],
+[
+"It can be diagnostic, primary, which means curative, prophylactic, palliative, or reconstructive.",
+"ɪt kæn biː dˌaɪəɡnˈɑːstɪk, pɹˈaɪmɚɹi, wˌɪtʃ mˈiːnz kjˈʊɹɹətˌɪv, pɹˌɑːfɪlˈæktɪk, pˈæliətˌɪv, ɔːɹ ɹˌiːkənstɹˈʌktɪv."
+],
+[
+"What is palliative surgery?",
+"wˌʌt ɪz pˈæliətˌɪv sˈɜːdʒɚɹi?"
+],
+[
+"It relieves symptoms and improves quality of life. It isn't a cure.",
+"ɪt ɹᵻlˈiːvz sˈɪmptəmz ænd ɪmpɹˈuːvz kwˈɔlᵻɾi ʌv lˈaɪf. ɪɾ ˌɪzənt ɐ kjˈʊɹ."
+],
+[
+"Which tissues are the most sensitive to radiation?",
+"wˌɪtʃ tˈɪʃuːz ɑːɹ ðə mˈoʊst sˈɛnsᵻtˌɪv tə ɹˌeɪdɪˈeɪʃən?"
+],
+[
+"Bone marrow, lymph tissue, the G I lining, hair follicles, and the gonads.",
+"bˈoʊn mˈæɹoʊ, lˈɪmf tˈɪʃuː, ðə dʒˈiː aɪ lˈaɪnɪŋ, hˈɛɹ fˈɑːlɪkəlz, ænd ðə ɡˈɑːnædz."
+],
+[
+"Is a client radioactive after external beam radiation?",
+"ɪz ɐ klˈaɪənt ɹˌeɪdɪoʊˈæktɪv ˈæftɚɹ ɛkstˈɜːnəl bˈiːm ɹˌeɪdɪˈeɪʃən?"
+],
+[
+"No.",
+"nˈoʊ."
+],
+[
+"What precautions do you take with brachytherapy?",
+"wˌʌt pɹɪkˈɔːʃənz dˈuː juː tˈeɪk wɪð bɹˈækɪθˌɛɹəpi?"
+],
+[
+"A private room and a dosimeter. No pregnant staff or visitors, and no children. Visits last up to 30 minutes, from 6 feet away.",
+"ɐ pɹˈaɪvət ɹˈuːm ænd ɐ dəsˈɪmᵻɾɚ. nˈoʊ pɹˈɛɡnənt stˈæf ɔːɹ vˈɪzɪɾɚz, ænd nˈoʊ tʃˈɪldɹən. vˈɪzɪts lˈæst ˌʌp tə θˈɜːɾi mˈɪnɪts, fɹʌm sˈɪks fˈiːt ɐwˈeɪ."
+],
+[
+"What do you teach about skin care during radiation?",
+"wˌʌt dˈuː juː tˈiːtʃ ɐbˌaʊt skˈɪn kˈɛɹ dˈʊɹɹɪŋ ɹˌeɪdɪˈeɪʃən?"
+],
+[
+"Use mild soap and a moisturizer. No scrubbing, and no perfumed products. Avoid tape, tight clothes, heat, cold, and sun.",
+"jˈuːs mˈaɪld sˈoʊp ænd ɐ mˈɔɪstʃɚɹˌaɪzɚ. nˈoʊ skɹˈʌbɪŋ, ænd nˈoʊ pˈɜːfjuːmd pɹˈɑːdʌkts. ɐvˈɔɪd tˈeɪp, tˈaɪt klˈoʊðz, hˈiːt, kˈoʊld, ænd sˈʌn."
+],
+[
+"Does fatigue during radiation mean the cancer is getting worse?",
+"dˈʌz fɐtˈiːɡ dˈʊɹɹɪŋ ɹˌeɪdɪˈeɪʃən mˈiːn ðə kˈænsɚɹ ɪz ɡˌɛɾɪŋ wˈɜːs?"
+],
+[
+"No. Fatigue happens in nearly all patients, so reassure them.",
+"nˈoʊ. fɐtˈiːɡ hˈæpənz ɪn nˌɪɹli ˈɔːl pˈeɪʃənts, sˌoʊ ɹˌiːəʃˈʊɹ ðˌɛm."
+],
+[
+"Why does chemo need repeated cycles?",
+"wˌaɪ dˈʌz kˈiːmoʊ nˈiːd ɹᵻpˈiːɾᵻd sˈaɪkəlz?"
+],
+[
+"Because each dose kills only a percentage of the cells.",
+"bɪkˈʌz ˈiːtʃ dˈoʊs kˈɪlz ˈoʊnli ɐ pɚsˈɛntɪdʒ ʌvðə sˈɛlz."
+],
+[
+"Which healthy cells does chemo also harm?",
+"wˌɪtʃ hˈɛlθi sˈɛlz dˈʌz kˈiːmoʊ ˈɔːlsoʊ hˈɑːɹm?"
+],
+[
+"The ones that divide rapidly: bone marrow, the G I lining, hair, and sperm.",
+"ðə wˈʌnz ðæt dᵻvˈaɪd ɹˈæpɪdli: bˈoʊn mˈæɹoʊ, ðə dʒˈiː aɪ lˈaɪnɪŋ, hˈɛɹ, ænd spˈɜːm."
+],
+[
+"What are the signs of extravasation, and what's your first action?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv ˌɛkstɹəvɐsˈeɪʃən, ænd wʌts jʊɹ fˈɜːst ˈækʃən?"
+],
+[
+"No blood return, resistance, burning, swelling, and redness. Stop the infusion immediately. Then follow protocol and notify.",
+"nˈoʊ blˈʌd ɹᵻtˈɜːn, ɹᵻsˈɪstəns, bˈɜːnɪŋ, swˈɛlɪŋ, ænd ɹˈɛdnəs. stˈɑːp ðɪ ɪnfjˈuːʒən ɪmˈiːdɪətli. ðˈɛn fˈɑːloʊ pɹˈoʊɾəkˌɑːl ænd nˈoʊɾᵻfˌaɪ."
+],
+[
+"Your client has a hypersensitivity reaction during a chemo infusion. What do you do?",
+"jʊɹ klˈaɪənt hɐz ɐ hˌaɪpɚsˌɛnsɪtˈɪvᵻɾi ɹɪˈækʃən dˈʊɹɹɪŋ ɐ kˈiːmoʊ ɪnfjˈuːʒən. wˌʌt dˈuː juː dˈuː?"
+],
+[
+"Stop the drug, and start the emergency protocol.",
+"stˈɑːp ðə dɹˈʌɡ, ænd stˈɑːɹt ðɪ ɪmˈɜːdʒənsi pɹˈoʊɾəkˌɑːl."
+],
+[
+"When is the chemo nadir?",
+"wˌɛn ɪz ðə kˈiːmoʊ nˈædɪɹ?"
+],
+[
+"Usually 7 to 14 days after chemo.",
+"jˈuːʒuːəli sˈɛvən tə fˌɔːɹtˈiːn dˈeɪz ˈæftɚ kˈiːmoʊ."
+],
+[
+"How do staff stay safe when giving chemo?",
+"hˌaʊ dˈuː stˈæf stˈeɪ sˈeɪf wɛn ɡˈɪvɪŋ kˈiːmoʊ?"
+],
+[
+"It's given by a chemo-certified R N, wearing double chemo gloves and an impervious gown. Keep a spill kit handy. And treat body fluids as hazardous for about 48 hours.",
+"ɪts ɡˈɪvən baɪ ɐ kˈiːmoʊsˈɜːɾᵻfˌaɪd ˈɑːɹ ˈɛn, wˈɛɹɪŋ dˈʌbəl kˈiːmoʊ ɡlˈʌvz ænd ɐn ɪmpˈɜːviəs ɡˈaʊn. kˈiːp ɐ spˈɪl kˈɪt hˈændi. ænd tɹˈiːt bˈɑːdi flˈuːɪdz æz hˈæzɚdəs fɔːɹ ɐbˌaʊt fˈɔːɹɾi ˈeɪt ˈaʊɚz."
+],
+[
+"What's the most common cancer diagnosed in women?",
+"wˌʌts ðə mˈoʊst kˈɑːmən kˈænsɚ dˌaɪəɡnˈoʊzd ɪn wˈɪmɪn?"
+],
+[
+"Breast cancer.",
+"bɹˈɛst kˈænsɚ."
+],
+[
+"What's a woman's lifetime risk of breast cancer?",
+"wˌʌts ɐ wˈʊmənz lˈaɪftaɪm ɹˈɪsk ʌv bɹˈɛst kˈænsɚ?"
+],
+[
+"About 13 percent, or 1 in 8, according to Brunner.",
+"ɐbˌaʊt θˌɜːtˈiːn pɚsˈɛnt, ɔːɹ wˈʌn ɪn ˈeɪt, ɐkˈɔːɹdɪŋ tə bɹˈʌnɚ."
+],
+[
+"What are the risk factors for breast cancer?",
+"wˌʌt ɑːɹ ðə ɹˈɪsk fˈæktɚz fɔːɹ bɹˈɛst kˈænsɚ?"
+],
+[
+"Being female, getting older, B R C A 1 or 2, and having a first-degree relative with it. Early menarche, late menopause, and no children, or a first birth after 30. Also combined hormone therapy, chest radiation, obesity after menopause, and alcohol.",
+"bˌiːɪŋ fˈiːmeɪl, ɡˌɛɾɪŋ ˈoʊldɚ, bˈiː ˈɑːɹ sˈiː ɐ wˈʌn ɔːɹ tˈuː, ænd hˌævɪŋ ɐ fˈɜːstdᵻɡɹˈiː ɹˈɛlətˌɪv wɪð ɪt. ˈɜːli mˈɛnɑːɹtʃ, lˈeɪt mˈɛnəpˌɔːz, ænd nˈoʊ tʃˈɪldɹən, ɔːɹ ɐ fˈɜːst bˈɜːθ ˈæftɚ θˈɜːɾi. ˈɔːlsoʊ kəmbˈaɪnd hˈɔːɹmoʊn θˈɛɹəpi, tʃˈɛst ɹˌeɪdɪˈeɪʃən, oʊbˈiːsəɾi ˈæftɚ mˈɛnəpˌɔːz, ænd ˈælkəhˌɑːl."
+],
+[
+"What's the lifetime risk of breast cancer with a B R C A 1 or 2 mutation?",
+"wˌʌts ðə lˈaɪftaɪm ɹˈɪsk ʌv bɹˈɛst kˈænsɚ wɪð ɐ bˈiː ˈɑːɹ sˈiː ɐ wˈʌn ɔːɹ tˈuː mjuːtˈeɪʃən?"
+],
+[
+"Up to 70 percent.",
+"ˌʌp tə sˈɛvənti pɚsˈɛnt."
+],
+[
+"What protects against breast cancer?",
+"wˌʌt pɹətˈɛkts ɐɡˈɛnst bɹˈɛst kˈænsɚ?"
+],
+[
+"Breastfeeding for a year or more, physical activity, limiting alcohol, and a healthy weight.",
+"bɹˈɛstfiːdɪŋ fɚɹə jˈɪɹ ɔːɹ mˈɔːɹ, fˈɪzɪkəl æktˈɪvᵻɾi, lˈɪmɪɾɪŋ ˈælkəhˌɑːl, ænd ɐ hˈɛlθi wˈeɪt."
+],
+[
+"Which things do people worry about that do not cause breast cancer?",
+"wˌɪtʃ θˈɪŋz dˈuː pˈiːpəl wˈʌɹi ɐbˌaʊt ðæt duːnˌɑːt kˈɔːz bɹˈɛst kˈænsɚ?"
+],
+[
+"Deodorants, underwire bras, implants, abortion, and cell phones.",
+"diːˈoʊdɚɹənts, ˌʌndɚwˈaɪɚ bɹˈɑːz, ˈɪmplænts, ɐbˈɔːɹʃən, ænd sˈɛl fˈoʊnz."
+],
+[
+"Where in the breast do most cancers occur?",
+"wˌɛɹ ɪnðə bɹˈɛst dˈuː mˈoʊst kˈænsɚz əkˈɜː?"
+],
+[
+"The upper outer quadrant.",
+"ðɪ ˌʌpɚɹ ˈaʊɾɚ kwˈɑːdɹənt."
+],
+[
+"What does a classic malignant breast lump feel like?",
+"wˌʌt dˈʌz ɐ klˈæsɪk məlˈɪɡnənt bɹˈɛst lˈʌmp fˈiːl lˈaɪk?"
+],
+[
+"Hard, fixed, and nontender, with irregular borders.",
+"hˈɑːɹd, fˈɪkst, ænd nˌɑːntˈɛndɚ, wɪð ɪɹˈɛɡjʊlɚ bˈɔːɹdɚz."
+],
+[
+"What are the signs of advanced breast cancer?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv ɐdvˈænst bɹˈɛst kˈænsɚ?"
+],
+[
+"Skin dimpling, nipple retraction, ulceration, and peau d'orange.",
+"skˈɪn dˈɪmplɪŋ, nˈɪpəl ɹᵻtɹˈækʃən, ˌʌlsɚɹˈeɪʃən, ænd pˈoʊ dˈɔɹɪndʒ."
+],
+[
+"How do you tell a breast cyst from a fibroadenoma?",
+"hˌaʊ dˈuː juː tˈɛl ɐ bɹˈɛst sˈɪst fɹʌm ɐ fˌɪbɹədənˈoʊmə?"
+],
+[
+"A cyst is soft to firm, mobile, and often tender before periods. A fibroadenoma is firm, round, mobile, and nontender.",
+"ɐ sˈɪst ɪz sˈɔft tə fˈɜːm, mˈoʊbəl, ænd ˈɔfən tˈɛndɚ bᵻfˌɔːɹ pˈiəɹɪədz. ɐ fˌɪbɹədənˈoʊmə ɪz fˈɜːm, ɹˈaʊnd, mˈoʊbəl, ænd nˌɑːntˈɛndɚ."
+],
+[
+"What does bloody nipple discharge suggest?",
+"wˌʌt dˈʌz blˈʌdi nˈɪpəl dɪstʃˈɑːɹdʒ sədʒˈɛst?"
+],
+[
+"An intraductal papilloma. It's benign, but the discharge still needs evaluation.",
+"ɐn ˈɪntɹədˌʌktəl pˌæpɪlˈoʊmə. ɪts bᵻnˈaɪn, bˌʌt ðə dɪstʃˈɑːɹdʒ stˈɪl nˈiːdz ɪvˌæljuːˈeɪʃən."
+],
+[
+"What is ductal carcinoma in situ, or D C I S?",
+"wˌʌt ɪz dˈʌktəl kˌɑːɹsɪnˈoʊmə ɪn sˈɪɾuː, ɔːɹ dˈiː sˈiː aɪ ˈɛs?"
+],
+[
+"It's stage 0. The cancer cells are inside the ducts and haven't invaded. It often shows up as calcifications on a mammogram.",
+"ɪts stˈeɪdʒ zˈiəɹoʊ. ðə kˈænsɚ sˈɛlz ɑːɹ ɪnsˈaɪd ðə dˈʌkts ænd hˈævənt ɪnvˈeɪdᵻd. ɪɾ ˈɔfən ʃˈoʊz ˌʌp æz kˌælsɪfɪkˈeɪʃənz ˌɔn ɐ mˈæməɡɹˌæm."
+],
+[
+"What's the most common invasive breast cancer?",
+"wˌʌts ðə mˈoʊst kˈɑːmən ɪnvˈeɪsɪv bɹˈɛst kˈænsɚ?"
+],
+[
+"Invasive ductal carcinoma. It's 70 to 80 percent of cases.",
+"ɪnvˈeɪsɪv dˈʌktəl kˌɑːɹsɪnˈoʊmə. ɪts sˈɛvənti tʊ ˈeɪɾi pɚsˈɛnt ʌv kˈeɪsᵻz."
+],
+[
+"What is inflammatory breast cancer?",
+"wˌʌt ɪz ɪnflˈæmətˌɔːɹi bɹˈɛst kˈænsɚ?"
+],
+[
+"It blocks the lymph vessels in the skin, which causes peau d'orange. It's diagnosed late, and the prognosis is poor.",
+"ɪt blˈɑːks ðə lˈɪmf vˈɛsəlz ɪnðə skˈɪn, wˌɪtʃ kˈɔːzᵻz pˈoʊ dˈɔɹɪndʒ. ɪts dˌaɪəɡnˈoʊzd lˈeɪt, ænd ðə pɹɑːɡnˈoʊsɪs ɪz pˈʊɹ."
+],
+[
+"What is stage four breast cancer, and where does it spread most often?",
+"wˌʌt ɪz stˈeɪdʒ fˈɔːɹ bɹˈɛst kˈænsɚ, ænd wˌɛɹ dˈʌz ɪt spɹˈɛd mˈoʊst ˈɔfən?"
+],
+[
+"It means distant metastasis. Bone is the most common site, then lung, liver, and brain.",
+"ɪt mˈiːnz dˈɪstənt mˌɛɾəstˈɑːsiz. bˈoʊn ɪz ðə mˈoʊst kˈɑːmən sˈaɪt, ðˈɛn lˈʌŋ, lˈɪvɚ, ænd bɹˈeɪn."
+],
+[
+"What's the most important prognostic factor in breast cancer?",
+"wˌʌts ðə mˈoʊst ɪmpˈɔːɹtənt pɹəɡnˈɑːstɪk fˈæktɚɹ ɪn bɹˈɛst kˈænsɚ?"
+],
+[
+"Lymph node status.",
+"lˈɪmf nˈoʊd stˈæɾəs."
+],
+[
+"What's the mammogram schedule, according to Brunner and the American Cancer Society?",
+"wˌʌts ðə mˈæməɡɹˌæm skˈɛdʒuːl, ɐkˈɔːɹdɪŋ tə bɹˈʌnɚ ænd ðɪ ɐmˈɛɹɪkən kˈænsɚ səsˈaɪəɾi?"
+],
+[
+"Every year from age 45, and it's optional from 40 to 44. At 55, go to every 2 years, or stay yearly. A T I says to start at 40.",
+"ˈɛvɹi jˈɪɹ fɹʌm ˈeɪdʒ fˈɔːɹɾi fˈaɪv, ænd ɪts ˈɑːpʃənəl fɹʌm fˈɔːɹɾi tə fˈɔːɹɾi fˈɔːɹ. æt fˈɪfti fˈaɪv, ɡˌoʊ tʊ ˈɛvɹi tˈuː jˈɪɹz, ɔːɹ stˈeɪ jˈɪɹli. ɐ tˈiː aɪ sˈɛz tə stˈɑːɹt æt fˈɔːɹɾi."
+],
+[
+"When's the best time to do a breast self-exam?",
+"wˌɛnz ðə bˈɛst tˈaɪm tə dˈuː ɐ bɹˈɛst sˈɛlfɛɡzˈæm?"
+],
+[
+"5 to 7 days after the period starts. After menopause, pick the same day each month.",
+"fˈaɪv tə sˈɛvən dˈeɪz ˈæftɚ ðə pˈiəɹɪəd stˈɑːɹts. ˈæftɚ mˈɛnəpˌɔːz, pˈɪk ðə sˈeɪm dˈeɪ ˈiːtʃ mˈʌnθ."
+],
+[
+"How do you screen women at high risk for breast cancer, like those with a B R C A mutation or over 20 percent lifetime risk?",
+"hˌaʊ dˈuː juː skɹˈiːn wˈɪmɪn æt hˈaɪ ɹˈɪsk fɔːɹ bɹˈɛst kˈænsɚ, lˈaɪk ðoʊz wɪð ɐ bˈiː ˈɑːɹ sˈiː ɐ mjuːtˈeɪʃən ɔːɹ ˌoʊvɚ twˈɛnti pɚsˈɛnt lˈaɪftaɪm ɹˈɪsk?"
+],
+[
+"A yearly M R I plus a mammogram. They also get a clinical breast exam twice a year, starting at age 25.",
+"ɐ jˈɪɹli ˈɛm ˈɑːɹ aɪ plˈʌs ɐ mˈæməɡɹˌæm. ðeɪ ˈɔːlsoʊ ɡɛt ɐ klˈɪnɪkəl bɹˈɛst ɛɡzˈæm twˈaɪs ɐ jˈɪɹ, stˈɑːɹɾɪŋ æɾ ˈeɪdʒ twˈɛnti fˈaɪv."
+],
+[
+"What needs to happen before B R C A testing?",
+"wˌʌt nˈiːdz tə hˈæpən bᵻfˌɔːɹ bˈiː ˈɑːɹ sˈiː ɐ tˈɛstɪŋ?"
+],
+[
+"Genetic counseling.",
+"dʒɪnˈɛɾɪk kˈaʊnsəlɪŋ."
+],
+[
+"How do you palpate during a clinical breast exam?",
+"hˌaʊ dˈuː juː pælpˈeɪt dˈʊɹɹɪŋ ɐ klˈɪnɪkəl bɹˈɛst ɛɡzˈæm?"
+],
+[
+"Have the client lie supine with a pillow under the shoulder. Use the pads of 3 fingers, in dime-size circles. Include the tail of Spence and the axillary nodes.",
+"hæv ðə klˈaɪənt lˈaɪ sˈuːpaɪn wɪð ɐ pˈɪloʊ ˌʌndɚ ðə ʃˈoʊldɚ. jˈuːs ðə pˈædz ʌv θɹˈiː fˈɪŋɡɚz, ɪn dˈaɪmsˈaɪz sˈɜːkəlz. ɪŋklˈuːd ðə tˈeɪl ʌv spˈɛns ænd ðɪ ˈæksɪlɚɹi nˈoʊdz."
+],
+[
+"What are the arm precautions after an axillary node dissection?",
+"wˌʌt ɑːɹ ðɪ ˈɑːɹm pɹɪkˈɔːʃənz ˈæftɚɹ ɐn ˈæksɪlɚɹi nˈoʊd daɪsˈɛkʃən?"
+],
+[
+"No blood pressures, injections, or blood draws in the affected arm, according to Brunner. That's lifelong.",
+"nˈoʊ blˈʌd pɹˈɛʃɚz, ɪndʒˈɛkʃənz, ɔːɹ blˈʌd dɹˈɔːz ɪnðɪ ɐfˈɛktᵻd ˈɑːɹm, ɐkˈɔːɹdɪŋ tə bɹˈʌnɚ. ðæts lˈaɪflɔŋ."
+],
+[
+"When are the drains removed after breast surgery?",
+"wˌɛn ɑːɹ ðə dɹˈeɪnz ɹᵻmˈuːvd ˈæftɚ bɹˈɛst sˈɜːdʒɚɹi?"
+],
+[
+"When the output is under 30 milliliters in 24 hours.",
+"wˌɛn ðɪ ˈaʊtpʊt ɪz ˌʌndɚ θˈɜːɾi mˈɪlɪlˌɪɾɚz ɪn twˈɛnti fˈɔːɹ ˈaʊɚz."
+],
+[
+"When do arm exercises start after breast surgery?",
+"wˌɛn dˈuː ˈɑːɹm ˈɛksɚsˌaɪzᵻz stˈɑːɹt ˈæftɚ bɹˈɛst sˈɜːdʒɚɹi?"
+],
+[
+"Around post-op day 2.",
+"ɚɹˈaʊnd pˈoʊstˈɑːp dˈeɪ tˈuː."
+],
+[
+"What are the signs of a hematoma after a mastectomy?",
+"wˌʌt ɑːɹ ðə sˈaɪnz əvə hˌɛmɐtˈoʊmə ˈæftɚɹ ɐ mæstˈɛktəmi?"
+],
+[
+"Swelling, tightness, pain, and more bloody drain output in the first 12 hours. Notify the surgeon now.",
+"swˈɛlɪŋ, tˈaɪtnəs, pˈeɪn, ænd mˈɔːɹ blˈʌdi dɹˈeɪn ˈaʊtpʊt ɪnðə fˈɜːst twˈɛlv ˈaʊɚz. nˈoʊɾᵻfˌaɪ ðə sˈɜːdʒən nˈaʊ."
+],
+[
+"How should a client take the first look at their breast surgery incision?",
+"hˌaʊ ʃˌʊd ɐ klˈaɪənt tˈeɪk ðə fˈɜːst lˈʊk æt ðɛɹ bɹˈɛst sˈɜːdʒɚɹi ɪnsˈɪʒən?"
+],
+[
+"With the nurse there for support.",
+"wɪððə nˈɜːs ðɛɹ fɔːɹ səpˈɔːɹt."
+],
+[
+"Which adverse effects of tamoxifen should the client report?",
+"wˌɪtʃ ædvˈɜːs ɪfˈɛkts ʌv tˈæməksˌaɪfən ʃˌʊd ðə klˈaɪənt ɹᵻpˈɔːɹt?"
+],
+[
+"Leg redness or swelling, and sudden shortness of breath, because those can mean a venous clot. Also any irregular vaginal bleeding, because that can mean endometrial cancer.",
+"lˈɛɡ ɹˈɛdnəs ɔːɹ swˈɛlɪŋ, ænd sˈʌdən ʃˈɔːɹtnəs ʌv bɹˈɛθ, bɪkˈʌz ðoʊz kæn mˈiːn ɐ vˈɛnəs klˈɑːt. ˈɔːlsoʊ ˌɛni ɪɹˈɛɡjʊlɚ vˈædʒɪnəl blˈiːdɪŋ, bɪkˈʌz ðæt kæn mˈiːn ˌɛndoʊmˈɛtɹɪəl kˈænsɚ."
+],
+[
+"Can a client with a breast tissue expander have an M R I?",
+"kæn ɐ klˈaɪənt wɪð ɐ bɹˈɛst tˈɪʃuː ɛkspˈændɚ hæv ɐn ˈɛm ˈɑːɹ ˈaɪ?"
+],
+[
+"No. The expander has a metal port.",
+"nˈoʊ. ðɪ ɛkspˈændɚ hɐz ɐ mˈɛɾəl pˈɔːɹt."
+],
+[
+"What's a good tip about hair loss before chemo starts?",
+"wˌʌts ɐ ɡˈʊd tˈɪp ɐbˌaʊt hˈɛɹ lˈɔs bᵻfˌɔːɹ kˈiːmoʊ stˈɑːɹts?"
+],
+[
+"Get a wig before the hair loss begins.",
+"ɡɛt ɐ wˈɪɡ bᵻfˌɔːɹ ðə hˈɛɹ lˈɔs bɪɡˈɪnz."
+],
+[
+"What absolute neutrophil count means neutropenia?",
+"wˌʌt ˈæbsəlˌuːt nˈuːtɹəfˌɪl kˈaʊnt mˈiːnz nˌuːtɹoʊpˈiːniə?"
+],
+[
+"The instructor says under 1,000. Brunner says the risk rises under 1,500, and it's severe under 500.",
+"ðɪ ɪnstɹˈʌktɚ sˈɛz ˌʌndɚ wˈʌn θˈaʊzənd. bɹˈʌnɚ sˈɛz ðə ɹˈɪsk ɹˈaɪzᵻz ˌʌndɚ wˈʌn θˈaʊzənd fˈaɪvhˈʌndɹɪd, ænd ɪts sᵻvˈɪɹ ˌʌndɚ fˈaɪvhˈʌndɹɪd."
+],
+[
+"What counts as a neutropenic fever?",
+"wˌʌt kˈaʊnts æz ɐ nuːtɹˈoʊpnɪk fˈiːvɚ?"
+],
+[
+"A single temperature of 38.3 degrees Celsius, which is 101 Fahrenheit. Or 38 degrees Celsius, which is 100.4 Fahrenheit, or higher, for an hour. The absolute neutrophil count is under 500.",
+"ɐ sˈɪŋɡəl tˈɛmpɹɪtʃɚɹ ʌv θˈɜːɾi ˈeɪt pɔɪnt θɹˈiː dᵻɡɹˈiːz sˈɛlsɪəs, wˌɪtʃ ɪz wˈʌnhˈʌndɹɪd wˈʌn fˈæɹənhˌaɪt. ɔːɹ θˈɜːɾi ˈeɪt dᵻɡɹˈiːz sˈɛlsɪəs, wˌɪtʃ ɪz wˈʌnhˈʌndɹɪd pɔɪnt fˈɔːɹ fˈæɹənhˌaɪt, ɔːɹ hˈaɪɚ, fɚɹən ˈaʊɚ. ðɪ ˈæbsəlˌuːt nˈuːtɹəfˌɪl kˈaʊnt ɪz ˌʌndɚ fˈaɪvhˈʌndɹɪd."
+],
+[
+"Why do you report any fever in a neutropenic client?",
+"wˌaɪ dˈuː juː ɹᵻpˈɔːɹt ˌɛni fˈiːvɚɹ ɪn ɐ nuːtɹˈoʊpnɪk klˈaɪənt?"
+],
+[
+"Because fever may be the only sign of infection.",
+"bɪkˈʌz fˈiːvɚ mˈeɪ biː ðɪ ˈoʊnli sˈaɪn ʌv ɪnfˈɛkʃən."
+],
+[
+"Which platelet levels raise the risk of bleeding?",
+"wˌɪtʃ plˈeɪtlɪt lˈɛvəlz ɹˈeɪz ðə ɹˈɪsk ʌv blˈiːdɪŋ?"
+],
+[
+"Under 50 thousand, start bleeding precautions. Under 10 thousand, the client can bleed spontaneously.",
+"ˌʌndɚ fˈɪfti θˈaʊzənd, stˈɑːɹt blˈiːdɪŋ pɹɪkˈɔːʃənz. ˌʌndɚ tˈɛn θˈaʊzənd, ðə klˈaɪənt kæn blˈiːd spɑːntˈeɪniəsli."
+],
+[
+"What do the labs show in tumor lysis syndrome?",
+"wˌʌt dˈuː ðə lˈæbz ʃˈoʊ ɪn tˈuːmɚ lˈaɪsiz sˈɪndɹoʊm?"
+],
+[
+"Potassium, phosphorus, uric acid, and creatinine are high. Calcium is low.",
+"pətˈæsiəm, fˈɑːsfɔːɹəs, jˈʊɹɹɪk ˈæsɪd, ænd kɹiːˈeɪtɪnˌaɪn ɑːɹ hˈaɪ. kˈælsiəm ɪz lˈoʊ."
+],
+[
+"A client with cancer has a high calcium and is confused. What's going on?",
+"ɐ klˈaɪənt wɪð kˈænsɚ hɐz ɐ hˈaɪ kˈælsiəm ænd ɪz kənfjˈuːzd. wˌʌts ɡˌoʊɪŋ ˈɔn?"
+],
+[
+"It's hypercalcemia, from bone metastasis, and it's an emergency.",
+"ɪts hˌaɪpɚkælsˈiːmiə, fɹʌm bˈoʊn mˌɛɾəstˈɑːsiz, ænd ɪts ɐn ɪmˈɜːdʒənsi."
+],
+[
+"What does a low sodium suggest in a client with small cell lung cancer?",
+"wˌʌt dˈʌz ɐ lˈoʊ sˈoʊdiəm sədʒˈɛst ɪn ɐ klˈaɪənt wɪð smˈɔːl sˈɛl lˈʌŋ kˈænsɚ?"
+],
+[
+"S I A D H.",
+"ˈɛs aɪ ɐ dˈiː ˈeɪtʃ."
+],
+[
+"Which labs point to malnutrition?",
+"wˌɪtʃ lˈæbz pˈɔɪnt tə mˌælnjuːtɹˈɪʃən?"
+],
+[
+"Low albumin and low hemoglobin.",
+"lˈoʊ ˈælbjuːmˌɪn ænd lˈoʊ hˌiːməɡlˈoʊbɪn."
+],
+[
+"What are the tumor markers for breast cancer?",
+"wˌʌt ɑːɹ ðə tˈuːmɚ mˈɑːɹkɚz fɔːɹ bɹˈɛst kˈænsɚ?"
+],
+[
+"C E A, and C A 15 3.",
+"sˈiː ˈiː ˈeɪ, ænd sˈiː ɐ fˌɪftˈiːn θɹˈiː."
+],
+[
+"What's the most important way to prevent infection in a neutropenic client?",
+"wˌʌts ðə mˈoʊst ɪmpˈɔːɹtənt wˈeɪ tə pɹɪvˈɛnt ɪnfˈɛkʃən ɪn ɐ nuːtɹˈoʊpnɪk klˈaɪənt?"
+],
+[
+"Strict hand hygiene by everyone.",
+"stɹˈɪkt hˈænd hˈaɪdʒiːn baɪ ˈɛvɹɪwˌʌn."
+],
+[
+"What are bleeding precautions?",
+"wˌʌt ɑːɹ blˈiːdɪŋ pɹɪkˈɔːʃənz?"
+],
+[
+"Use a soft toothbrush and an electric shaver. No rectal temperatures, enemas, or suppositories. Use pads, not tampons. And no strenuous activity.",
+"jˈuːs ɐ sˈɔft tˈuːθbɹʌʃ ænd ɐn ᵻlˈɛktɹɪk ʃˈeɪvɚ. nˈoʊ ɹˈɛktəl tˈɛmpɹɪtʃɚz, ˈɛnəməz, ɔːɹ səpˈɑːzɪtˌɔːɹiz. jˈuːs pˈædz, nˌɑːt tˈæmpɑːnz. ænd nˈoʊ stɹˈɛnjuːəs æktˈɪvᵻɾi."
+],
+[
+"How do you care for stomatitis?",
+"hˌaʊ dˈuː juː kˈɛɹ fɔːɹ stˌɑːmɐtˈaɪɾɪs?"
+],
+[
+"Good oral hygiene with a soft toothbrush, saline or baking soda rinses, and ice chips during the infusion. Avoid hot, spicy, or rough food, and mouthwash with alcohol.",
+"ɡˈʊd ˈɔːɹəl hˈaɪdʒiːn wɪð ɐ sˈɔft tˈuːθbɹʌʃ, sˈeɪliːn ɔːɹ bˈeɪkɪŋ sˈoʊdɚ ɹˈɪnsᵻz, ænd ˈaɪs tʃˈɪps dˈʊɹɹɪŋ ðɪ ɪnfjˈuːʒən. ɐvˈɔɪd hˈɑːt, spˈaɪsi, ɔːɹ ɹˈʌf fˈuːd, ænd mˈaʊθwɑːʃ wɪð ˈælkəhˌɑːl."
+],
+[
+"When does hair loss from chemo start, and when does the hair grow back?",
+"wˌɛn dˈʌz hˈɛɹ lˈɔs fɹʌm kˈiːmoʊ stˈɑːɹt, ænd wɛn dˈʌz ðə hˈɛɹ ɡɹˈoʊ bˈæk?"
+],
+[
+"It starts 1 to 3 weeks after treatment. It grows back about 8 weeks after the last treatment.",
+"ɪt stˈɑːɹts wˈʌn tə θɹˈiː wˈiːks ˈæftɚ tɹˈiːtmənt. ɪt ɡɹˈoʊz bˈæk ɐbˌaʊt ˈeɪt wˈiːks ˈæftɚ ðə lˈæst tɹˈiːtmənt."
+],
+[
+"How do you support nutrition when a client with cancer has anorexia?",
+"hˌaʊ dˈuː juː səpˈɔːɹt njuːtɹˈɪʃən wɛn ɐ klˈaɪənt wɪð kˈænsɚ hɐz ˌænɔːɹˈɛksiə?"
+],
+[
+"Small, frequent meals that are high in calories and protein. Add supplements and a dietitian.",
+"smˈɔːl, fɹˈiːkwənt mˈiːlz ðæt ɑːɹ hˈaɪ ɪn kˈælɚɹiz ænd pɹˈoʊtiːn. ˈæd sˈʌplɪmənts ænd ɐ daɪətˈɪʃən."
+],
+[
+"Which oncologic emergencies should you recognize?",
+"wˌɪtʃ ˌɑːŋkəlˈɑːdʒɪk ɪmˈɜːdʒənsiz ʃˌʊd juː ɹˈɛkəɡnˌaɪz?"
+],
+[
+"Superior vena cava syndrome, spinal cord compression, and hypercalcemia. Tumor lysis syndrome and S I A D H. And pericardial effusion and septic shock.",
+"suːpˈiəɹɪɚ vˈiːnə kˈɑːvə sˈɪndɹoʊm, spˈaɪnəl kˈɔːɹd kəmpɹˈɛʃən, ænd hˌaɪpɚkælsˈiːmiə. tˈuːmɚ lˈaɪsiz sˈɪndɹoʊm ænd ˈɛs aɪ ɐ dˈiː ˈeɪtʃ. ænd pˌɛɹɪkˈɑːɹdɪəl ɪfjˈuːʒən ænd sˈɛptɪk ʃˈɑːk."
+],
+[
+"A client asks, \"How did I get cancer?\" What's the best response?",
+"ɐ klˈaɪənt ˈæsks, \"hˌaʊ dˈɪd aɪ ɡɛt kˈænsɚ?\" wˌʌts ðə bˈɛst ɹᵻspˈɑːns?"
+],
+[
+"Empathize first, and explore their feelings. Don't argue.",
+"ˈɛmpɐθˌaɪz fˈɜːst, ænd ɛksplˈɔːɹ ðɛɹ fˈiːlɪŋz. dˈoʊnt ˈɑːɹɡjuː."
+],
+[
+"What is adjuvant treatment?",
+"wˌʌt ɪz ɐdʒˈuːvənt tɹˈiːtmənt?"
+],
+[
+"It's treatment added after the primary treatment, to kill any remaining cells.",
+"ɪts tɹˈiːtmənt ˈædᵻd ˈæftɚ ðə pɹˈaɪmɚɹi tɹˈiːtmənt, tə kˈɪl ˌɛni ɹᵻmˈeɪnɪŋ sˈɛlz."
+],
+[
+"What is apoptosis?",
+"wˌʌt ɪz ɐpəptˈoʊsɪs?"
+],
+[
+"It's programmed cell death. Cancer cells evade it.",
+"ɪts pɹˈoʊɡɹæmd sˈɛl dˈɛθ. kˈænsɚ sˈɛlz ɪvˈeɪd ɪt."
+],
+[
+"What is an axillary lymph node dissection?",
+"wˌʌt ɪz ɐn ˈæksɪlɚɹi lˈɪmf nˈoʊd daɪsˈɛkʃən?"
+],
+[
+"It's the removal of multiple axillary nodes. It carries a higher risk of lymphedema.",
+"ɪts ðə ɹᵻmˈuːvəl ʌv mˌʌltɪpəl ˈæksɪlɚɹi nˈoʊdz. ɪt kˈæɹiz ɐ hˈaɪɚ ɹˈɪsk ʌv lˈɪmfɪdᵻmə."
+],
+[
+"What are B R C A 1 and B R C A 2?",
+"wˌʌt ɑːɹ bˈiː ˈɑːɹ sˈiː ɐ wˈʌn ænd bˈiː ˈɑːɹ sˈiː ɐ tˈuː?"
+],
+[
+"They're tumor suppressor genes. Mutations raise the risk of breast cancer, up to 70 percent, and ovarian cancer.",
+"ðeɪɚ tˈuːmɚ səpɹˈɛsɚ dʒˈiːnz. mjuːtˈeɪʃənz ɹˈeɪz ðə ɹˈɪsk ʌv bɹˈɛst kˈænsɚ, ˌʌp tə sˈɛvənti pɚsˈɛnt, ænd oʊvˈɛɹiən kˈænsɚ."
+],
+[
+"What is breast self-awareness?",
+"wˌʌt ɪz bɹˈɛst sˈɛlfɐwˈɛɹnəs?"
+],
+[
+"It's knowing how your breasts normally look and feel, plus your family history and your risk.",
+"ɪts nˈoʊɪŋ hˌaʊ jʊɹ bɹˈɛsts nˈɔːɹməli lˈʊk ænd fˈiːl, plˈʌs jʊɹ fˈæmɪli hˈɪstɚɹi ænd jʊɹ ɹˈɪsk."
+],
+[
+"What is a carcinoma?",
+"wˌʌt ɪz ɐ kˌɑːɹsɪnˈoʊmə?"
+],
+[
+"It's cancer from epithelial tissue. In glandular tissue it's called adenocarcinoma, and in squamous tissue it's squamous cell. Carcinomas make up 80 to 90 percent of cancers.",
+"ɪts kˈænsɚ fɹʌm ˌɛpɪθˈɛlɪəl tˈɪʃuː. ɪn ɡlˈændʒuːlɚ tˈɪʃuː ɪts kˈɔːld ˌædənˌɑːkɑːɹsɪnˈoʊmə, ænd ɪn skwˈɑːməs tˈɪʃuː ɪts skwˈɑːməs sˈɛl. kˌɑːɹsɪnˈoʊməz mˌeɪk ˌʌp ˈeɪɾi tə nˈaɪnti pɚsˈɛnt ʌv kˈænsɚz."
+],
+[
+"What is carcinoma in situ?",
+"wˌʌt ɪz kˌɑːɹsɪnˈoʊmə ɪn sˈɪɾuː?"
+],
+[
+"It's abnormal cells only in the place where they first formed. It's stage 0.",
+"ɪts ɐbnˈɔːɹməl sˈɛlz ˈoʊnli ɪnðə plˈeɪs wˌɛɹ ðeɪ fˈɜːst fˈɔːɹmd. ɪts stˈeɪdʒ zˈiəɹoʊ."
+],
+[
+"What does it mean when a chemo drug is cell cycle nonspecific?",
+"wˌʌt dˈʌz ɪt mˈiːn wɛn ɐ kˈiːmoʊ dɹˈʌɡ ɪz sˈɛl sˈaɪkəl nˌɑːnspəsˈɪfɪk?"
+],
+[
+"It acts in any phase of the cell cycle. Examples are alkylating agents, antitumor antibiotics, and hormones.",
+"ɪɾ ˈækts ɪn ˌɛni fˈeɪz ʌvðə sˈɛl sˈaɪkəl. ɛɡzˈæmpəlz ɑːɹ ˈælkɪlˌeɪɾɪŋ ˈeɪdʒənts, ˌæntɪtˈuːmɚɹ ˌæntɪbaɪˈɑːɾɪks, ænd hˈɔːɹmoʊnz."
+],
+[
+"What is chemoprevention?",
+"wˌʌt ɪz kˌiːmoʊpɹɪvˈɛnʃən?"
+],
+[
+"It's using medications, like tamoxifen and raloxifene, to prevent cancer in high-risk people.",
+"ɪts jˈuːzɪŋ mˌɛdɪkˈeɪʃənz, lˈaɪk tˈæməksˌaɪfən ænd ɹˈæləksˌaɪfiːn, tə pɹɪvˈɛnt kˈænsɚɹ ɪn hˈaɪɹˈɪsk pˈiːpəl."
+],
+[
+"What is chemotherapy?",
+"wˌʌt ɪz kˌiːmoʊθˈɛɹəpi?"
+],
+[
+"It's drugs that kill dividing cells. They kill healthy ones too, which explains the bone marrow, gut, and hair side effects.",
+"ɪts dɹˈʌɡz ðæt kˈɪl dᵻvˈaɪdɪŋ sˈɛlz. ðeɪ kˈɪl hˈɛlθi wˈʌnz tˈuː, wˌɪtʃ ɛksplˈeɪnz ðə bˈoʊn mˈæɹoʊ, ɡˈʌt, ænd hˈɛɹ sˈaɪd ɪfˈɛkts."
+],
+[
+"What is doxorubicin?",
+"wˌʌt ɪz dˈɑːksɔːɹˌuːbɪsˌɪn?"
+],
+[
+"It's an anthracycline antitumor antibiotic, also called Adriamycin. It's cardiotoxic, it turns the urine red, and it's a vesicant.",
+"ɪts ɐn ˈænθɹɐsˌaɪklaɪn ˌæntɪtˈuːmɚɹ ˌæntɪbaɪˈɑːɾɪk, ˈɔːlsoʊ kˈɔːld ˌædɹɪɐmˈaɪsɪn. ɪts kˌɑːɹdɪoʊtˈɑːksɪk, ɪt tˈɜːnz ðə jˈʊɹɹɪn ɹˈɛd, ænd ɪts ɐ vˈɛsɪkənt."
+],
+[
+"What is her 2 new, the breast cancer marker?",
+"wˌʌt ɪz hɜː tˈuː nˈuː, ðə bɹˈɛst kˈænsɚ mˈɑːɹkɚ?"
+],
+[
+"It's a growth protein. Overexpression means an aggressive tumor. It's the target of trastuzumab.",
+"ɪts ɐ ɡɹˈoʊθ pɹˈoʊtiːn. ˌoʊvɚɹɛkspɹˈɛʃən mˈiːnz ɐn ɐɡɹˈɛsɪv tˈuːmɚ. ɪts ðə tˈɑːɹɡɪt ʌv tɹˈæstuːzjˌuːmæb."
+],
+[
+"What is hypercalcemia in cancer?",
+"wˌʌt ɪz hˌaɪpɚkælsˈiːmiə ɪn kˈænsɚ?"
+],
+[
+"It's high calcium from bone breakdown. Brunner says over 10.4 milligrams per deciliter, and A T I says over 10.5.",
+"ɪts hˈaɪ kˈælsiəm fɹʌm bˈoʊn bɹˈeɪkdaʊn. bɹˈʌnɚ sˈɛz ˌoʊvɚ tˈɛn pɔɪnt fˈɔːɹ mˈɪlɪɡɹˌæmz pɜː dˈɛsɪlˌɪɾɚ, ænd ɐ tˈiː aɪ sˈɛz ˌoʊvɚ tˈɛn pɔɪnt fˈaɪv."
+],
+[
+"What is lymphedema?",
+"wˌʌt ɪz lˈɪmfɪdᵻmə?"
+],
+[
+"It's swelling from a buildup of protein-rich lymph, after node removal or radiation.",
+"ɪts swˈɛlɪŋ fɹʌm ɐ bˈɪldʌp ʌv pɹˈoʊtiːnɹˈɪtʃ lˈɪmf, ˈæftɚ nˈoʊd ɹᵻmˈuːvəl ɔːɹ ɹˌeɪdɪˈeɪʃən."
+],
+[
+"What are malignant cells?",
+"wˌʌt ɑːɹ məlˈɪɡnənt sˈɛlz?"
+],
+[
+"They're cancerous, undifferentiated cells. They divide without control, invade tissue, and metastasize.",
+"ðeɪɚ kˈænsɚɹəs, ʌndˌɪfɚɹˈɛnʃɪˌeɪɾᵻd sˈɛlz. ðeɪ dᵻvˈaɪd wɪðˌaʊt kəntɹˈoʊl, ɪnvˈeɪd tˈɪʃuː, ænd mˌɛɾəstˈæsaɪz."
+],
+[
+"What is mammography?",
+"wˌʌt ɪz mæmˈɑːɡɹəfi?"
+],
+[
+"It's a low-dose x-ray of the breasts, used to screen for and diagnose breast cancer.",
+"ɪts ɐ lˈoʊdˈoʊs ˈɛksɹˈeɪ ʌvðə bɹˈɛsts, jˈuːzd tə skɹˈiːn fɔːɹ ænd dˌaɪəɡnˈoʊz bɹˈɛst kˈænsɚ."
+],
+[
+"What is peau d'orange?",
+"wˌʌt ɪz pˈoʊ dˈɔɹɪndʒ?"
+],
+[
+"It's skin that looks like an orange peel, because lymph drainage is blocked. It's a sign of advanced or inflammatory breast cancer.",
+"ɪts skˈɪn ðæt lˈʊks lˈaɪk ɐn ˈɔɹɪndʒ pˈiːl, bɪkˈʌz lˈɪmf dɹˈeɪnɪdʒ ɪz blˈɑːkt. ɪts ɐ sˈaɪn ʌv ɐdvˈænst ɔːɹ ɪnflˈæmətˌɔːɹi bɹˈɛst kˈænsɚ."
+],
+[
+"What's the difference between stomatitis and mucositis?",
+"wˌʌts ðə dˈɪfɹəns bᵻtwˌiːn stˌɑːmɐtˈaɪɾɪs ænd mjˌuːkəsˈaɪɾɪs?"
+],
+[
+"Stomatitis is inflammation of the mouth. Mucositis is inflammation of the mucous membranes of the G I tract.",
+"stˌɑːmɐtˈaɪɾɪs ɪz ɪnflæmˈeɪʃən ʌvðə mˈaʊθ. mjˌuːkəsˈaɪɾɪs ɪz ɪnflæmˈeɪʃən ʌvðə mjˈuːkəs mˈɛmbɹeɪnz ʌvðə dʒˈiː aɪ tɹˈækt."
+],
+[
+"What is thrombocytopenia?",
+"wˌʌt ɪz θɹˌɑːmboʊsˌaɪɾəpˈiːniə?"
+],
+[
+"It's platelets under 100 thousand. Bleeding risk goes up under 50 thousand. Spontaneous bleeding can happen under 10 thousand, though the Day 13 slides say under 5 thousand.",
+"ɪts plˈeɪtlɪts ˌʌndɚ wˈʌnhˈʌndɹɪd θˈaʊzənd. blˈiːdɪŋ ɹˈɪsk ɡoʊz ˌʌp ˌʌndɚ fˈɪfti θˈaʊzənd. spɑːntˈeɪniəs blˈiːdɪŋ kæn hˈæpən ˌʌndɚ tˈɛn θˈaʊzənd, ðˌoʊ ðə dˈeɪ θˌɜːtˈiːn slˈaɪdz sˈeɪ ˌʌndɚ fˈaɪv θˈaʊzənd."
+],
+[
+"What is a vesicant?",
+"wˌʌt ɪz ɐ vˈɛsɪkənt?"
+],
+[
+"It's a drug that causes tissue damage or necrosis if it leaks. Doxorubicin and vincristine are examples.",
+"ɪts ɐ dɹˈʌɡ ðæt kˈɔːzᵻz tˈɪʃuː dˈæmɪdʒ ɔːɹ nɛkɹˈoʊsɪs ɪf ɪt lˈiːks. dˈɑːksɔːɹˌuːbɪsˌɪn ænd vˈɪŋkɹɪstˌiːn ɑːɹ ɛɡzˈæmpəlz."
+]
+]

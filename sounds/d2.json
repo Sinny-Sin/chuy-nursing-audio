@@ -1,0 +1,578 @@
+[
+[
+"What's a normal arterial P H?",
+"wˌʌts ɐ nˈɔːɹməl ɑːɹtˈɪɹiəl pˈiː ˈeɪtʃ?"
+],
+[
+"7.35 to 7.45. Below 7.35 is acidosis. Above 7.45 is alkalosis. The midpoint is 7.40.",
+"sˈɛvən pɔɪnt θɹˈiː fˈaɪv tə sˈɛvən pɔɪnt fˈɔːɹ fˈaɪv. bᵻlˌoʊ sˈɛvən pɔɪnt θɹˈiː fˈaɪv ɪz ɐsɪdˈoʊsɪs. əbˌʌv sˈɛvən pɔɪnt fˈɔːɹ fˈaɪv ɪz ˌælkɐlˈoʊsɪs. ðə mˈɪdpɔɪnt ɪz sˈɛvən pɔɪnt fˈɔːɹ zˈiəɹoʊ."
+],
+[
+"What's a normal P A C O 2, and what does it represent?",
+"wˌʌts ɐ nˈɔːɹməl pˈiː ɐ sˈiː ˈoʊ tˈuː, ænd wʌt dˈʌz ɪt ɹˌɛpɹᵻzˈɛnt?"
+],
+[
+"35 to 45 millimeters of mercury. It's the respiratory acid, and the lungs control it.",
+"θˈɜːɾi fˈaɪv tə fˈɔːɹɾi fˈaɪv mˈɪlɪmˌiːɾɚz ʌv mˈɜːkjʊɹi. ɪts ðə ɹˈɛspɹətˌɔːɹi ˈæsɪd, ænd ðə lˈʌŋz kəntɹˈoʊl ɪt."
+],
+[
+"What's a normal bicarbonate, and what does it represent?",
+"wˌʌts ɐ nˈɔːɹməl baɪkˈɑːɹbənˌeɪt, ænd wʌt dˈʌz ɪt ɹˌɛpɹᵻzˈɛnt?"
+],
+[
+"22 to 26. It's the metabolic base, and the kidneys control it.",
+"twˈɛnti tˈuː tə twˈɛnti sˈɪks. ɪts ðə mˌɛɾəbˈɑːlɪk bˈeɪs, ænd ðə kˈɪdniz kəntɹˈoʊl ɪt."
+],
+[
+"What's a normal P A O 2?",
+"wˌʌts ɐ nˈɔːɹməl pˈiː ɐ ˈoʊ tˈuː?"
+],
+[
+"80 to 100 millimeters of mercury. It reflects oxygenation, which is separate from acid-base status.",
+"ˈeɪɾi tə wˈʌnhˈʌndɹɪd mˈɪlɪmˌiːɾɚz ʌv mˈɜːkjʊɹi. ɪt ɹᵻflˈɛkts ˌɑːksɪdʒənˈeɪʃən, wˌɪtʃ ɪz sˈɛpɹət fɹʌm ˈæsɪdbˈeɪs stˈæɾəs."
+],
+[
+"How fast do the three acid-base buffer systems act?",
+"hˌaʊ fˈæst dˈuː ðə θɹˈiː ˈæsɪdbˈeɪs bˈʌfɚ sˈɪstəmz ˈækt?"
+],
+[
+"Chemical buffers act in seconds. The lungs act in minutes. The kidneys take hours to days.",
+"kˈɛmɪkəl bˈʌfɚz ˈækt ɪn sˈɛkəndz. ðə lˈʌŋz ˈækt ɪn mˈɪnɪts. ðə kˈɪdniz tˈeɪk ˈaʊɚz tə dˈeɪz."
+],
+[
+"In acid-base balance, what does the memory aid Rome stand for?",
+"ɪn ˈæsɪdbˈeɪs bˈæləns, wˌʌt dˈʌz ðə mˈɛmɚɹi ˈeɪd ɹˈoʊm stˈænd fɔːɹ?"
+],
+[
+"Respiratory opposite, metabolic equal. In respiratory problems, the P H and P A C O 2 move in opposite directions. In metabolic problems, the P H and bicarbonate move in the same direction.",
+"ɹˈɛspɹətˌɔːɹi ˈɑːpəzˌɪt, mˌɛɾəbˈɑːlɪk ˈiːkwəl. ɪn ɹˈɛspɹətˌɔːɹi pɹˈɑːbləmz, ðə pˈiː ˈeɪtʃ ænd pˈiː ɐ sˈiː ˈoʊ tˈuː mˈuːv ɪn ˈɑːpəzˌɪt dᵻɹˈɛkʃənz. ɪn mˌɛɾəbˈɑːlɪk pɹˈɑːbləmz, ðə pˈiː ˈeɪtʃ ænd baɪkˈɑːɹbənˌeɪt mˈuːv ɪnðə sˈeɪm dᵻɹˈɛkʃən."
+],
+[
+"What are the steps to interpret an A B G?",
+"wˌʌt ɑːɹ ðə stˈɛps tʊ ɪntˈɜːpɹɪt ɐn ɐ bˈiː dʒˈiː?"
+],
+[
+"First, look at the P H. Is it acid or base? Second, does the P A C O 2 match? That's respiratory. Third, does the bicarbonate match? That's metabolic. Fourth, is the other value compensating? Fifth, is the P H back in range? If it is, that's full compensation. If not, it's partial.",
+"fˈɜːst, lˈʊk æt ðə pˈiː ˈeɪtʃ. ɪz ɪɾ ˈæsɪd ɔːɹ bˈeɪs? sˈɛkənd, dˈʌz ðə pˈiː ɐ sˈiː ˈoʊ tˈuː mˈætʃ? ðæts ɹˈɛspɹətˌɔːɹi. θˈɜːd, dˈʌz ðə baɪkˈɑːɹbənˌeɪt mˈætʃ? ðæts mˌɛɾəbˈɑːlɪk. fˈɔːɹθ, ɪz ðɪ ˈʌðɚ vˈæljuː kˈɑːmpənsˌeɪɾɪŋ? fˈɪfθ, ɪz ðə pˈiː ˈeɪtʃ bˈæk ɪn ɹˈeɪndʒ? ɪf ɪɾ ˈɪz, ðæts fˈʊl kˌɑːmpənsˈeɪʃən. ɪf nˈɑːt, ɪts pˈɑːɹʃəl."
+],
+[
+"On an A B G, what's the difference between uncompensated, partially compensated, and fully compensated?",
+"ˌɔn ɐn ɐ bˈiː dʒˈiː, wˌʌts ðə dˈɪfɹəns bᵻtwˌiːn ʌŋkˈɑːmpənsˌeɪɾᵻd, pˈɑːɹʃəli kˈɑːmpənsˌeɪɾᵻd, ænd fˈʊli kˈɑːmpənsˌeɪɾᵻd?"
+],
+[
+"Uncompensated means the other value is normal. Partial means the other value is moving to correct it, but the P H is still abnormal. Full means the P H is back in the normal range, with both values abnormal.",
+"ʌŋkˈɑːmpənsˌeɪɾᵻd mˈiːnz ðɪ ˈʌðɚ vˈæljuː ɪz nˈɔːɹməl. pˈɑːɹʃəl mˈiːnz ðɪ ˈʌðɚ vˈæljuː ɪz mˈuːvɪŋ tə kɚɹˈɛkt ɪt, bˌʌt ðə pˈiː ˈeɪtʃ ɪz stˈɪl ɐbnˈɔːɹməl. fˈʊl mˈiːnz ðə pˈiː ˈeɪtʃ ɪz bˈæk ɪnðə nˈɔːɹməl ɹˈeɪndʒ, wɪð bˈoʊθ vˈæljuːz ɐbnˈɔːɹməl."
+],
+[
+"In full compensation, how do you tell what the original problem was?",
+"ɪn fˈʊl kˌɑːmpənsˈeɪʃən, hˌaʊ dˈuː juː tˈɛl wʌt ðɪ ɚɹˈɪdʒɪnəl pɹˈɑːbləm wʌz?"
+],
+[
+"Look at which side of 7.40 the P H sits on. Under 7.40, it started as acidosis. Over 7.40, it started as alkalosis.",
+"lˈʊk æt wˌɪtʃ sˈaɪd ʌv sˈɛvən pɔɪnt fˈɔːɹ zˈiəɹoʊ ðə pˈiː ˈeɪtʃ sˈɪts ˈɔn. ˌʌndɚ sˈɛvən pɔɪnt fˈɔːɹ zˈiəɹoʊ, ɪt stˈɑːɹɾᵻd æz ɐsɪdˈoʊsɪs. ˌoʊvɚ sˈɛvən pɔɪnt fˈɔːɹ zˈiəɹoʊ, ɪt stˈɑːɹɾᵻd æz ˌælkɐlˈoʊsɪs."
+],
+[
+"How does P H affect potassium?",
+"hˌaʊ dˈʌz pˈiː ˈeɪtʃ ɐfˈɛkt pətˈæsiəm?"
+],
+[
+"Acidosis shifts potassium out of the cells, so you get hyperkalemia. Alkalosis shifts it in, so you get hypokalemia. Correcting acidosis lowers potassium.",
+"ɐsɪdˈoʊsɪs ʃˈɪfts pətˈæsiəm ˌaʊɾəv ðə sˈɛlz, sˌoʊ juː ɡɛt hˌaɪpɚkeɪlˈiːmiə. ˌælkɐlˈoʊsɪs ʃˈɪfts ɪɾ ˈɪn, sˌoʊ juː ɡɛt hˌaɪpoʊkeɪlˈiːmiə. kɚɹˈɛktɪŋ ɐsɪdˈoʊsɪs lˈoʊɚz pətˈæsiəm."
+],
+[
+"What does the anion gap tell you?",
+"wˌʌt dˈʌz ðɪ ˈænaɪən ɡˈæp tˈɛl juː?"
+],
+[
+"It's sodium minus the total of chloride and bicarbonate. Normal is about 8 to 12. A high gap means added acid, like D K A, lactic acid, renal failure, or toxins. A normal gap means lost base, like diarrhea.",
+"ɪts sˈoʊdiəm mˈaɪnəs ðə tˈoʊɾəl ʌv klˈɔːɹaɪd ænd baɪkˈɑːɹbənˌeɪt. nˈɔːɹməl ɪz ɐbˌaʊt ˈeɪt tə twˈɛlv. ɐ hˈaɪ ɡˈæp mˈiːnz ˈædᵻd ˈæsɪd, lˈaɪk dˈiː kˈeɪ ˈeɪ, lˈæktɪk ˈæsɪd, ɹˈiːnəl fˈeɪlɪɹ, ɔːɹ tˈɑːksɪnz. ɐ nˈɔːɹməl ɡˈæp mˈiːnz lˈɔst bˈeɪs, lˈaɪk dˌaɪɚɹˈiə."
+],
+[
+"Why can the pulse oximeter look fine while C O 2 is climbing?",
+"wˌaɪ kæn ðə pˈʌls ɑːksˈɪmᵻɾɚ lˈʊk fˈaɪn wˌaɪl sˈiː ˈoʊ tˈuː ɪz klˈaɪmɪŋ?"
+],
+[
+"Pulse oximetry measures oxygen saturation, not C O 2. Only an A B G, or capnography, shows hypercapnia.",
+"pˈʌls ɑːksˈɪmətɹi mˈɛʒɚz ˈɑːksɪdʒən sˌætʃɚɹˈeɪʃən, nˌɑːt sˈiː ˈoʊ tˈuː. ˈoʊnli ɐn ɐ bˈiː dʒˈiː, ɔːɹ kæpnˈɑːɡɹəfi, ʃˈoʊz hˌaɪpɚkˈæpniə."
+],
+[
+"How do you interpret this A B G? The P H is 7.28, the P A C O 2 is 38, and the bicarbonate is 16.",
+"hˌaʊ dˈuː juː ɪntˈɜːpɹɪt ðɪs ɐ bˈiː dʒˈiː? ðə pˈiː ˈeɪtʃ ɪz sˈɛvən pɔɪnt tˈuː ˈeɪt, ðə pˈiː ɐ sˈiː ˈoʊ tˈuː ɪz θˈɜːɾi ˈeɪt, ænd ðə baɪkˈɑːɹbənˌeɪt ɪz sˌɪkstˈiːn."
+],
+[
+"Uncompensated metabolic acidosis.",
+"ʌŋkˈɑːmpənsˌeɪɾᵻd mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs."
+],
+[
+"How do you interpret this A B G? The P H is 7.36, the P A C O 2 is 58, and the bicarbonate is 32.",
+"hˌaʊ dˈuː juː ɪntˈɜːpɹɪt ðɪs ɐ bˈiː dʒˈiː? ðə pˈiː ˈeɪtʃ ɪz sˈɛvən pɔɪnt θɹˈiː sˈɪks, ðə pˈiː ɐ sˈiː ˈoʊ tˈuː ɪz fˈɪfti ˈeɪt, ænd ðə baɪkˈɑːɹbənˌeɪt ɪz θˈɜːɾi tˈuː."
+],
+[
+"Fully compensated respiratory acidosis. The P H is on the acid side of 7.40. It's typical of chronic C O P D.",
+"fˈʊli kˈɑːmpənsˌeɪɾᵻd ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs. ðə pˈiː ˈeɪtʃ ɪz ɔnðɪ ˈæsɪd sˈaɪd ʌv sˈɛvən pɔɪnt fˈɔːɹ zˈiəɹoʊ. ɪts tˈɪpɪkəl ʌv kɹˈɑːnɪk sˈiː ˈoʊ pˈiː dˈiː."
+],
+[
+"How do you interpret this A B G? The P H is 7.47, the P A C O 2 is 50, and the bicarbonate is 36.",
+"hˌaʊ dˈuː juː ɪntˈɜːpɹɪt ðɪs ɐ bˈiː dʒˈiː? ðə pˈiː ˈeɪtʃ ɪz sˈɛvən pɔɪnt fˈɔːɹ sˈɛvən, ðə pˈiː ɐ sˈiː ˈoʊ tˈuː ɪz fˈɪfti, ænd ðə baɪkˈɑːɹbənˌeɪt ɪz θˈɜːɾi sˈɪks."
+],
+[
+"Partially compensated metabolic alkalosis.",
+"pˈɑːɹʃəli kˈɑːmpənsˌeɪɾᵻd mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs."
+],
+[
+"What's the A B G pattern of metabolic acidosis?",
+"wˌʌts ðɪ ɐ bˈiː dʒˈiː pˈætɚn ʌv mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs?"
+],
+[
+"The P H is under 7.35, and the bicarbonate is under 22. To compensate, the lungs blow off C O 2, so the P A C O 2 falls.",
+"ðə pˈiː ˈeɪtʃ ɪz ˌʌndɚ sˈɛvən pɔɪnt θɹˈiː fˈaɪv, ænd ðə baɪkˈɑːɹbənˌeɪt ɪz ˌʌndɚ twˈɛnti tˈuː. tə kˈɑːmpənsˌeɪt, ðə lˈʌŋz blˈoʊ ˈɔf sˈiː ˈoʊ tˈuː, sˌoʊ ðə pˈiː ɐ sˈiː ˈoʊ tˈuː fˈɔːlz."
+],
+[
+"What are the high-anion-gap causes of metabolic acidosis?",
+"wˌʌt ɑːɹ ðə hˈaɪˈænaɪəŋɡˈæp kˈɔːzᵻz ʌv mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs?"
+],
+[
+"D K A, lactic acidosis from shock or sepsis, and kidney failure. Also starvation, and swallowing salicylates or toxic alcohols.",
+"dˈiː kˈeɪ ˈeɪ, lˈæktɪk ɐsɪdˈoʊsɪs fɹʌm ʃˈɑːk ɔːɹ sˈɛpsɪs, ænd kˈɪdni fˈeɪlɪɹ. ˈɔːlsoʊ stɑːɹvˈeɪʃən, ænd swˈɔloʊɪŋ sˈælɪsˌɪleɪts ɔːɹ tˈɑːksɪk ˈælkəhˌɑːlz."
+],
+[
+"What causes normal-gap metabolic acidosis?",
+"wˌʌt kˈɔːzᵻz nˈɔːɹməlɡˈæp mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs?"
+],
+[
+"Diarrhea, because it loses bicarbonate. Also large volumes of normal saline, and acetazolamide.",
+"dˌaɪɚɹˈiə, bɪkˈʌz ɪt lˈuːzᵻz baɪkˈɑːɹbənˌeɪt. ˈɔːlsoʊ lˈɑːɹdʒ vˈɑːljuːmz ʌv nˈɔːɹməl sˈeɪliːn, ænd ˈæsɪtˌæzəlˌæmaɪd."
+],
+[
+"What is Kussmaul breathing?",
+"wˌʌt ɪz kˈʌsmɔːl bɹˈiːðɪŋ?"
+],
+[
+"It's deep, rapid respirations. The lungs are compensating for metabolic acidosis. It's classic in D K A, with fruity breath.",
+"ɪts dˈiːp, ɹˈæpɪd ɹˌɛspᵻɹˈeɪʃənz. ðə lˈʌŋz ɑːɹ kˈɑːmpənsˌeɪɾɪŋ fɔːɹ mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs. ɪts klˈæsɪk ɪn dˈiː kˈeɪ ˈeɪ, wɪð fɹˈuːɾi bɹˈɛθ."
+],
+[
+"What are the signs of metabolic acidosis?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs?"
+],
+[
+"Headache, confusion, and drowsiness that can lead to coma. Hypotension and dysrhythmias. Warm, flushed skin, nausea and vomiting, and hyperkalemia.",
+"hˈɛdeɪk, kənfjˈuːʒən, ænd dɹˈaʊsinəs ðæt kæn lˈiːd tə kˈoʊmə. hˌaɪpoʊtˈɛnʃən ænd dɪsɹˈɪðmiəz. wˈɔːɹm, flˈʌʃt skˈɪn, nˈɔːsɪə ænd vˈɑːmɪɾɪŋ, ænd hˌaɪpɚkeɪlˈiːmiə."
+],
+[
+"What's the treatment for metabolic acidosis?",
+"wˌʌts ðə tɹˈiːtmənt fɔːɹ mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs?"
+],
+[
+"Treat the cause. That's insulin and fluids for D K A, restoring perfusion for lactic acidosis, and dialysis for renal failure. Bicarbonate is only for severe acidosis, or bicarbonate loss.",
+"tɹˈiːt ðə kˈɔːz. ðæts ˈɪnsəlˌɪn ænd flˈuːɪdz fɔːɹ dˈiː kˈeɪ ˈeɪ, ɹᵻstˈɔːɹɪŋ pɚfjˈuːʒən fɔːɹ lˈæktɪk ɐsɪdˈoʊsɪs, ænd daɪˈæləsˌɪs fɔːɹ ɹˈiːnəl fˈeɪlɪɹ. baɪkˈɑːɹbənˌeɪt ɪz ˈoʊnli fɔːɹ sᵻvˈɪɹ ɐsɪdˈoʊsɪs, ɔːɹ baɪkˈɑːɹbənˌeɪt lˈɔs."
+],
+[
+"What's the priority to monitor while you're correcting the acidosis in D K A?",
+"wˌʌts ðə pɹaɪˈɔːɹᵻɾi tə mˈɑːnɪɾɚ wˌaɪl jʊɹ kɚɹˈɛktɪŋ ðɪ ɐsɪdˈoʊsɪs ɪn dˈiː kˈeɪ ˈeɪ?"
+],
+[
+"Potassium and the E C G. Potassium falls as the insulin and the P H correction push it into the cells.",
+"pətˈæsiəm ænd ðɪ ˈiː sˈiː dʒˈiː. pətˈæsiəm fˈɔːlz æz ðɪ ˈɪnsəlˌɪn ænd ðə pˈiː ˈeɪtʃ kɚɹˈɛkʃən pˈʊʃ ɪɾ ˌɪntʊ ðə sˈɛlz."
+],
+[
+"A client with metabolic acidosis has a falling respiratory rate. Why is that bad?",
+"ɐ klˈaɪənt wɪð mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs hɐz ɐ fˈɔːlɪŋ ɹˈɛspɹətˌɔːɹi ɹˈeɪt. wˌaɪ ɪz ðæt bˈæd?"
+],
+[
+"They may be tiring out, and can no longer compensate. Escalate.",
+"ðeɪ mˈeɪ biː tˈaɪɚɹɪŋ ˈaʊt, ænd kæn nˌoʊ lˈɑːŋɡɚ kˈɑːmpənsˌeɪt. ˈɛskɐlˌeɪt."
+],
+[
+"How do you interpret this A B G? The P H is 7.31, the P A C O 2 is 30, and the bicarbonate is 15.",
+"hˌaʊ dˈuː juː ɪntˈɜːpɹɪt ðɪs ɐ bˈiː dʒˈiː? ðə pˈiː ˈeɪtʃ ɪz sˈɛvən pɔɪnt θɹˈiː wˈʌn, ðə pˈiː ɐ sˈiː ˈoʊ tˈuː ɪz θˈɜːɾi, ænd ðə baɪkˈɑːɹbənˌeɪt ɪz fˌɪftˈiːn."
+],
+[
+"Partially compensated metabolic acidosis, like D K A with Kussmaul breathing.",
+"pˈɑːɹʃəli kˈɑːmpənsˌeɪɾᵻd mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs, lˈaɪk dˈiː kˈeɪ ɐ wɪð kˈʌsmɔːl bɹˈiːðɪŋ."
+],
+[
+"What's the nursing care for metabolic acidosis?",
+"wˌʌts ðə nˈɜːsɪŋ kˈɛɹ fɔːɹ mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs?"
+],
+[
+"Monitor level of consciousness, the E C G, potassium, and intake and output. Use fall and seizure precautions. Give the ordered fluids, insulin, or bicarbonate.",
+"mˈɑːnɪɾɚ lˈɛvəl ʌv kˈɑːnʃəsnəs, ðɪ ˈiː sˈiː dʒˈiː, pətˈæsiəm, ænd ˈɪnteɪk ænd ˈaʊtpʊt. jˈuːs fˈɔːl ænd sˈiːʒɚ pɹɪkˈɔːʃənz. ɡˈɪv ðɪ ˈɔːɹdɚd flˈuːɪdz, ˈɪnsəlˌɪn, ɔːɹ baɪkˈɑːɹbənˌeɪt."
+],
+[
+"What does the memory aid mudpiles help you remember?",
+"wˌʌt dˈʌz ðə mˈɛmɚɹi ˈeɪd mˈʌdpaɪlz hˈɛlp juː ɹᵻmˈɛmbɚ?"
+],
+[
+"The causes of high-anion-gap acidosis. Methanol, uremia, D K A, and propylene glycol. Isoniazid or iron, lactic acidosis, ethylene glycol, and salicylates.",
+"ðə kˈɔːzᵻz ʌv hˈaɪˈænaɪəŋɡˈæp ɐsɪdˈoʊsɪs. mˈɛθɐnˌɑːl, jʊɹɹˈiːmiə, dˈiː kˈeɪ ˈeɪ, ænd pɹˈoʊpəlˌiːn ɡlˈaɪkɑːl. ˈaɪsoʊnˌɪɐzˌɪd ɔːɹ ˈaɪɚn, lˈæktɪk ɐsɪdˈoʊsɪs, ˈɛθɪlˌiːn ɡlˈaɪkɑːl, ænd sˈælɪsˌɪleɪts."
+],
+[
+"What's the A B G pattern of metabolic alkalosis?",
+"wˌʌts ðɪ ɐ bˈiː dʒˈiː pˈætɚn ʌv mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs?"
+],
+[
+"The P H is over 7.45, and the bicarbonate is over 26. To compensate, slow, shallow breathing raises the P A C O 2.",
+"ðə pˈiː ˈeɪtʃ ɪz ˌoʊvɚ sˈɛvən pɔɪnt fˈɔːɹ fˈaɪv, ænd ðə baɪkˈɑːɹbənˌeɪt ɪz ˌoʊvɚ twˈɛnti sˈɪks. tə kˈɑːmpənsˌeɪt, slˈoʊ, ʃˈæloʊ bɹˈiːðɪŋ ɹˈeɪzᵻz ðə pˈiː ɐ sˈiː ˈoʊ tˈuː."
+],
+[
+"What are the common causes of metabolic alkalosis?",
+"wˌʌt ɑːɹ ðə kˈɑːmən kˈɔːzᵻz ʌv mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs?"
+],
+[
+"Vomiting, N G suction, and loop or thiazide diuretics. Also hypokalemia, and too much antacid or bicarbonate.",
+"vˈɑːmɪɾɪŋ, ˈɛn dʒˈiː sˈʌkʃən, ænd lˈuːp ɔːɹ θˈaɪəzˌaɪd dˌɪjuːɹˈɛɾɪks. ˈɔːlsoʊ hˌaɪpoʊkeɪlˈiːmiə, ænd tˈuː mʌtʃ æntˈæsɪd ɔːɹ baɪkˈɑːɹbənˌeɪt."
+],
+[
+"What are the signs of metabolic alkalosis?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs?"
+],
+[
+"Tingling, muscle cramps, tetany, and a Trousseau sign, because there's less ionized calcium. Also dizziness, confusion, and hypokalemia with dysrhythmias.",
+"tˈɪŋɡəlɪŋ, mˈʌsəl kɹˈæmps, tˈɛtəni, ænd ɐ tɹˈaʊsoʊ sˈaɪn, bɪkˈʌz ðɛɹz lˈɛs ˈaɪənˌaɪzd kˈælsiəm. ˈɔːlsoʊ dˈɪzɪnəs, kənfjˈuːʒən, ænd hˌaɪpoʊkeɪlˈiːmiə wɪð dɪsɹˈɪðmiəz."
+],
+[
+"What's the treatment for metabolic alkalosis?",
+"wˌʌts ðə tɹˈiːtmənt fɔːɹ mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs?"
+],
+[
+"Stop the losses, and give antiemetics. Give 0.9 percent sodium chloride plus potassium chloride, because chloride lets the kidneys excrete bicarbonate. Never give bicarbonate.",
+"stˈɑːp ðə lˈɔsᵻz, ænd ɡˈɪv ˌæntɪɪmˈɛɾɪks. ɡˈɪv zˈiəɹoʊ pɔɪnt nˈaɪn pɚsˈɛnt sˈoʊdiəm klˈɔːɹaɪd plˈʌs pətˈæsiəm klˈɔːɹaɪd, bɪkˈʌz klˈɔːɹaɪd lˈɛts ðə kˈɪdniz ɛkskɹˈiːt baɪkˈɑːɹbənˌeɪt. nˈɛvɚ ɡˈɪv baɪkˈɑːɹbənˌeɪt."
+],
+[
+"How should you irrigate an N G tube in a client at risk for alkalosis?",
+"hˌaʊ ʃˌʊd juː ˈɪɹᵻɡˌeɪt ɐn ˈɛn dʒˈiː tˈuːb ɪn ɐ klˈaɪənt æt ɹˈɪsk fɔːɹ ˌælkɐlˈoʊsɪs?"
+],
+[
+"With normal saline, not water. And limit ice chips, because they wash out electrolytes.",
+"wɪð nˈɔːɹməl sˈeɪliːn, nˌɑːt wˈɔːɾɚ. ænd lˈɪmɪt ˈaɪs tʃˈɪps, bɪkˈʌz ðeɪ wˈɑːʃ ˈaʊt ᵻlˈɛktɹəlˌaɪts."
+],
+[
+"Why is metabolic alkalosis dangerous with digoxin?",
+"wˌaɪ ɪz mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs dˈeɪndʒɚɹəs wɪð dˈɪɡəksˌɪn?"
+],
+[
+"The hypokalemia that comes with it increases digoxin toxicity and dysrhythmias.",
+"ðə hˌaɪpoʊkeɪlˈiːmiə ðæt kˈʌmz wɪð ɪɾ ɪŋkɹˈiːsᵻz dˈɪɡəksˌɪn tɑːksˈɪsᵻɾi ænd dɪsɹˈɪðmiəz."
+],
+[
+"How do you interpret this A B G? The P H is 7.52, the P A C O 2 is 44, and the bicarbonate is 34.",
+"hˌaʊ dˈuː juː ɪntˈɜːpɹɪt ðɪs ɐ bˈiː dʒˈiː? ðə pˈiː ˈeɪtʃ ɪz sˈɛvən pɔɪnt fˈaɪv tˈuː, ðə pˈiː ɐ sˈiː ˈoʊ tˈuː ɪz fˈɔːɹɾi fˈɔːɹ, ænd ðə baɪkˈɑːɹbənˌeɪt ɪz θˈɜːɾi fˈɔːɹ."
+],
+[
+"Uncompensated metabolic alkalosis, like from vomiting or N G suction.",
+"ʌŋkˈɑːmpənsˌeɪɾᵻd mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs, lˈaɪk fɹʌm vˈɑːmɪɾɪŋ ɔːɹ ˈɛn dʒˈiː sˈʌkʃən."
+],
+[
+"Why can compensation for metabolic alkalosis cause a problem?",
+"wˌaɪ kæn kˌɑːmpənsˈeɪʃən fɔːɹ mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs kˈɔːz ɐ pɹˈɑːbləm?"
+],
+[
+"Slow, shallow breathing to hold on to C O 2 can cause hypoxemia. So watch the oxygen saturation.",
+"slˈoʊ, ʃˈæloʊ bɹˈiːðɪŋ tə hˈoʊld ˌɔn tə sˈiː ˈoʊ tˈuː kæn kˈɔːz hˌaɪpoʊzˈɛmiə. sˌoʊ wˈɑːtʃ ðɪ ˈɑːksɪdʒən sˌætʃɚɹˈeɪʃən."
+],
+[
+"What should you include in the intake and output for a client with N G suction?",
+"wˌʌt ʃˌʊd juː ɪŋklˈuːd ɪnðɪ ˈɪnteɪk ænd ˈaʊtpʊt fɚɹə klˈaɪənt wɪð ˈɛn dʒˈiː sˈʌkʃən?"
+],
+[
+"The N G output. Replace losses as ordered, and monitor potassium, chloride, and A B Gs.",
+"ðɪ ˈɛn dʒˈiː ˈaʊtpʊt. ɹᵻplˈeɪs lˈɔsᵻz æz ˈɔːɹdɚd, ænd mˈɑːnɪɾɚ pətˈæsiəm, klˈɔːɹaɪd, ænd ɐ bˈiː dʒˌiːˈɛs."
+],
+[
+"Which electrolyte disturbance both causes metabolic alkalosis and results from it?",
+"wˌɪtʃ ᵻlˈɛktɹəlˌaɪt dɪstˈɜːbəns bˈoʊθ kˈɔːzᵻz mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs ænd ɹɪzˈʌlts fɹʌm ɪt?"
+],
+[
+"Hypokalemia.",
+"hˌaɪpoʊkeɪlˈiːmiə."
+],
+[
+"What's the A B G pattern of respiratory acidosis?",
+"wˌʌts ðɪ ɐ bˈiː dʒˈiː pˈætɚn ʌv ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs?"
+],
+[
+"The P H is under 7.35, and the P A C O 2 is over 45. To compensate, the kidneys hold on to bicarbonate, over days.",
+"ðə pˈiː ˈeɪtʃ ɪz ˌʌndɚ sˈɛvən pɔɪnt θɹˈiː fˈaɪv, ænd ðə pˈiː ɐ sˈiː ˈoʊ tˈuː ɪz ˌoʊvɚ fˈɔːɹɾi fˈaɪv. tə kˈɑːmpənsˌeɪt, ðə kˈɪdniz hˈoʊld ˌɔn tə baɪkˈɑːɹbənˌeɪt, ˌoʊvɚ dˈeɪz."
+],
+[
+"What's the underlying problem in respiratory acidosis?",
+"wˌʌts ðɪ ˌʌndɚlˈaɪɪŋ pɹˈɑːbləm ɪn ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs?"
+],
+[
+"Hypoventilation. C O 2 isn't blown off, so it builds up.",
+"hˌaɪpoʊvˌɛntɪlˈeɪʃən. sˈiː ˈoʊ tˈuː ˌɪzənt blˈoʊn ˈɔf, sˌoʊ ɪt bˈɪldz ˈʌp."
+],
+[
+"What are the common causes of respiratory acidosis?",
+"wˌʌt ɑːɹ ðə kˈɑːmən kˈɔːzᵻz ʌv ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs?"
+],
+[
+"An opioid or sedative overdose, C O P D, pneumonia, and atelectasis. Neuromuscular weakness, like myasthenia gravis or Guillain-Barre. Also chest trauma, and obesity hypoventilation.",
+"ɐn ˈoʊpɪˌɔɪd ɔːɹ sˈɛdətˌɪv ˈoʊvɚdˌoʊs, sˈiː ˈoʊ pˈiː dˈiː, nuːmˈoʊniə, ænd ˌeɪtlɪktˈɑːsiz. nˌʊɹɹəmˈʌskjʊlɚ wˈiːknəs, lˈaɪk mˌaɪɐsθˈiːniə ɡɹˈævɪs ɔːɹ ɡˈɪleɪnbˈɑːɹ. ˈɔːlsoʊ tʃˈɛst tɹˈɔːmə, ænd oʊbˈiːsəɾi hˌaɪpoʊvˌɛntɪlˈeɪʃən."
+],
+[
+"What are the signs of respiratory acidosis?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs?"
+],
+[
+"Headache, because C O 2 dilates the cerebral vessels. Confusion, and drowsiness that can lead to coma. Also tachycardia, dysrhythmias, and hyperkalemia.",
+"hˈɛdeɪk, bɪkˈʌz sˈiː ˈoʊ tˈuː dˈaɪleɪts ðə sɚɹˈiːbɹəl vˈɛsəlz. kənfjˈuːʒən, ænd dɹˈaʊsinəs ðæt kæn lˈiːd tə kˈoʊmə. ˈɔːlsoʊ tˌækɪkˈɑːɹdiə, dɪsɹˈɪðmiəz, ænd hˌaɪpɚkeɪlˈiːmiə."
+],
+[
+"What are the priority interventions for respiratory acidosis?",
+"wˌʌt ɑːɹ ðə pɹaɪˈɔːɹᵻɾi ˌɪntɚvˈɛnʃənz fɔːɹ ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs?"
+],
+[
+"Improve ventilation. Open the airway, raise the head of the bed, and coach deep breathing. Give bronchodilators, and naloxone for opioids. Use bye-pap or intubation if needed.",
+"ɪmpɹˈuːv vˌɛntɪlˈeɪʃən. ˈoʊpən ðɪ ˈɛɹweɪ, ɹˈeɪz ðə hˈɛd ʌvðə bˈɛd, ænd kˈoʊtʃ dˈiːp bɹˈiːðɪŋ. ɡˈɪv bɹəŋkˈɑːdᵻlˌeɪɾɚz, ænd nˈæləksˌoʊn fɔːɹ ˈoʊpɪˌɔɪdz. jˈuːs bˈaɪpˈæp ɔːɹ ɪntuːbˈeɪʃən ɪf nˈiːdᵻd."
+],
+[
+"What's the oxygen target for a client with C O P D who retains C O 2?",
+"wˌʌts ðɪ ˈɑːksɪdʒən tˈɑːɹɡɪt fɚɹə klˈaɪənt wɪð sˈiː ˈoʊ pˈiː dˈiː hˌuː ɹᵻtˈeɪnz sˈiː ˈoʊ tˈuː?"
+],
+[
+"Usually 88 to 92 percent, titrated to the order. Never withhold oxygen from a hypoxemic client.",
+"jˈuːʒuːəli ˈeɪɾi ˈeɪt tə nˈaɪnti tˈuː pɚsˈɛnt, taɪtɹˈeɪɾᵻd tə ðɪ ˈɔːɹdɚ. nˈɛvɚ wɪðhˈoʊld ˈɑːksɪdʒən fɹʌm ɐ hˌaɪpoʊzˈɛmɪk klˈaɪənt."
+],
+[
+"How do you interpret this A B G? The P H is 7.24, the P A C O 2 is 64, and the bicarbonate is 26.",
+"hˌaʊ dˈuː juː ɪntˈɜːpɹɪt ðɪs ɐ bˈiː dʒˈiː? ðə pˈiː ˈeɪtʃ ɪz sˈɛvən pɔɪnt tˈuː fˈɔːɹ, ðə pˈiː ɐ sˈiː ˈoʊ tˈuː ɪz sˈɪksti fˈɔːɹ, ænd ðə baɪkˈɑːɹbənˌeɪt ɪz twˈɛnti sˈɪks."
+],
+[
+"Uncompensated respiratory acidosis, like from an opioid overdose.",
+"ʌŋkˈɑːmpənsˌeɪɾᵻd ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs, lˈaɪk fɹʌm ɐn ˈoʊpɪˌɔɪd ˈoʊvɚdˌoʊs."
+],
+[
+"What A B G pattern is typical of chronic C O P D?",
+"wˌʌt ɐ bˈiː dʒˈiː pˈætɚn ɪz tˈɪpɪkəl ʌv kɹˈɑːnɪk sˈiː ˈoʊ pˈiː dˈiː?"
+],
+[
+"A high P A C O 2 with a high bicarbonate, and a near-normal P H. That's compensated respiratory acidosis.",
+"ɐ hˈaɪ pˈiː ɐ sˈiː ˈoʊ tˈuː wɪð ɐ hˈaɪ baɪkˈɑːɹbənˌeɪt, ænd ɐ nˌɪɹnˈɔːɹməl pˈiː ˈeɪtʃ. ðæts kˈɑːmpənsˌeɪɾᵻd ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs."
+],
+[
+"What positions and breathing techniques help a client with respiratory acidosis from C O P D?",
+"wˌʌt pəzˈɪʃənz ænd bɹˈiːðɪŋ tɛknˈiːks hˈɛlp ɐ klˈaɪənt wɪð ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs fɹʌm sˈiː ˈoʊ pˈiː dˈiː?"
+],
+[
+"High Fowler's or the tripod position. Pursed-lip breathing, incentive spirometry, and coughing and deep breathing.",
+"hˈaɪ fˈaʊlɚz ɔːɹ ðə tɹˈaɪpɑːd pəzˈɪʃən. pˈɜːstlˈɪp bɹˈiːðɪŋ, ɪnsˈɛntɪv spɪɹˈɑːmətɹi, ænd kˈɔfɪŋ ænd dˈiːp bɹˈiːðɪŋ."
+],
+[
+"A post-op client on a P C A pump is drowsy, with a respiratory rate of 8. What A B G do you expect, and what do you do?",
+"ɐ pˈoʊstˈɑːp klˈaɪənt ˌɔn ɐ pˈiː sˈiː ɐ pˈʌmp ɪz dɹˈaʊsi, wɪð ɐ ɹˈɛspɹətˌɔːɹi ɹˈeɪt ʌv ˈeɪt. wˌʌt ɐ bˈiː dʒˈiː dˈuː juː ɛkspˈɛkt, ænd wʌt dˈuː juː dˈuː?"
+],
+[
+"Respiratory acidosis, from opioid hypoventilation. Stop the P C A, stimulate the client, support the airway, give naloxone, and notify the provider.",
+"ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs, fɹʌm ˈoʊpɪˌɔɪd hˌaɪpoʊvˌɛntɪlˈeɪʃən. stˈɑːp ðə pˈiː sˈiː ˈeɪ, stˈɪmjʊlˌeɪt ðə klˈaɪənt, səpˈɔːɹt ðɪ ˈɛɹweɪ, ɡˈɪv nˈæləksˌoʊn, ænd nˈoʊɾᵻfˌaɪ ðə pɹəvˈaɪdɚ."
+],
+[
+"Why does respiratory acidosis cause a headache?",
+"wˌaɪ dˈʌz ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs kˈɔːz ɐ hˈɛdeɪk?"
+],
+[
+"High C O 2 dilates the cerebral blood vessels, and that raises intracranial pressure.",
+"hˈaɪ sˈiː ˈoʊ tˈuː dˈaɪleɪts ðə sɚɹˈiːbɹəl blˈʌd vˈɛsəlz, ænd ðæt ɹˈeɪzᵻz ˌɪntɹəkɹˈeɪnɪəl pɹˈɛʃɚ."
+],
+[
+"What do you teach clients to prevent respiratory acidosis after surgery?",
+"wˌʌt dˈuː juː tˈiːtʃ klˈaɪənts tə pɹɪvˈɛnt ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs ˈæftɚ sˈɜːdʒɚɹi?"
+],
+[
+"Use the incentive spirometer about 10 times an hour while awake. Cough and deep breathe while splinting. And walk early.",
+"jˈuːs ðɪ ɪnsˈɛntɪv spɪɹˈɑːmɪɾɚɹ ɐbˌaʊt tˈɛn tˈaɪmz ɐn ˈaʊɚ wˌaɪl ɐwˈeɪk. kˈɔf ænd dˈiːp bɹˈiːð wˌaɪl splˈɪntɪŋ. ænd wˈɔːk ˈɜːli."
+],
+[
+"What's the A B G pattern of respiratory alkalosis?",
+"wˌʌts ðɪ ɐ bˈiː dʒˈiː pˈætɚn ʌv ɹˈɛspɹətˌɔːɹi ˌælkɐlˈoʊsɪs?"
+],
+[
+"The P H is over 7.45, and the P A C O 2 is under 35. To compensate, the kidneys excrete bicarbonate, over days.",
+"ðə pˈiː ˈeɪtʃ ɪz ˌoʊvɚ sˈɛvən pɔɪnt fˈɔːɹ fˈaɪv, ænd ðə pˈiː ɐ sˈiː ˈoʊ tˈuː ɪz ˌʌndɚ θˈɜːɾi fˈaɪv. tə kˈɑːmpənsˌeɪt, ðə kˈɪdniz ɛkskɹˈiːt baɪkˈɑːɹbənˌeɪt, ˌoʊvɚ dˈeɪz."
+],
+[
+"What's the underlying problem in respiratory alkalosis?",
+"wˌʌts ðɪ ˌʌndɚlˈaɪɪŋ pɹˈɑːbləm ɪn ɹˈɛspɹətˌɔːɹi ˌælkɐlˈoʊsɪs?"
+],
+[
+"Hyperventilation. Too much C O 2 is blown off.",
+"hˌaɪpɚvˌɛntɪlˈeɪʃən. tˈuː mʌtʃ sˈiː ˈoʊ tˈuː ɪz blˈoʊn ˈɔf."
+],
+[
+"What are the common causes of respiratory alkalosis?",
+"wˌʌt ɑːɹ ðə kˈɑːmən kˈɔːzᵻz ʌv ɹˈɛspɹətˌɔːɹi ˌælkɐlˈoʊsɪs?"
+],
+[
+"Anxiety or panic, pain, fever, and early sepsis. Hypoxemia, from a P E or asthma. Also high altitude, early salicylate toxicity, and over-breathing on a ventilator.",
+"æŋzˈaɪəɾi ɔːɹ pˈænɪk, pˈeɪn, fˈiːvɚ, ænd ˈɜːli sˈɛpsɪs. hˌaɪpoʊzˈɛmiə, fɹʌm ɐ pˈiː ˈiː ɔːɹ ˈæzmə. ˈɔːlsoʊ hˈaɪ ˈæltɪtˌuːd, ˈɜːli sˈælɪsˌɪleɪt tɑːksˈɪsᵻɾi, ænd ˌoʊvɚbɹˈiːðɪŋ ˌɔn ɐ vˈɛntᵻlˌeɪɾɚ."
+],
+[
+"What are the signs of respiratory alkalosis?",
+"wˌʌt ɑːɹ ðə sˈaɪnz ʌv ɹˈɛspɹətˌɔːɹi ˌælkɐlˈoʊsɪs?"
+],
+[
+"Lightheadedness, tingling of the lips and fingers, carpal spasm, and palpitations. Potassium and ionized calcium are low.",
+"lˈaɪthɪdᵻdnəs, tˈɪŋɡəlɪŋ ʌvðə lˈɪps ænd fˈɪŋɡɚz, kˈɑːɹpəl spˈæzəm, ænd pˌælpɪtˈeɪʃənz. pətˈæsiəm ænd ˈaɪənˌaɪzd kˈælsiəm ɑːɹ lˈoʊ."
+],
+[
+"What do you do for respiratory alkalosis from anxiety?",
+"wˌʌt dˈuː juː dˈuː fɔːɹ ɹˈɛspɹətˌɔːɹi ˌælkɐlˈoʊsɪs fɹʌm æŋzˈaɪəɾi?"
+],
+[
+"Rule out hypoxemia first. Then coach slow breathing, reassure the client, and treat pain or fever. Rebreathing into a paper bag is no longer recommended.",
+"ɹˈuːl ˈaʊt hˌaɪpoʊzˈɛmiə fˈɜːst. ðˈɛn kˈoʊtʃ slˈoʊ bɹˈiːðɪŋ, ɹˌiːəʃˈʊɹ ðə klˈaɪənt, ænd tɹˈiːt pˈeɪn ɔːɹ fˈiːvɚ. ɹᵻbɹˈiːðɪŋ ˌɪntʊ ɐ pˈeɪpɚ bˈæɡ ɪz nˌoʊ lˈɑːŋɡɚ ɹˌɛkəmˈɛndᵻd."
+],
+[
+"Why must you rule out hypoxemia before you call hyperventilation anxiety?",
+"wˌaɪ mˈʌst juː ɹˈuːl ˈaʊt hˌaɪpoʊzˈɛmiə bᵻfˌɔːɹ juː kˈɔːl hˌaɪpɚvˌɛntɪlˈeɪʃən æŋzˈaɪəɾi?"
+],
+[
+"Because hypoxemia, from a P E, pneumonia, or asthma, also causes hyperventilation. It needs oxygen and treatment.",
+"bɪkˈʌz hˌaɪpoʊzˈɛmiə, fɹʌm ɐ pˈiː ˈiː, nuːmˈoʊniə, ɔːɹ ˈæzmə, ˈɔːlsoʊ kˈɔːzᵻz hˌaɪpɚvˌɛntɪlˈeɪʃən. ɪt nˈiːdz ˈɑːksɪdʒən ænd tɹˈiːtmənt."
+],
+[
+"How do you interpret this A B G? The P H is 7.50, the P A C O 2 is 28, and the bicarbonate is 23.",
+"hˌaʊ dˈuː juː ɪntˈɜːpɹɪt ðɪs ɐ bˈiː dʒˈiː? ðə pˈiː ˈeɪtʃ ɪz sˈɛvən pɔɪnt fˈaɪv zˈiəɹoʊ, ðə pˈiː ɐ sˈiː ˈoʊ tˈuː ɪz twˈɛnti ˈeɪt, ænd ðə baɪkˈɑːɹbənˌeɪt ɪz twˈɛnti θɹˈiː."
+],
+[
+"Uncompensated respiratory alkalosis, like from a panic attack or an early P E.",
+"ʌŋkˈɑːmpənsˌeɪɾᵻd ɹˈɛspɹətˌɔːɹi ˌælkɐlˈoʊsɪs, lˈaɪk fɹʌm ɐ pˈænɪk ɐtˈæk ɔːɹ ɐn ˈɜːli pˈiː ˈiː."
+],
+[
+"In a salicylate overdose, what acid-base pattern do you see over time?",
+"ɪn ɐ sˈælɪsˌɪleɪt ˈoʊvɚdˌoʊs, wˌʌt ˈæsɪdbˈeɪs pˈætɚn dˈuː juː sˈiː ˌoʊvɚ tˈaɪm?"
+],
+[
+"Early on, it's respiratory alkalosis, with stimulated breathing and tinnitus. Then it becomes a high-gap metabolic acidosis.",
+"ˈɜːli ˈɔn, ɪts ɹˈɛspɹətˌɔːɹi ˌælkɐlˈoʊsɪs, wɪð stˈɪmjʊlˌeɪɾᵻd bɹˈiːðɪŋ ænd tˈɪnɪɾəs. ðˈɛn ɪt bɪkˌʌmz ɐ hˈaɪɡˈæp mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs."
+],
+[
+"A ventilated client has respiratory alkalosis. What's the likely fix?",
+"ɐ vˈɛntᵻlˌeɪɾᵻd klˈaɪənt hɐz ɹˈɛspɹətˌɔːɹi ˌælkɐlˈoʊsɪs. wˌʌts ðə lˈaɪkli fˈɪks?"
+],
+[
+"Notify the provider or respiratory therapist, to reduce the ventilator rate or tidal volume.",
+"nˈoʊɾᵻfˌaɪ ðə pɹəvˈaɪdɚ ɔːɹ ɹˈɛspɹətˌɔːɹi θˈɛɹəpˌɪst, tə ɹᵻdˈuːs ðə vˈɛntᵻlˌeɪɾɚ ɹˈeɪt ɔːɹ tˈaɪdəl vˈɑːljuːm."
+],
+[
+"Why does respiratory alkalosis cause lightheadedness?",
+"wˌaɪ dˈʌz ɹˈɛspɹətˌɔːɹi ˌælkɐlˈoʊsɪs kˈɔːz lˈaɪthɪdᵻdnəs?"
+],
+[
+"Low C O 2 constricts the cerebral blood vessels, so less blood flows to the brain.",
+"lˈoʊ sˈiː ˈoʊ tˈuː kənstɹˈɪkts ðə sɚɹˈiːbɹəl blˈʌd vˈɛsəlz, sˌoʊ lˈɛs blˈʌd flˈoʊz tə ðə bɹˈeɪn."
+],
+[
+"Which acid-base imbalance would you expect after prolonged vomiting? And after severe diarrhea?",
+"wˌɪtʃ ˈæsɪdbˈeɪs ɪmbˈæləns wʊd juː ɛkspˈɛkt ˈæftɚ pɹəlˈɔŋd vˈɑːmɪɾɪŋ? ænd ˈæftɚ sᵻvˈɪɹ dˌaɪɚɹˈiə?"
+],
+[
+"Vomiting causes metabolic alkalosis, because acid is lost. Diarrhea causes metabolic acidosis, because base is lost.",
+"vˈɑːmɪɾɪŋ kˈɔːzᵻz mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs, bɪkˈʌz ˈæsɪd ɪz lˈɔst. dˌaɪɚɹˈiə kˈɔːzᵻz mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs, bɪkˈʌz bˈeɪs ɪz lˈɔst."
+],
+[
+"How does each acid-base imbalance affect the respiratory rate?",
+"hˌaʊ dˈʌz ˈiːtʃ ˈæsɪdbˈeɪs ɪmbˈæləns ɐfˈɛkt ðə ɹˈɛspɹətˌɔːɹi ɹˈeɪt?"
+],
+[
+"Metabolic acidosis leads to fast, deep breathing. Metabolic alkalosis leads to slow, shallow breathing. Respiratory problems are caused by the breathing change itself.",
+"mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs lˈiːdz tə fˈæst, dˈiːp bɹˈiːðɪŋ. mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs lˈiːdz tə slˈoʊ, ʃˈæloʊ bɹˈiːðɪŋ. ɹˈɛspɹətˌɔːɹi pɹˈɑːbləmz ɑːɹ kˈɔːzd baɪ ðə bɹˈiːðɪŋ tʃˈeɪndʒ ɪtsˈɛlf."
+],
+[
+"What does a high P A C O 2 always mean?",
+"wˌʌt dˈʌz ɐ hˈaɪ pˈiː ɐ sˈiː ˈoʊ tˈuː ˈɔːlweɪz mˈiːn?"
+],
+[
+"The client is hypoventilating. It's either respiratory acidosis, or compensation for metabolic alkalosis.",
+"ðə klˈaɪənt ɪz hˌaɪpoʊvˈɛntᵻlˌeɪɾɪŋ. ɪts ˈiːðɚ ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs, ɔːɹ kˌɑːmpənsˈeɪʃən fɔːɹ mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs."
+],
+[
+"Which lab do you check alongside every A B G problem?",
+"wˌɪtʃ lˈæb dˈuː juː tʃˈɛk ɐlˈɔŋsaɪd ˈɛvɹi ɐ bˈiː dʒˈiː pɹˈɑːbləm?"
+],
+[
+"Potassium, and the other electrolytes, because P H shifts potassium in and out of the cells.",
+"pətˈæsiəm, ænd ðɪ ˈʌðɚɹ ᵻlˈɛktɹəlˌaɪts, bɪkˈʌz pˈiː ˈeɪtʃ ʃˈɪfts pətˈæsiəm ɪn ænd ˌaʊɾəv ðə sˈɛlz."
+],
+[
+"What's the role of the kidneys in acid-base balance?",
+"wˌʌts ðə ɹˈoʊl ʌvðə kˈɪdniz ɪn ˈæsɪdbˈeɪs bˈæləns?"
+],
+[
+"They excrete hydrogen ions, and reabsorb or generate bicarbonate. Their compensation is slow but powerful.",
+"ðeɪ ɛkskɹˈiːt hˈaɪdɹədʒən ˈaɪɑːnz, ænd ɹˈiːbsɔːɹb ɔːɹ dʒˈɛnɚɹˌeɪt baɪkˈɑːɹbənˌeɪt. ðɛɹ kˌɑːmpənsˈeɪʃən ɪz slˈoʊ bˌʌt pˈaʊɚfəl."
+],
+[
+"What's the role of the lungs in acid-base balance?",
+"wˌʌts ðə ɹˈoʊl ʌvðə lˈʌŋz ɪn ˈæsɪdbˈeɪs bˈæləns?"
+],
+[
+"They adjust C O 2 by changing the rate and depth of breathing. It's fast compensation, within minutes.",
+"ðeɪ ɐdʒˈʌst sˈiː ˈoʊ tˈuː baɪ tʃˈeɪndʒɪŋ ðə ɹˈeɪt ænd dˈɛpθ ʌv bɹˈiːðɪŋ. ɪts fˈæst kˌɑːmpənsˈeɪʃən, wɪðˌɪn mˈɪnɪts."
+],
+[
+"How do you interpret this A B G? The P H is 7.43, the P A C O 2 is 30, and the bicarbonate is 19.",
+"hˌaʊ dˈuː juː ɪntˈɜːpɹɪt ðɪs ɐ bˈiː dʒˈiː? ðə pˈiː ˈeɪtʃ ɪz sˈɛvən pɔɪnt fˈɔːɹ θɹˈiː, ðə pˈiː ɐ sˈiː ˈoʊ tˈuː ɪz θˈɜːɾi, ænd ðə baɪkˈɑːɹbənˌeɪt ɪz nˌaɪntˈiːn."
+],
+[
+"Fully compensated respiratory alkalosis, because the P H is on the alkaline side of 7.40. It's not metabolic acidosis.",
+"fˈʊli kˈɑːmpənsˌeɪɾᵻd ɹˈɛspɹətˌɔːɹi ˌælkɐlˈoʊsɪs, bɪkˈʌz ðə pˈiː ˈeɪtʃ ɪz ɔnðɪ ˈælkəlˌaɪn sˈaɪd ʌv sˈɛvən pɔɪnt fˈɔːɹ zˈiəɹoʊ. ɪts nˌɑːt mˌɛɾəbˈɑːlɪk ɐsɪdˈoʊsɪs."
+],
+[
+"Which value tells you an acid-base problem is respiratory?",
+"wˌɪtʃ vˈæljuː tˈɛlz juː ɐn ˈæsɪdbˈeɪs pɹˈɑːbləm ɪz ɹˈɛspɹətˌɔːɹi?"
+],
+[
+"The P A C O 2 moving opposite to the P H. In Rome, that's respiratory opposite.",
+"ðə pˈiː ɐ sˈiː ˈoʊ tˈuː mˈuːvɪŋ ˈɑːpəzˌɪt tə ðə pˈiː ˈeɪtʃ. ɪn ɹˈoʊm, ðæts ɹˈɛspɹətˌɔːɹi ˈɑːpəzˌɪt."
+],
+[
+"Which value tells you an acid-base problem is metabolic?",
+"wˌɪtʃ vˈæljuː tˈɛlz juː ɐn ˈæsɪdbˈeɪs pɹˈɑːbləm ɪz mˌɛɾəbˈɑːlɪk?"
+],
+[
+"The bicarbonate moving in the same direction as the P H. In Rome, that's metabolic equal.",
+"ðə baɪkˈɑːɹbənˌeɪt mˈuːvɪŋ ɪnðə sˈeɪm dᵻɹˈɛkʃən æz ðə pˈiː ˈeɪtʃ. ɪn ɹˈoʊm, ðæts mˌɛɾəbˈɑːlɪk ˈiːkwəl."
+],
+[
+"How do you interpret this A B G? The P H is 7.47, the P A C O 2 is 30, and the bicarbonate is 21.",
+"hˌaʊ dˈuː juː ɪntˈɜːpɹɪt ðɪs ɐ bˈiː dʒˈiː? ðə pˈiː ˈeɪtʃ ɪz sˈɛvən pɔɪnt fˈɔːɹ sˈɛvən, ðə pˈiː ɐ sˈiː ˈoʊ tˈuː ɪz θˈɜːɾi, ænd ðə baɪkˈɑːɹbənˌeɪt ɪz twˈɛnti wˈʌn."
+],
+[
+"Partially compensated respiratory alkalosis.",
+"pˈɑːɹʃəli kˈɑːmpənsˌeɪɾᵻd ɹˈɛspɹətˌɔːɹi ˌælkɐlˈoʊsɪs."
+],
+[
+"How do you interpret this A B G? The P H is 7.32, the P A C O 2 is 52, and the bicarbonate is 29.",
+"hˌaʊ dˈuː juː ɪntˈɜːpɹɪt ðɪs ɐ bˈiː dʒˈiː? ðə pˈiː ˈeɪtʃ ɪz sˈɛvən pɔɪnt θɹˈiː tˈuː, ðə pˈiː ɐ sˈiː ˈoʊ tˈuː ɪz fˈɪfti tˈuː, ænd ðə baɪkˈɑːɹbənˌeɪt ɪz twˈɛnti nˈaɪn."
+],
+[
+"Partially compensated respiratory acidosis.",
+"pˈɑːɹʃəli kˈɑːmpənsˌeɪɾᵻd ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs."
+],
+[
+"What potassium do you expect in untreated D K A, and why?",
+"wˌʌt pətˈæsiəm dˈuː juː ɛkspˈɛkt ɪn ʌntɹˈiːɾᵻd dˈiː kˈeɪ ˈeɪ, ænd wˈaɪ?"
+],
+[
+"It's often high or normal on labs, because acidosis pushes potassium out of the cells. But total body potassium is low.",
+"ɪts ˈɔfən hˈaɪ ɔːɹ nˈɔːɹməl ˌɔn lˈæbz, bɪkˈʌz ɐsɪdˈoʊsɪs pˈʊʃᵻz pətˈæsiəm ˌaʊɾəv ðə sˈɛlz. bˌʌt tˈoʊɾəl bˈɑːdi pətˈæsiəm ɪz lˈoʊ."
+],
+[
+"Which I V fluid is preferred for metabolic alkalosis from vomiting?",
+"wˌɪtʃ aɪ vˈiː flˈuːɪd ɪz pɹɪfˈɜːd fɔːɹ mˌɛɾəbˈɑːlɪk ˌælkɐlˈoʊsɪs fɹʌm vˈɑːmɪɾɪŋ?"
+],
+[
+"0.9 percent sodium chloride, usually with potassium chloride.",
+"zˈiəɹoʊ pɔɪnt nˈaɪn pɚsˈɛnt sˈoʊdiəm klˈɔːɹaɪd, jˈuːʒuːəli wɪð pətˈæsiəm klˈɔːɹaɪd."
+],
+[
+"How do you interpret this A B G? The P H is 7.38, the P A C O 2 is 48, and the bicarbonate is 28.",
+"hˌaʊ dˈuː juː ɪntˈɜːpɹɪt ðɪs ɐ bˈiː dʒˈiː? ðə pˈiː ˈeɪtʃ ɪz sˈɛvən pɔɪnt θɹˈiː ˈeɪt, ðə pˈiː ɐ sˈiː ˈoʊ tˈuː ɪz fˈɔːɹɾi ˈeɪt, ænd ðə baɪkˈɑːɹbənˌeɪt ɪz twˈɛnti ˈeɪt."
+],
+[
+"The P H is normal, but both of the other values are off. That's fully compensated respiratory acidosis, because the P H is on the acid side of 7.40.",
+"ðə pˈiː ˈeɪtʃ ɪz nˈɔːɹməl, bˌʌt bˈoʊθ ʌvðɪ ˈʌðɚ vˈæljuːz ɑːɹ ˈɔf. ðæts fˈʊli kˈɑːmpənsˌeɪɾᵻd ɹˈɛspɹətˌɔːɹi ɐsɪdˈoʊsɪs, bɪkˈʌz ðə pˈiː ˈeɪtʃ ɪz ɔnðɪ ˈæsɪd sˈaɪd ʌv sˈɛvən pɔɪnt fˈɔːɹ zˈiəɹoʊ."
+]
+]
